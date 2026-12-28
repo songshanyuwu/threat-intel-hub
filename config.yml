@@ -1,0 +1,35 @@
+# 威胁情报聚合配置（密钥一律通过环境变量注入，不写入本文件）
+
+site:
+  title: Threat Intel Hub
+  repo: songshanyuwu/threat-intel-hub
+  base_url: https://songshanyuwu.github.io/threat-intel-hub/
+  window_days: 90            # 看板展示窗口（天）
+  top_limit: 30              # 无 JavaScript 时每来源首屏条数
+
+crawler:
+  timeout: 20                # 单次 HTTP 请求超时（秒）
+  max_age_days: 90           # 来源停更阈值，超过此天数视为异常
+  vendor_limit: 100          # 厂商来源单次最多收录条数（1-500）
+  disabled_sources: []       # 要停用的 source_id 列表，例如 [aliyun]
+
+notify:
+  enabled: true
+  min_severity: high         # critical / high / medium / low
+  window_hours: 24           # 仅推送发布时间在窗口内的新增条目
+  max_items: 15              # 单条推送最多列出的条目
+  channels:
+    dingtalk:
+      webhook_env: DINGTALK_WEBHOOK
+      secret_env: DINGTALK_SECRET        # 可选，机器人加签密钥
+    wecom:
+      webhook_env: WECOM_WEBHOOK         # 企业微信群机器人 webhook
+    serverchan:
+      sendkey_env: SERVERCHAN_SENDKEY    # 个人微信推送（Server酱 Turbo）
+    email:
+      host_env: SMTP_HOST
+      port_env: SMTP_PORT
+      user_env: SMTP_USER
+      pass_env: SMTP_PASS
+      to_env: MAIL_TO
+      from_env: MAIL_FROM                # 可选，默认使用 SMTP_USER
