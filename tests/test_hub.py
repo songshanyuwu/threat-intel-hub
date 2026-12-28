@@ -178,7 +178,14 @@ class SiteTests(unittest.TestCase):
     def test_render_outputs_json_and_html(self):
         with tempfile.TemporaryDirectory() as tmp:
             store = Store(Path(tmp) / 'intel.db')
-            store.upsert_items([record(severity='critical', title='Apache <script>alert(1)</script>')])
+            store.upsert_items([
+                record(source_id='threatbook', key='XVE-2026-0001', display_id='XVE-2026-0001', cve='',
+                       severity='critical', title='Apache <script>alert(1)</script>',
+                       published='2026-12-28 01:00:00'),
+                record(source_id='nvd', key='CVE-2026-0002', display_id='CVE-2026-0002',
+                       severity='low', title='默认视图应过滤的国外漏洞',
+                       published='2026-12-28 02:00:00'),
+            ])
             store.save_source_run('nvd', 'NVD', True, 1, 1)
             docs = Path(tmp) / 'docs'
             (docs / 'css').mkdir(parents=True)
@@ -186,15 +193,22 @@ class SiteTests(unittest.TestCase):
             (docs / 'css' / 'intelligence.css').write_text('body{}', 'utf-8')
             (docs / 'js' / 'app.js').write_text('void 0;', 'utf-8')
             info = site.render(store, docs)
-            self.assertEqual(info['records'], 1)
+            self.assertEqual(info['records'], 2)
             latest = json.loads((docs / 'data' / 'latest.json').read_text('utf-8'))
-            self.assertEqual(latest['total_count'], 1)
-            first = latest['records'][0]
-            self.assertEqual(first['severity'], 'CRITICAL')
-            self.assertEqual(first['md5'], record()['id'])
+            self.assertEqual(latest['total_count'], 2)
+            by_title = {item['title']: item for item in latest['records']}
+            domestic = by_title['Apache <script>alert(1)</script>']
+            self.assertEqual(domestic['severity'], 'CRITICAL')
+            self.assertEqual(domestic['md5'], record(source_id='threatbook', key='XVE-2026-0001')['id'])
+            self.assertEqual(domestic['region'], 'domestic')
+            self.assertEqual(by_title['默认视图应过滤的国外漏洞']['region'], 'overseas')
             html = (docs / 'index.html').read_text('utf-8')
             self.assertIn('Apache &lt;script&gt;alert(1)&lt;/script&gt;', html)
             self.assertNotIn('Apache <script>', html, '服务端首屏必须转义标题')
+            self.assertNotIn('默认视图应过滤的国外漏洞', html, '首屏默认只渲染威胁情报与国内来源')
+            self.assertIn('命中 1 条 / 共 2 条', html)
+            self.assertIn('data-value="intel"', html)
+            self.assertIn('data-value="domestic"', html)
             self.assertNotIn('%(', html, '模板占位符必须全部替换')
             self.assertIn('data/latest.json', html)
             sources = json.loads((docs / 'data' / 'sources.json').read_text('utf-8'))

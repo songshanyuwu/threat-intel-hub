@@ -7,7 +7,7 @@ from html import escape
 from pathlib import Path
 
 from hub.config import ROOT, settings
-from hub.sources import KIND_LABELS, SOURCES
+from hub.sources import DOMESTIC_SOURCE_IDS, KIND_LABELS, SOURCES
 from hub.util import SEVERITY_LABELS
 
 SEVERITY_KEYS = ('CRITICAL', 'HIGH', 'MEDIUM', 'LOW', 'NONE', 'UNKNOWN')
@@ -41,6 +41,7 @@ def page_record(record):
         'source_id': record.get('source_id') or '',
         'kind': record.get('kind') or '',
         'kind_label': KIND_LABELS.get(record.get('kind') or '', ''),
+        'region': 'domestic' if record.get('source_id') in DOMESTIC_SOURCE_IDS else 'overseas',
         'time': record.get('published') or '',
         'url': record.get('url') or '',
         'severity': severity,
@@ -131,18 +132,30 @@ def render(store, docs_dir=None):
     (data_dir / 'sources.json').write_text(
         json.dumps(sources_payload, ensure_ascii=False, indent=1), encoding='utf-8')
 
-    initial = []
-    for sid in active:
-        initial.extend([record for record in records if record['source_id'] == sid][:top_limit])
-    initial.sort(key=lambda item: (item['time'], item['md5']), reverse=True)
+    # 服务端首屏与前端默认筛选一致：威胁情报 + 国内来源。
+    default_records = [record for record in records
+                       if record['kind'] == 'intel' and record['region'] == 'domestic']
+    initial = default_records[:top_limit]
     rows_html = '\n'.join(_row_html(record) for record in initial)
 
-    source_options = ''.join('<option value="%s">%s</option>' % (escape(meta['name']), escape(meta['name']))
-                             for sid, meta in SOURCES.items() if sid not in disabled)
+    source_buttons = [
+        '<button type="button" role="option" data-value="domestic" data-label="国内来源" aria-selected="false" tabindex="-1">国内来源<span aria-hidden="true">✓</span></button>',
+        '<button type="button" role="option" data-value="overseas" data-label="国外来源" aria-selected="false" tabindex="-1">国外来源<span aria-hidden="true">✓</span></button>',
+        '<span class="multiselect-divider" aria-hidden="true"></span>',
+    ]
+    for sid, meta in SOURCES.items():
+        if sid in disabled:
+            continue
+        source_buttons.append(
+            '<button type="button" role="option" data-value="%s" data-label="%s" aria-selected="false" tabindex="-1">%s<span aria-hidden="true">✓</span></button>'
+            % (escape(sid), escape(meta['name']), escape(meta['name'])))
+    source_buttons = ''.join(source_buttons)
     kinds_present = {record['kind'] for record in records}
-    kind_options = ''.join('<option value="%s">%s</option>' % (kind, escape(label))
-                           for kind, label in KIND_LABELS.items()
-                           if kind in kinds_present or kind in {meta['kind'] for meta in SOURCES.values()})
+    kind_buttons = ''.join(
+        '<button type="button" role="option" data-value="%s" data-label="%s" aria-selected="false" tabindex="-1">%s<span aria-hidden="true">✓</span></button>'
+        % (kind, escape(label), escape(label))
+        for kind, label in KIND_LABELS.items()
+        if kind in kinds_present or kind in {meta['kind'] for meta in SOURCES.values()})
     high_count = sum(record['severity'] in ('CRITICAL', 'HIGH') for record in records)
 
     template = (Path(ROOT) / 'hub' / 'templates' / 'index.html').read_text('utf-8')
@@ -155,8 +168,9 @@ def render(store, docs_dir=None):
         'total_count': len(records),
         'high_count': high_count,
         'source_count': len({record['source_id'] for record in records}),
-        'source_options': source_options,
-        'kind_options': kind_options,
+        'source_buttons': source_buttons,
+        'kind_buttons': kind_buttons,
+        'default_count': len(default_records),
         'top_limit': top_limit,
         'rows': rows_html,
         'table': TABLE_TPL % {'rows': rows_html},

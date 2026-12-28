@@ -13,8 +13,15 @@
 
   function matches(record, filters, now = Date.now()) {
     const severity = record.severity || 'UNKNOWN';
-    if (filters.kind && record.kind !== filters.kind) return false;
-    if (filters.source && record.source !== filters.source) return false;
+    const kinds = filters.kind ? [].concat(filters.kind) : [];
+    if (kinds.length && !kinds.includes(record.kind)) return false;
+    const sources = filters.source ? [].concat(filters.source) : [];
+    if (sources.length) {
+      const matched = sources.some(value => value === 'domestic' || value === 'overseas'
+        ? record.region === value
+        : value === record.source || value === record.source_id);
+      if (!matched) return false;
+    }
     const selected = filters.severity ? [].concat(filters.severity) : [];
     if (selected.length && !selected.includes(severity)) return false;
     if (Number(filters.days)) {
@@ -71,24 +78,96 @@
     }
     const related = relatedRecords(records);
     const byId = id => document.getElementById(id);
-    const search = byId('search'), source = byId('source-filter'), severity = byId('severity-filter');
-    const kind = byId('kind-filter');
+    const search = byId('search');
     const timeButtons = Array.from(document.querySelectorAll('[data-days]'));
     const tbody = byId('vulnerability-rows');
-    const state = { days: 0, page: 1, severities: [] };
-    const severityOptions = Array.from(document.querySelectorAll('[data-severity]'));
-    const severityPopup = byId('severity-popup');
-    function openSeverity(open, focusOption = false) {
-      severityPopup.hidden = !open;
-      severity.setAttribute('aria-expanded', String(open));
-      if (open && focusOption) (severityOptions.find(option => state.severities.includes(option.dataset.severity)) || severityOptions[0]).focus();
-    }
+    const state = { days: 0, page: 1, severities: [], kinds: ['intel'], sources: ['domestic'] };
     const create = (tag, className, text) => {
       const element = document.createElement(tag);
       if (className) element.className = className;
       if (text !== undefined) element.textContent = text;
       return element;
     };
+    const selects = [];
+    const closeSelects = () => selects.forEach(select => select.open(false));
+    function setupMultiselect({ rootId, triggerId, popupId, optionsId, selectionId, clearId, getValues, setValues, emptyLabel }) {
+      const root = byId(rootId), trigger = byId(triggerId), popup = byId(popupId);
+      const options = Array.from(byId(optionsId).querySelectorAll('[role=option]'));
+      const selection = byId(selectionId);
+      const clear = byId(clearId);
+      const valueOf = option => option.dataset.value || option.dataset.severity;
+      const labelOf = option => option.dataset.label || option.textContent.replace(/✓/g, '').trim();
+      const select = {
+        root,
+        render() {
+          const values = getValues();
+          selection.replaceChildren();
+          if (!values.length) selection.textContent = emptyLabel;
+          values.forEach(value => {
+            const option = options.find(item => valueOf(item) === value);
+            selection.append(create('span', 'selected-grade', option ? labelOf(option) : value));
+          });
+          options.forEach(option => option.setAttribute('aria-selected', String(values.includes(valueOf(option)))));
+        },
+        open(open, focusOption = false) {
+          popup.hidden = !open;
+          trigger.setAttribute('aria-expanded', String(open));
+          if (open && focusOption) {
+            const values = getValues();
+            const target = options.find(option => values.includes(valueOf(option))) || options[0];
+            if (target) target.focus();
+          }
+        }
+      };
+      trigger.addEventListener('click', () => {
+        const willOpen = popup.hidden;
+        closeSelects();
+        select.open(willOpen);
+      });
+      trigger.addEventListener('keydown', event => {
+        if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+          event.preventDefault();
+          closeSelects();
+          select.open(true, true);
+        }
+      });
+      options.forEach((option, index) => {
+        const value = valueOf(option);
+        option.addEventListener('click', () => {
+          const values = getValues();
+          setValues(values.includes(value) ? values.filter(item => item !== value) : [...values, value]);
+          changed();
+        });
+        option.addEventListener('keydown', event => {
+          if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+            event.preventDefault();
+            options[(index + (event.key === 'ArrowDown' ? 1 : -1) + options.length) % options.length].focus();
+          } else if (event.key === 'Home' || event.key === 'End') {
+            event.preventDefault();
+            options[event.key === 'Home' ? 0 : options.length - 1].focus();
+          }
+        });
+      });
+      clear.addEventListener('click', () => { setValues([]); changed(); });
+      root.addEventListener('keydown', event => {
+        if (event.key === 'Escape') { event.preventDefault(); select.open(false); trigger.focus(); }
+        if (event.key === 'Tab') select.open(false);
+      });
+      selects.push(select);
+      return select;
+    }
+    setupMultiselect({ rootId: 'kind-multiselect', triggerId: 'kind-filter', popupId: 'kind-popup',
+      optionsId: 'kind-options', selectionId: 'kind-selection', clearId: 'clear-kind',
+      getValues: () => state.kinds, setValues: values => { state.kinds = values; }, emptyLabel: '全部类型' });
+    setupMultiselect({ rootId: 'source-multiselect', triggerId: 'source-filter', popupId: 'source-popup',
+      optionsId: 'source-options', selectionId: 'source-selection', clearId: 'clear-source',
+      getValues: () => state.sources, setValues: values => { state.sources = values; }, emptyLabel: '全部来源' });
+    setupMultiselect({ rootId: 'severity-multiselect', triggerId: 'severity-filter', popupId: 'severity-popup',
+      optionsId: 'severity-options', selectionId: 'severity-selection', clearId: 'clear-severity',
+      getValues: () => state.severities, setValues: values => { state.severities = values; }, emptyLabel: '全部等级' });
+    document.addEventListener('click', event => {
+      if (!selects.some(select => select.root.contains(event.target))) closeSelects();
+    });
     const counts = Object.fromEntries(levels.map(level => [level, 0]));
     records.forEach(record => { counts[record.severity || 'UNKNOWN'] += 1; });
     const distribution = byId('severity-distribution');
@@ -201,13 +280,8 @@
     }
 
     function render() {
-      const filtered = filterRecords(records, { kind: kind ? kind.value : '', source: source.value, severity: state.severities, days: state.days, query: search.value });
-      const selection = byId('severity-selection');
-      selection.replaceChildren();
-      const selectedLevels = levels.filter(level => state.severities.includes(level));
-      if (!selectedLevels.length) selection.textContent = '全部等级';
-      selectedLevels.forEach(level => selection.append(create('span', 'selected-grade', labels[level])));
-      severityOptions.forEach(option => option.setAttribute('aria-selected', String(state.severities.includes(option.dataset.severity))));
+      const filtered = filterRecords(records, { kind: state.kinds, source: state.sources, severity: state.severities, days: state.days, query: search.value });
+      selects.forEach(select => select.render());
       const pages = Math.max(1, Math.ceil(filtered.length / pageSize));
       state.page = Math.max(1, Math.min(state.page, pages));
       const start = (state.page - 1) * pageSize;
@@ -225,35 +299,16 @@
     }
 
     function changed() { state.page = 1; render(); }
-    function reset() { search.value = ''; if (kind) kind.value = ''; source.value = ''; state.severities = []; state.days = 0; openSeverity(false); changed(); }
+    function reset() {
+      search.value = '';
+      state.kinds = ['intel'];
+      state.sources = ['domestic'];
+      state.severities = [];
+      state.days = 0;
+      closeSelects();
+      changed();
+    }
     search.addEventListener('input', changed);
-    if (kind) kind.addEventListener('change', changed);
-    source.addEventListener('change', changed);
-    severity.addEventListener('click', () => openSeverity(severityPopup.hidden));
-    severity.addEventListener('keydown', event => {
-      if (event.key === 'ArrowDown' || event.key === 'ArrowUp') { event.preventDefault(); openSeverity(true, true); }
-    });
-    severityOptions.forEach((option, index) => {
-      option.addEventListener('click', () => {
-        const value = option.dataset.severity;
-        state.severities = state.severities.includes(value) ? state.severities.filter(level => level !== value) : [...state.severities, value];
-        changed();
-      });
-      option.addEventListener('keydown', event => {
-        if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
-          event.preventDefault();
-          severityOptions[(index + (event.key === 'ArrowDown' ? 1 : -1) + severityOptions.length) % severityOptions.length].focus();
-        } else if (event.key === 'Home' || event.key === 'End') {
-          event.preventDefault(); severityOptions[event.key === 'Home' ? 0 : severityOptions.length - 1].focus();
-        }
-      });
-    });
-    byId('clear-severity').addEventListener('click', () => { state.severities = []; changed(); });
-    document.addEventListener('click', event => { if (!byId('severity-multiselect').contains(event.target)) openSeverity(false); });
-    byId('severity-multiselect').addEventListener('keydown', event => {
-      if (event.key === 'Escape') { event.preventDefault(); openSeverity(false); severity.focus(); }
-      if (event.key === 'Tab') openSeverity(false);
-    });
     timeButtons.forEach(button => button.addEventListener('click', () => { state.days = Number(button.dataset.days); changed(); }));
     byId('reset-filters').addEventListener('click', reset);
     byId('empty-reset').addEventListener('click', reset);

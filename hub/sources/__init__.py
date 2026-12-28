@@ -52,6 +52,9 @@ SOURCES = {
     'infostealers': {'name': 'Infostealers', 'kind': 'news', 'adapter': 'cn'},
 }
 
+# 国内来源（中国境内机构运营的公开情报源），用于看板「国内来源 / 国外来源」分组筛选。
+DOMESTIC_SOURCE_IDS = frozenset({'threatbook', 'aliyun', 'tophant', 'chaitin', 'nsfocus'})
+
 # 北京时间口径的来源（其余 cn 来源按 UTC；日期字符串本身不受影响）
 CN_BEIJING_SOURCES = {'threatbook', 'aliyun', 'tophant', 'chaitin', 'antimalware',
                       'techradar', 'hookphish', 'infostealers'}
