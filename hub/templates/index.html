@@ -34,31 +34,37 @@
         <label class="search-field"><span>关键词</span><input id="search" type="search" placeholder="搜索 CVE 编号、产品或漏洞描述" autocomplete="off"></label>
         <div class="filter-field multiselect" id="kind-multiselect">
           <span id="kind-label">情报类型</span>
-          <button type="button" id="kind-filter" class="multiselect-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="kind-options" aria-labelledby="kind-label kind-selection"><span id="kind-selection" class="multiselect-selection">威胁情报</span><span aria-hidden="true">⌄</span></button>
+          <button type="button" id="kind-filter" class="multiselect-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="kind-options" aria-labelledby="kind-label kind-selection"><span id="kind-selection" class="multiselect-selection">威胁情报</span><span class="trigger-arrow" aria-hidden="true">⌄</span></button>
           <div id="kind-popup" class="multiselect-popup" hidden>
             <div id="kind-options" role="listbox" aria-labelledby="kind-label" aria-multiselectable="true">%(kind_buttons)s</div>
             <div class="multiselect-footer"><span>可多选，再次点击取消</span><button type="button" id="clear-kind">清空</button></div>
           </div>
         </div>
-        <div class="filter-field multiselect" id="source-multiselect">
+        <div class="filter-field multiselect" id="source-multiselect" data-regions="%(region_map)s">
           <span id="source-label">情报来源</span>
-          <button type="button" id="source-filter" class="multiselect-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="source-options" aria-labelledby="source-label source-selection"><span id="source-selection" class="multiselect-selection">国内来源</span><span aria-hidden="true">⌄</span></button>
-          <div id="source-popup" class="multiselect-popup" hidden>
-            <div id="source-options" role="listbox" aria-labelledby="source-label" aria-multiselectable="true">%(source_buttons)s</div>
-            <div class="multiselect-footer"><span>可按地区或具体来源多选</span><button type="button" id="clear-source">清空</button></div>
+          <button type="button" id="source-filter" class="multiselect-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="source-options" aria-labelledby="source-label source-selection"><span id="source-selection" class="multiselect-selection">国内来源</span><span class="trigger-arrow" aria-hidden="true">⌄</span></button>
+          <div id="source-popup" class="multiselect-popup source-popup" hidden>
+            <div id="source-options" role="listbox" aria-labelledby="source-label" aria-multiselectable="true">
+              <div class="option-group-label" id="source-region-label">按地区快速选择</div>
+              <div class="region-options" role="group" aria-labelledby="source-region-label">%(region_buttons)s</div>
+              <div class="multiselect-divider" aria-hidden="true"></div>
+              <div class="option-group-label" id="source-detail-label">按具体来源选择</div>
+              <div class="option-grid" role="group" aria-labelledby="source-detail-label">%(source_options)s</div>
+            </div>
+            <div class="multiselect-footer"><span>地区按钮为批量选中的快捷方式</span><button type="button" id="clear-source">清空</button></div>
           </div>
         </div>
         <div class="filter-field multiselect" id="severity-multiselect">
           <span id="severity-label">漏洞等级</span>
-          <button type="button" id="severity-filter" class="multiselect-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="severity-options" aria-labelledby="severity-label severity-selection"><span id="severity-selection" class="multiselect-selection">全部等级</span><span aria-hidden="true">⌄</span></button>
+          <button type="button" id="severity-filter" class="multiselect-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="severity-options" aria-labelledby="severity-label severity-selection"><span id="severity-selection" class="multiselect-selection">全部等级</span><span class="trigger-arrow" aria-hidden="true">⌄</span></button>
           <div id="severity-popup" class="multiselect-popup" hidden>
             <div id="severity-options" role="listbox" aria-labelledby="severity-label" aria-multiselectable="true">
-              <button type="button" role="option" data-severity="CRITICAL" aria-selected="false" tabindex="-1">严重<span aria-hidden="true">✓</span></button>
-              <button type="button" role="option" data-severity="HIGH" aria-selected="false" tabindex="-1">高危<span aria-hidden="true">✓</span></button>
-              <button type="button" role="option" data-severity="MEDIUM" aria-selected="false" tabindex="-1">中危<span aria-hidden="true">✓</span></button>
-              <button type="button" role="option" data-severity="LOW" aria-selected="false" tabindex="-1">低危<span aria-hidden="true">✓</span></button>
-              <button type="button" role="option" data-severity="NONE" aria-selected="false" tabindex="-1">无危害<span aria-hidden="true">✓</span></button>
-              <button type="button" role="option" data-severity="UNKNOWN" aria-selected="false" tabindex="-1">未知<span aria-hidden="true">✓</span></button>
+              <button type="button" role="option" data-severity="CRITICAL" aria-selected="false" tabindex="-1"><span class="option-mark" aria-hidden="true"></span><span class="option-label">严重</span></button>
+              <button type="button" role="option" data-severity="HIGH" aria-selected="false" tabindex="-1"><span class="option-mark" aria-hidden="true"></span><span class="option-label">高危</span></button>
+              <button type="button" role="option" data-severity="MEDIUM" aria-selected="false" tabindex="-1"><span class="option-mark" aria-hidden="true"></span><span class="option-label">中危</span></button>
+              <button type="button" role="option" data-severity="LOW" aria-selected="false" tabindex="-1"><span class="option-mark" aria-hidden="true"></span><span class="option-label">低危</span></button>
+              <button type="button" role="option" data-severity="NONE" aria-selected="false" tabindex="-1"><span class="option-mark" aria-hidden="true"></span><span class="option-label">无危害</span></button>
+              <button type="button" role="option" data-severity="UNKNOWN" aria-selected="false" tabindex="-1"><span class="option-mark" aria-hidden="true"></span><span class="option-label">未知</span></button>
             </div>
             <div class="multiselect-footer"><span>可继续选择，再次点击取消</span><button type="button" id="clear-severity">清空</button></div>
           </div>

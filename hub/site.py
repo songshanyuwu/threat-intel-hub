@@ -138,24 +138,41 @@ def render(store, docs_dir=None):
     initial = default_records[:top_limit]
     rows_html = '\n'.join(_row_html(record) for record in initial)
 
-    source_buttons = [
-        '<button type="button" role="option" data-value="domestic" data-label="国内来源" aria-selected="false" tabindex="-1">国内来源<span aria-hidden="true">✓</span></button>',
-        '<button type="button" role="option" data-value="overseas" data-label="国外来源" aria-selected="false" tabindex="-1">国外来源<span aria-hidden="true">✓</span></button>',
-        '<span class="multiselect-divider" aria-hidden="true"></span>',
-    ]
-    for sid, meta in SOURCES.items():
-        if sid in disabled:
-            continue
-        source_buttons.append(
-            '<button type="button" role="option" data-value="%s" data-label="%s" aria-selected="false" tabindex="-1">%s<span aria-hidden="true">✓</span></button>'
-            % (escape(sid), escape(meta['name']), escape(meta['name'])))
-    source_buttons = ''.join(source_buttons)
-    kinds_present = {record['kind'] for record in records}
+    # 来源筛选状态在前端统一为“选中的具体 source_id 集合”，地区按钮只是批量全选/取消。
+    region_names = {'domestic': '国内来源', 'overseas': '国外来源'}
+    region_sources = {
+        'domestic': [sid for sid in active if sid in DOMESTIC_SOURCE_IDS],
+        'overseas': [sid for sid in active if sid not in DOMESTIC_SOURCE_IDS],
+    }
+    region_buttons = ''.join(
+        '<button type="button" role="option" class="region-option" data-value="%s" data-label="%s" '
+        'aria-selected="false" data-partial="false" tabindex="-1">'
+        '<span class="option-mark" aria-hidden="true"></span>'
+        '<span class="option-label">%s</span>'
+        '<span class="region-count" aria-hidden="true">%d</span></button>'
+        % (region, escape(region_names[region]), escape(region_names[region]), len(region_sources[region]))
+        for region in ('domestic', 'overseas') if region_sources[region])
+    source_options = ''.join(
+        '<button type="button" role="option" data-value="%s" data-label="%s" data-region="%s" '
+        'aria-selected="false" tabindex="-1" title="%s">'
+        '<span class="option-mark" aria-hidden="true"></span>'
+        '<span class="option-label">%s</span></button>'
+        % (escape(sid), escape(meta['name']),
+           'domestic' if sid in DOMESTIC_SOURCE_IDS else 'overseas',
+           escape(meta['name']), escape(meta['name']))
+        for sid, meta in SOURCES.items() if sid not in disabled)
+    kind_totals = {}
+    for record in records:
+        kind_totals[record['kind']] = kind_totals.get(record['kind'], 0) + 1
     kind_buttons = ''.join(
-        '<button type="button" role="option" data-value="%s" data-label="%s" aria-selected="false" tabindex="-1">%s<span aria-hidden="true">✓</span></button>'
-        % (kind, escape(label), escape(label))
+        '<button type="button" role="option" data-value="%s" data-label="%s" aria-selected="false" tabindex="-1">'
+        '<span class="option-mark" aria-hidden="true"></span>'
+        '<span class="option-label">%s</span>'
+        '<span class="option-count" aria-hidden="true">%s</span></button>'
+        % (kind, escape(label), escape(label),
+           ('{:,}'.format(kind_totals.get(kind, 0)) if kind in kind_totals else ''))
         for kind, label in KIND_LABELS.items()
-        if kind in kinds_present or kind in {meta['kind'] for meta in SOURCES.values()})
+        if kind in kind_totals or kind in {meta['kind'] for meta in SOURCES.values()})
     high_count = sum(record['severity'] in ('CRITICAL', 'HIGH') for record in records)
 
     template = (Path(ROOT) / 'hub' / 'templates' / 'index.html').read_text('utf-8')
@@ -168,7 +185,9 @@ def render(store, docs_dir=None):
         'total_count': len(records),
         'high_count': high_count,
         'source_count': len({record['source_id'] for record in records}),
-        'source_buttons': source_buttons,
+        'region_buttons': region_buttons,
+        'source_options': source_options,
+        'region_map': escape(json.dumps(region_sources, separators=(',', ':'))),
         'kind_buttons': kind_buttons,
         'default_count': len(default_records),
         'top_limit': top_limit,

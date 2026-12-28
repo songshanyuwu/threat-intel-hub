@@ -52,7 +52,49 @@
     };
   }
 
-  if (typeof module !== 'undefined' && module.exports) module.exports = { timestamp, matches, filterRecords, relatedRecords };
+  // 来源筛选的唯一状态是具体 source_id 集合；地区按钮只做批量全选与取消。
+  function regionState(selected, members) {
+    const list = members || [];
+    if (!list.length) return 'none';
+    const count = list.filter(id => selected.includes(id)).length;
+    if (count === 0) return 'none';
+    return count === list.length ? 'all' : 'partial';
+  }
+
+  function toggleRegion(selected, members) {
+    const list = members || [];
+    if (!list.length) return selected.slice();
+    const allSelected = list.every(id => selected.includes(id));
+    if (allSelected) return selected.filter(id => !list.includes(id));
+    return [...new Set([...selected, ...list])];
+  }
+
+  function summarizeSources(selected, regions, labels, max = 2) {
+    const names = labels || {};
+    const known = new Set();
+    const chips = [];
+    Object.keys(regions || {}).forEach(region => {
+      const members = regions[region] || [];
+      members.forEach(id => known.add(id));
+      const picked = members.filter(id => selected.includes(id));
+      if (!picked.length) return;
+      if (picked.length === members.length) {
+        chips.push({ value: region, label: names[region] || region, partial: false });
+      } else if (picked.length === 1) {
+        chips.push({ value: picked[0], label: names[picked[0]] || picked[0], partial: true });
+      } else {
+        chips.push({ value: region, label: `${names[region] || region} ${picked.length}/${members.length}`, partial: true });
+      }
+    });
+    selected.filter(id => !known.has(id)).forEach(id => {
+      chips.push({ value: id, label: names[id] || id, partial: false });
+    });
+    return { chips: chips.slice(0, max), extra: Math.max(0, chips.length - max) };
+  }
+
+  if (typeof module !== 'undefined' && module.exports) {
+    module.exports = { timestamp, matches, filterRecords, relatedRecords, regionState, toggleRegion, summarizeSources };
+  }
   if (typeof document === 'undefined') return;
 
   async function loadRecords() {
@@ -81,40 +123,46 @@
     const search = byId('search');
     const timeButtons = Array.from(document.querySelectorAll('[data-days]'));
     const tbody = byId('vulnerability-rows');
-    const state = { days: 0, page: 1, severities: [], kinds: ['intel'], sources: ['domestic'] };
     const create = (tag, className, text) => {
       const element = document.createElement(tag);
       if (className) element.className = className;
       if (text !== undefined) element.textContent = text;
       return element;
     };
+    const sourceRoot = byId('source-multiselect');
+    let regionMap = {};
+    try { regionMap = JSON.parse(sourceRoot.dataset.regions || '{}'); } catch (error) { regionMap = {}; }
+    const defaultSources = (regionMap.domestic || []).slice();
+    const state = { days: 0, page: 1, severities: [], kinds: ['intel'], sources: defaultSources.slice() };
     const selects = [];
     const closeSelects = () => selects.forEach(select => select.open(false));
-    function setupMultiselect({ rootId, triggerId, popupId, optionsId, selectionId, clearId, getValues, setValues, emptyLabel }) {
+
+    // 通用多选弹层：选项结构为 [勾选标记][名称][可选计数]，状态由各控件自己维护。
+    function setupMultiselect({ rootId, triggerId, popupId, optionsId, selectionId, clearId, emptyLabel,
+                               getValues, setValues, toggleValue, renderSelection }) {
       const root = byId(rootId), trigger = byId(triggerId), popup = byId(popupId);
-      const options = Array.from(byId(optionsId).querySelectorAll('[role=option]'));
+      const optionList = Array.from(byId(optionsId).querySelectorAll('[role=option]'));
       const selection = byId(selectionId);
       const clear = byId(clearId);
-      const valueOf = option => option.dataset.value || option.dataset.severity;
-      const labelOf = option => option.dataset.label || option.textContent.replace(/✓/g, '').trim();
+      const valuesOf = option => option.dataset.value || option.dataset.severity;
+      const labelOf = option => option.dataset.label
+        || ((option.querySelector('.option-label') || option).textContent || '').trim();
       const select = {
         root,
+        trigger,
+        optionList,
+        selection,
+        emptyLabel,
+        labelOf,
         render() {
-          const values = getValues();
-          selection.replaceChildren();
-          if (!values.length) selection.textContent = emptyLabel;
-          values.forEach(value => {
-            const option = options.find(item => valueOf(item) === value);
-            selection.append(create('span', 'selected-grade', option ? labelOf(option) : value));
-          });
-          options.forEach(option => option.setAttribute('aria-selected', String(values.includes(valueOf(option)))));
+          renderSelection(select, getValues());
         },
         open(open, focusOption = false) {
           popup.hidden = !open;
           trigger.setAttribute('aria-expanded', String(open));
           if (open && focusOption) {
             const values = getValues();
-            const target = options.find(option => values.includes(valueOf(option))) || options[0];
+            const target = optionList.find(option => values.includes(valuesOf(option))) || optionList[0];
             if (target) target.focus();
           }
         }
@@ -131,20 +179,26 @@
           select.open(true, true);
         }
       });
-      options.forEach((option, index) => {
-        const value = valueOf(option);
+      optionList.forEach((option, index) => {
         option.addEventListener('click', () => {
-          const values = getValues();
-          setValues(values.includes(value) ? values.filter(item => item !== value) : [...values, value]);
+          if (toggleValue) toggleValue(valuesOf(option), option);
+          else {
+            const values = getValues();
+            setValues(values.includes(valuesOf(option))
+              ? values.filter(item => item !== valuesOf(option))
+              : [...values, valuesOf(option)]);
+          }
           changed();
         });
         option.addEventListener('keydown', event => {
-          if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+          const forward = event.key === 'ArrowDown' || event.key === 'ArrowRight';
+          const backward = event.key === 'ArrowUp' || event.key === 'ArrowLeft';
+          if (forward || backward) {
             event.preventDefault();
-            options[(index + (event.key === 'ArrowDown' ? 1 : -1) + options.length) % options.length].focus();
+            optionList[(index + (forward ? 1 : -1) + optionList.length) % optionList.length].focus();
           } else if (event.key === 'Home' || event.key === 'End') {
             event.preventDefault();
-            options[event.key === 'Home' ? 0 : options.length - 1].focus();
+            optionList[event.key === 'Home' ? 0 : optionList.length - 1].focus();
           }
         });
       });
@@ -156,15 +210,89 @@
       selects.push(select);
       return select;
     }
-    setupMultiselect({ rootId: 'kind-multiselect', triggerId: 'kind-filter', popupId: 'kind-popup',
+
+    // 逐项展示的标签渲染（类型、等级）。
+    function renderListSelection(select, values, emptyLabel) {
+      select.selection.replaceChildren();
+      if (!values.length) select.selection.textContent = emptyLabel;
+      // 标签固定按选项列表顺序展示，避免随点击顺序来回跳动。
+      select.optionList.forEach(option => {
+        const value = option.dataset.value || option.dataset.severity;
+        const selected = values.includes(value);
+        option.setAttribute('aria-selected', String(selected));
+        if (selected) select.selection.append(create('span', 'selected-grade', select.labelOf(option)));
+      });
+    }
+
+    setupMultiselect({
+      rootId: 'kind-multiselect', triggerId: 'kind-filter', popupId: 'kind-popup',
       optionsId: 'kind-options', selectionId: 'kind-selection', clearId: 'clear-kind',
-      getValues: () => state.kinds, setValues: values => { state.kinds = values; }, emptyLabel: '全部类型' });
-    setupMultiselect({ rootId: 'source-multiselect', triggerId: 'source-filter', popupId: 'source-popup',
+      getValues: () => state.kinds, setValues: values => { state.kinds = values; },
+      renderSelection: (select, values) => renderListSelection(select, values, '全部类型')
+    });
+
+    // 来源多选：选项值是 source_id；地区按钮根据旗下成员的选中情况呈现全选/半选/未选。
+    setupMultiselect({
+      rootId: 'source-multiselect', triggerId: 'source-filter', popupId: 'source-popup',
       optionsId: 'source-options', selectionId: 'source-selection', clearId: 'clear-source',
-      getValues: () => state.sources, setValues: values => { state.sources = values; }, emptyLabel: '全部来源' });
-    setupMultiselect({ rootId: 'severity-multiselect', triggerId: 'severity-filter', popupId: 'severity-popup',
+      getValues: () => state.sources, setValues: values => { state.sources = values; },
+      toggleValue: (value, option) => {
+        if (option.classList.contains('region-option')) {
+          state.sources = toggleRegion(state.sources, regionMap[value]);
+        } else {
+          state.sources = state.sources.includes(value)
+            ? state.sources.filter(item => item !== value)
+            : [...state.sources, value];
+        }
+      },
+      renderSelection: (select, values) => {
+        const labels = {};
+        select.optionList.forEach(option => {
+          const value = option.dataset.value;
+          if (value) labels[value] = select.labelOf(option);
+        });
+        Object.keys(regionMap).forEach(region => {
+          if (!labels[region]) labels[region] = region === 'domestic' ? '国内来源' : '国外来源';
+        });
+        const regions = {};
+        Object.keys(regionMap).forEach(region => { regions[region] = regionMap[region]; });
+        // 地区按钮：全选/半选/未选
+        select.optionList.filter(option => option.classList.contains('region-option')).forEach(option => {
+          const members = regionMap[option.dataset.value] || [];
+          const status = regionState(values, members);
+          option.setAttribute('aria-selected', String(status === 'all'));
+          option.dataset.partial = String(status === 'partial');
+          const picked = members.filter(id => values.includes(id)).length;
+          const count = option.querySelector('.region-count');
+          if (count) count.textContent = status === 'partial' ? `${picked}/${members.length}` : String(members.length);
+          option.setAttribute('aria-label', `${labels[option.dataset.value] || option.dataset.value}，已选 ${picked} / ${members.length}`);
+        });
+        select.optionList.filter(option => !option.classList.contains('region-option')).forEach(option => {
+          option.setAttribute('aria-selected', String(values.includes(option.dataset.value)));
+        });
+        // 输入框标签聚合：整地区全选显示地区名，部分选中显示 地区 n/m 或单个来源名。
+        select.selection.replaceChildren();
+        if (!values.length) {
+          select.selection.textContent = '全部来源';
+          return;
+        }
+        const summary = summarizeSources(values, regions, labels, 2);
+        summary.chips.forEach(chip => {
+          const tag = create('span', 'selected-grade', chip.label);
+          if (chip.partial) tag.classList.add('partial');
+          select.selection.append(tag);
+        });
+        if (summary.extra > 0) select.selection.append(create('span', 'selected-grade more', `+${summary.extra}`));
+      }
+    });
+
+    setupMultiselect({
+      rootId: 'severity-multiselect', triggerId: 'severity-filter', popupId: 'severity-popup',
       optionsId: 'severity-options', selectionId: 'severity-selection', clearId: 'clear-severity',
-      getValues: () => state.severities, setValues: values => { state.severities = values; }, emptyLabel: '全部等级' });
+      getValues: () => state.severities, setValues: values => { state.severities = values; },
+      renderSelection: (select, values) => renderListSelection(select, values, '全部等级')
+    });
+
     document.addEventListener('click', event => {
       if (!selects.some(select => select.root.contains(event.target))) closeSelects();
     });
@@ -302,7 +430,7 @@
     function reset() {
       search.value = '';
       state.kinds = ['intel'];
-      state.sources = ['domestic'];
+      state.sources = defaultSources.slice();
       state.severities = [];
       state.days = 0;
       closeSelects();

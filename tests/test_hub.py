@@ -2,8 +2,10 @@ import gzip
 import hashlib
 import hmac
 import base64
+import html as hm
 import json
 import os
+import re
 import sqlite3
 import tempfile
 import unittest
@@ -13,7 +15,7 @@ from pathlib import Path
 from unittest import mock
 
 from hub import archive, mcp_server, notify, site
-from hub.sources import SOURCES, cn, cn_to_record, exp_to_record
+from hub.sources import DOMESTIC_SOURCE_IDS, SOURCES, cn, cn_to_record, exp_to_record
 from hub.sources.exp.base import CVEInfo
 from hub.store import Store
 from hub.util import (cve_ids, make_id, norm_time, normalize_severity, utc_now)
@@ -209,6 +211,21 @@ class SiteTests(unittest.TestCase):
             self.assertIn('命中 1 条 / 共 2 条', html)
             self.assertIn('data-value="intel"', html)
             self.assertIn('data-value="domestic"', html)
+            self.assertIn('data-value="overseas"', html)
+            self.assertIn('class="region-option"', html, '来源弹层需提供地区批量按钮')
+            self.assertIn('class="option-mark"', html, '所有多选选项统一用复选标记结构')
+            self.assertIn('data-region="domestic"', html)
+            self.assertIn('data-region="overseas"', html)
+            self.assertEqual(html.count('class="region-option"'), 2)
+            disabled = list(site.settings.crawler.get('disabled_sources') or [])
+            self.assertEqual(html.count('data-region="'), len([s for s in SOURCES if s not in disabled]),
+                             '具体来源选项应覆盖全部启用来源')
+            match = re.search(r'data-regions="([^"]+)"', html)
+            self.assertIsNotNone(match, '来源弹层需输出地区到具体来源的映射')
+            regions = json.loads(hm.unescape(match.group(1)))
+            self.assertEqual(set(regions['domestic']), set(DOMESTIC_SOURCE_IDS) - set(disabled))
+            self.assertEqual(set(regions['domestic']) | set(regions['overseas']),
+                             set(SOURCES) - set(disabled), '地区映射必须与启用的具体来源完全一致')
             self.assertNotIn('%(', html, '模板占位符必须全部替换')
             self.assertIn('data/latest.json', html)
             sources = json.loads((docs / 'data' / 'sources.json').read_text('utf-8'))
