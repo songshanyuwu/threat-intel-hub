@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="威胁情报聚合看板：汇集国内外漏洞库、厂商通告、AI 发现与安全资讯，每 3 小时自动更新。">
   <title>Threat Intel Hub · 威胁情报聚合</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23101820'/%3E%3Ctext x='12' y='44' fill='%2369b7c0' font-family='monospace' font-size='38'%3E!%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0f2744">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f2744'/%3E%3Ctext x='12' y='44' fill='%238fd0c4' font-family='monospace' font-size='38'%3E!%3C/text%3E%3C/svg%3E">
   <link rel="alternate" type="application/json" href="data/latest.json" title="最新情报 JSON">
-  <link rel="stylesheet" href="css/intelligence.css?v=2b7c7c8fed0b">
+  <link rel="stylesheet" href="css/intelligence.css?v=d51ab96baf7f">
   <script defer src="js/app.js?v=0dd42ecd668d"></script>
 </head>
 <body>
@@ -19,7 +20,7 @@
   <main id="intelligence" class="workspace">
     <section class="masthead" aria-labelledby="page-title">
       <div><p class="eyebrow">公开披露 / Vulnerability intelligence</p><h1 id="page-title">漏洞情报<span class="title-dot">.</span></h1><p class="intro">汇集国内外漏洞库、厂商通告、AI 发现与安全资讯，每 3 小时自动更新，快速定位需要关注的风险。</p></div>
-      <div class="snapshot"><span class="status-dot" aria-hidden="true"></span>归档快照<time datetime="2026-12-28T07:05:23.473488+00:00">2026-12-28 07:05:23 UTC</time><span>最近 90 天 · 仅展示活跃来源</span></div>
+      <div class="snapshot"><span class="status-dot" aria-hidden="true"></span>归档快照<time datetime="2026-12-28T07:12:18.235473+00:00">2026-12-28 07:12:18 UTC</time><span>最近 90 天 · 仅展示活跃来源</span></div>
     </section>
     <section class="overview" aria-label="情报概览">
       <div><span class="metric-label">归档情报</span><strong id="total-count">11979</strong><span class="metric-note">近 90 天归档</span></div>
@@ -4124,7 +4125,7 @@
       <nav class="pagination" aria-label="漏洞列表分页"><span id="page-summary">当前展示各来源的前 30 条记录</span><div><button type="button" id="previous-page" disabled>上一页</button><span id="page-number">1</span><button type="button" id="next-page" disabled>下一页</button></div></nav>
       <noscript><p class="notice">启用 JavaScript 后可筛选全部近期归档记录并分页；当前展示各来源前 30 条。</p></noscript>
     </section>
-    <aside class="source-notice"><details open><summary>来源状态（异常 1 项）</summary><ul><li>阿里云漏洞库：高危列表：源站要求浏览器验证；官网首页：源站未返回可解析的公开漏洞列表</li></ul></details></aside>
+    <aside class="source-notice"></aside>
     <footer><span>Threat Intel Hub · 公开漏洞情报聚合</span><span>等级来自原始披露，未知不代表低风险。请结合资产版本核查。</span></footer>
   </main>
   <script type="application/json" id="intelligence-data"></script>
