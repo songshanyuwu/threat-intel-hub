@@ -77,3 +77,5 @@ jobs:
           fi
           git commit -m "Update threat intelligence ($(date -u +%Y-%m-%dT%H:%MZ))"
           git push origin HEAD:master
+
+# 工作流变更或每 3 小时定时触发采集
