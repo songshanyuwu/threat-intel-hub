@@ -84,9 +84,10 @@ h2 { color: var(--navy); margin: 0; font-size: 14px; font-weight: 700; }
 .option-count { flex: none; color: var(--muted-2); font: 10px var(--mono); font-variant-numeric: tabular-nums; }
 .option-group-label { padding: 4px 8px 6px; color: var(--muted-2); font-size: 10px; letter-spacing: .04em; }
 .region-options { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 0 2px 2px; }
-.region-options .region-option { border: 1px solid var(--line); background: var(--field); }
-.region-options .region-option[aria-selected=true] { border-color: #a9c4e2; }
-.region-options .region-option[data-partial=true] { border-style: dashed; border-color: #a9c4e2; background: #f5f9fe; color: var(--blue); font-weight: 400; }
+#source-options .region-option { border: 1px solid var(--line); background: var(--field); }
+#source-options .region-option[aria-selected=true] { border-color: #a9c4e2; }
+#source-options .region-option[data-partial=true] { border-style: dashed; border-color: #a9c4e2; background: #f5f9fe; color: var(--blue); font-weight: 400; }
+#source-options .region-option:hover { border-color: #a9c4e2; }
 .region-count { flex: none; color: var(--muted-2); font: 10px var(--mono); }
 .region-option[aria-selected=true] .region-count, .region-option[data-partial=true] .region-count { color: var(--blue); }
 .option-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 4px; }
