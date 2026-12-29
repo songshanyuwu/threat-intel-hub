@@ -5,1066 +5,1058 @@
 <link>https://songshanyuwu.github.io/threat-intel-hub/</link>
 <description>公开漏洞情报聚合：漏洞库、厂商通告、AI 发现与安全资讯，每 3 小时自动更新。</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 29 Dec 2026 02:47:48 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 06:52:28 GMT</lastBuildDate>
 <atom:link href="https://songshanyuwu.github.io/threat-intel-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Ransomware Group play Hits: Advision Development</title>
-<link>https://www.hookphish.com/blog/ransomware-group-play-hits-advision-development/</link>
-<guid isPermaLink="false">6902322f20eb62d5a17da903db67f6a6</guid>
-<pubDate>Tue, 29 Dec 2026 02:20:53 GMT</pubDate>
+<title>NGENIX подтвердил соответствие облака требованиям PCI DSS v4.0.1</title>
+<link>https://www.anti-malware.ru/news/2026-12-29-111332/52585</link>
+<guid isPermaLink="false">3925dd3c6174c3016f79614b42c573cf</guid>
+<pubDate>Tue, 29 Dec 2026 06:30:06 GMT</pubDate>
+<category>安全资讯</category>
+<category>Anti-Malware.ru</category>
+<description>Anti-Malware.ru · 安全资讯 · 未知
+Российский облачный провайдер NGENIX второй год подряд подтверждает соответствие сервиса «Аттестованное публичное облако» требованиям международного стандарта безопасности платёжных данных PCI DSS. По итогам ежегодной проверки компания полу</description>
+</item>
+<item>
+<title>VPN-сервис Lantern продолжает подписывать APK скомпрометированным ключом</title>
+<link>https://www.anti-malware.ru/news/2026-12-29-111332/52584</link>
+<guid isPermaLink="false">478e395032b0e431423e08fcd526414f</guid>
+<pubDate>Tue, 29 Dec 2026 06:16:51 GMT</pubDate>
+<category>安全资讯</category>
+<category>Anti-Malware.ru</category>
+<description>Anti-Malware.ru · 安全资讯 · 未知
+В результате декабрьской кибератаки на VPN-сервис Lantern злоумышленники получили доступ к ключам цифровой подписи программного обеспечения для Android и Linux. При этом APK-файлы, которые пользователи скачивают с сайта проекта или GitHub,</description>
+</item>
+<item>
+<title>В Tor разработали анонимную систему репутации для защиты от цензуры</title>
+<link>https://www.anti-malware.ru/news/2026-12-29-111332/52583</link>
+<guid isPermaLink="false">e542a9a2f31e3f527f474fd1bd64b92d</guid>
+<pubDate>Tue, 29 Dec 2026 05:48:34 GMT</pubDate>
+<category>安全资讯</category>
+<category>Anti-Malware.ru</category>
+<description>Anti-Malware.ru · 安全资讯 · 未知
+Разработчики Tor Project и OONI представили два криптографических механизма, призванных противодействовать интернет-цензуре. Они позволяют оценивать репутацию участников сетевых сервисов без создания учётных записей и использования постоянн</description>
+</item>
+<item>
+<title>Ransomware Group Wasp Hits: Standard Insurance</title>
+<link>https://www.hookphish.com/blog/ransomware-group-wasp-hits-standard-insurance/</link>
+<guid isPermaLink="false">36ab2ed171abdbd8ea32ef261e5a2a15</guid>
+<pubDate>Tue, 29 Dec 2026 05:20:14 GMT</pubDate>
 <category>安全资讯</category>
 <category>HookPhish</category>
 <description>HookPhish · 安全资讯 · 未知
-Summary In the latest cybersecurity news, Advision Development — an organization based in CR — has fallen victim to a ransomware attack conducted by…
-The post Ransomware Group play Hits: Advision Development appeared first on HookPhish.</description>
+Summary In the latest cybersecurity news, Standard Insurance — an organization based in US — has fallen victim to a ransomware attack conducted by…
+The post Ransomware Group Wasp Hits: Standard Insurance appeared first on HookPhish.</description>
 </item>
 <item>
-<title>Ransomware Group play Hits: Backer Landscaping</title>
-<link>https://www.hookphish.com/blog/ransomware-group-play-hits-backer-landscaping/</link>
-<guid isPermaLink="false">8280e33ff6f49031f8f72146848775e4</guid>
-<pubDate>Tue, 29 Dec 2026 02:20:50 GMT</pubDate>
-<category>安全资讯</category>
-<category>HookPhish</category>
-<description>HookPhish · 安全资讯 · 未知
-Summary In the latest cybersecurity news, Backer Landscaping — an organization based in US — has fallen victim to a ransomware attack conducted by…
-The post Ransomware Group play Hits: Backer Landscaping appeared first on HookPhish.</description>
-</item>
-<item>
-<title>Ransomware Group play Hits: Law Offices EJS</title>
-<link>https://www.hookphish.com/blog/ransomware-group-play-hits-law-offices-ejs/</link>
-<guid isPermaLink="false">1aad1fd12286f1a2a4fcabaf2f7db696</guid>
-<pubDate>Tue, 29 Dec 2026 02:20:47 GMT</pubDate>
-<category>安全资讯</category>
-<category>HookPhish</category>
-<description>HookPhish · 安全资讯 · 未知
-Summary In the latest cybersecurity news, Law Offices EJS — an organization based in US — has fallen victim to a ransomware attack conducted…
-The post Ransomware Group play Hits: Law Offices EJS appeared first on HookPhish.</description>
-</item>
-<item>
-<title>Ransomware Group play Hits: Televere Systems</title>
-<link>https://www.hookphish.com/blog/ransomware-group-play-hits-televere-systems/</link>
-<guid isPermaLink="false">9681275f49e01d7037f3024663d4cc11</guid>
-<pubDate>Tue, 29 Dec 2026 02:20:44 GMT</pubDate>
-<category>安全资讯</category>
-<category>HookPhish</category>
-<description>HookPhish · 安全资讯 · 未知
-Summary In the latest cybersecurity news, Televere Systems — an organization based in US — has fallen victim to a ransomware attack conducted by…
-The post Ransomware Group play Hits: Televere Systems appeared first on HookPhish.</description>
-</item>
-<item>
-<title>Ransomware Group play Hits: Viewit</title>
-<link>https://www.hookphish.com/blog/ransomware-group-play-hits-viewit/</link>
-<guid isPermaLink="false">76cf17ea96b3067743f6ee6ac6e6380a</guid>
-<pubDate>Tue, 29 Dec 2026 02:20:40 GMT</pubDate>
-<category>安全资讯</category>
-<category>HookPhish</category>
-<description>HookPhish · 安全资讯 · 未知
-Summary In the latest cybersecurity news, Viewit — an organization based in CA — has fallen victim to a ransomware attack conducted by the…
-The post Ransomware Group play Hits: Viewit appeared first on HookPhish.</description>
-</item>
-<item>
-<title>Ransomware Group Wasp Hits: Krka Pharma India</title>
-<link>https://www.hookphish.com/blog/ransomware-group-wasp-hits-krka-pharma-india/</link>
-<guid isPermaLink="false">81e48a2e72ea76bf19e638de1dfe221a</guid>
-<pubDate>Tue, 29 Dec 2026 02:00:34 GMT</pubDate>
-<category>安全资讯</category>
-<category>HookPhish</category>
-<description>HookPhish · 安全资讯 · 未知
-Summary In the latest cybersecurity news, Krka Pharma India — an organization based in IN — has fallen victim to a ransomware attack conducted…
-The post Ransomware Group Wasp Hits: Krka Pharma India appeared first on HookPhish.</description>
-</item>
-<item>
-<title>Ransomware Group Ivy Glimmer Hits: Publications</title>
-<link>https://www.hookphish.com/blog/ransomware-group-ivy-glimmer-hits-publications/</link>
-<guid isPermaLink="false">b437aeb096c65388ef7ce48dcd0380dd</guid>
-<pubDate>Tue, 29 Dec 2026 01:40:20 GMT</pubDate>
-<category>安全资讯</category>
-<category>HookPhish</category>
-<description>HookPhish · 安全资讯 · 未知
-Summary In the latest cybersecurity news, Publications — an organization based in US — has fallen victim to a ransomware attack conducted by the…
-The post Ransomware Group Ivy Glimmer Hits: Publications appeared first on HookPhish.</description>
-</item>
-<item>
-<title>Ransomware Group BrainCipher Hits: stoneridgeinsurance.ca</title>
-<link>https://www.hookphish.com/blog/ransomware-group-braincipher-hits-stoneridgeinsurance-ca/</link>
-<guid isPermaLink="false">5ddc71c9acf887de2866e7a5e133d7fc</guid>
-<pubDate>Tue, 29 Dec 2026 01:30:34 GMT</pubDate>
-<category>安全资讯</category>
-<category>HookPhish</category>
-<description>HookPhish · 安全资讯 · 未知
-Summary In the latest cybersecurity news, stoneridgeinsurance.ca — an organization based in CA — has fallen victim to a ransomware attack conducted by the…
-The post Ransomware Group BrainCipher Hits: stoneridgeinsurance.ca appeared first on</description>
-</item>
-<item>
-<title>CVE-2026-161324 · Exim before 4.100.4 allows attackers to trigger an invalid state and daemon crash in the SMTP command state machine for receive. This is related to RFC3030 chun</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161324</link>
-<guid isPermaLink="false">d02151d03be25e5a9af111b92042f052</guid>
-<pubDate>Tue, 29 Dec 2026 00:18:46 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Exim before 4.100.4 allows attackers to trigger an invalid state and daemon crash in the SMTP command state machine for receive. This is related to RFC3030 chunking with the BDAT command.</description>
-</item>
-<item>
-<title>CVE-2026-160621 · Installations upgraded from versions earlier than 22.1.1 may retain a legacy configuration that allows card number conversion scripts to run that have not been</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160621</link>
-<guid isPermaLink="false">23cc6fe7be935ad526b9cca085824d1f</guid>
-<pubDate>Tue, 29 Dec 2026 00:18:46 GMT</pubDate>
+<title>CVE-2026-161409 · Koillection before 1.9.0 allows server-side request forgery (SSRF) through redirects in the browser-based item scraper. The URL guard validates only the URL sub</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161409</link>
+<guid isPermaLink="false">8815f4f3dea2487486b50981c42b82e0</guid>
+<pubDate>Tue, 29 Dec 2026 05:20:04 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
 <description>NVD · 漏洞库 · 高危
-Installations upgraded from versions earlier than 22.1.1 may retain a legacy configuration that allows card number conversion scripts to run that have not been explicitly allowlisted. This allows an attacker who can supply and enable a card number conversion script in any allowed location to execute arbitrary code with the privileges of the Application Server account.</description>
+Koillection before 1.9.0 allows server-side request forgery (SSRF) through redirects in the browser-based item scraper. The URL guard validates only the URL submitted by the user. Redirects and navigations are handled by ScrapingBrowser::forward(), which checks only the URL scheme and performs the request with the container-injected HTTP client instead of the NoPrivateNetworkHttpClient the class creates by default (the injected client is http_client.uri_template). A public URL returning a 302 redirect to an internal address, such as the http://127.0.0.1:2019/config/ URL, causes the server to fetch the internal service and return its response body in the scraped data. Any authenticated user can read internal HTTP services reachable from the server, including cloud metadata and internal admin APIs, bypassing a redirect patch in 1.8.6. SSRF is fixed in 1.9.0 by wrapping the injected HTTP client in NoPrivateNetworkHttpClient.</description>
 </item>
 <item>
-<title>CVE-2026-160620 · PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160620</link>
-<guid isPermaLink="false">f18dac64c70ce5d41a868fc5035c34f1</guid>
-<pubDate>Tue, 29 Dec 2026 00:18:45 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to register a user, whose name normalizes to that of an administrator.</description>
-</item>
-<item>
-<title>CVE-2026-160617 · An external API in PaperCut MF uses an incomplete deny list to restrict which configuration values can be read, and applies it before the requested name is norm</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160617</link>
-<guid isPermaLink="false">f076799dc47d17e3d62a92fd9a1e2929</guid>
-<pubDate>Tue, 29 Dec 2026 00:18:45 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-An external API in PaperCut MF uses an incomplete deny list to restrict which configuration values can be read, and applies it before the requested name is normalized. This allows an authenticated attacker with network access to the API from an allowed address to retrieve sensitive values.</description>
-</item>
-<item>
-<title>CVE-2026-155411 · The trace() VQL function builds a zip with the server's goroutine and allocation profiles, the in-memory logs of every component, and the text of the last ~100</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-155411</link>
-<guid isPermaLink="false">e7772e4e1f519609fa840a27a54fcda2</guid>
-<pubDate>Tue, 29 Dec 2026 00:18:45 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-The trace() VQL function builds a zip with the server's goroutine and allocation profiles, the in-memory logs of every component, and the text of the last ~100 VQL queries run on the server, then uploads it into the caller's notebook. It performs no permission check. Any user who can run VQL (for example the built-in analyst, investigator or api roles) can therefore read other users' and other orgs' query text, including any literals such as keys passed inline, along with all orgs' server logs.</description>
-</item>
-<item>
-<title>CVE-2026-160616 · An external API in PaperCut MF/NG doesn’t enforce all permission checks.</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160616</link>
-<guid isPermaLink="false">d8b0513951c0a8ce9d9ec84ad6fcdfee</guid>
-<pubDate>Tue, 29 Dec 2026 00:18:45 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-An external API in PaperCut MF/NG doesn’t enforce all permission checks.
-This can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.</description>
-</item>
-<item>
-<title>CVE-2026-160618 · PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API.</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160618</link>
-<guid isPermaLink="false">86129c4b6f2a05eec4f322d4b26ed49b</guid>
-<pubDate>Tue, 29 Dec 2026 00:18:45 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API.
-On servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account.</description>
-</item>
-<item>
-<title>CVE-2026-160619 · Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160619</link>
-<guid isPermaLink="false">08b65c3a18c8eb700a4274621ccc2fca</guid>
-<pubDate>Tue, 29 Dec 2026 00:18:45 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.
-This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.</description>
-</item>
-<item>
-<title>CVE-2026-155410 · The starl() VQL function compiles and runs user-supplied Starlark code with the qri-io/starlib module loader, which includes the http.star module, and it perfor</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-155410</link>
-<guid isPermaLink="false">ec0577bcd6062041af5a7015ff032bf1</guid>
-<pubDate>Tue, 29 Dec 2026 00:18:44 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-The starl() VQL function compiles and runs user-supplied Starlark code with the qri-io/starlib module loader, which includes the http.star module, and it performs no permission check. Any principal that can run VQL on the server (for example the built-in analyst, investigator or api roles, through a notebook cell) can therefore make the Velociraptor server send arbitrary HTTP requests and read the responses, even though those roles do not hold NETWORK and http_client() correctly refuses them.</description>
-</item>
-<item>
-<title>CVE-2026-148113 · SearchFile converts the caller’s uint64 offset to int64, so a value of 2^63 or more, such as 18446744073709551615, becomes negative. For a backwards search (for</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-148113</link>
-<guid isPermaLink="false">cda1fa78123d90824d9dea6cbab1b2e0</guid>
-<pubDate>Tue, 29 Dec 2026 00:18:44 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-SearchFile converts the caller’s uint64 offset to int64, so a value of 2^63 or more, such as 18446744073709551615, becomes negative. For a backwards search (forward:false) the code then calls make([]byte, offset) with that negative length and Go panics. The gRPC server has no panic-recovery interceptor, so the panic ends the whole velociraptor frontend process, taking down the GUI, the API and client communications for all orgs.</description>
-</item>
-<item>
-<title>CVE-2026-150054 · An authentication token is generated without sufficient randomness, and relies on client-supplied authorization attributes. This allows an unauthenticated attac</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-150054</link>
-<guid isPermaLink="false">9cd7b2c53469a202625ade87396d05ec</guid>
-<pubDate>Tue, 29 Dec 2026 00:18:44 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-An authentication token is generated without sufficient randomness, and relies on client-supplied authorization attributes. This allows an unauthenticated attacker to obtain a token during initialization where the release station interface is network-reachable. This allows an attacker to bypass station-level authorization checks to interact with held print jobs and register unauthorized internal users, when user management is enabled.</description>
-</item>
-<item>
-<title>CVE-2026-147839 · The GUI TLS listener requires a client certificate. It trusts Client.CaCertificate and also every CA in Client.Crypto.RootCerts. Go's TLS stack only checks proo</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-147839</link>
-<guid isPermaLink="false">a3cb34d1f0b0ed178429c02915739a50</guid>
-<pubDate>Tue, 29 Dec 2026 00:18:43 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-The GUI TLS listener requires a client certificate. It trusts Client.CaCertificate and also every CA in Client.Crypto.RootCerts. Go's TLS stack only checks proof of key possession and the chain for the leaf, PeerCertificates[0]. Any further certificates the client sends are only used as unverified intermediates. The Certs authenticator then walks every certificate in PeerCertificates and checks each one against a narrower pool that holds only Client.CaCertificate. It skips certificates that fail, and the first one that passes supplies the username (its CN). An attacker can therefore send a leaf certificate issued by a RootCerts CA, which they hold the key for, followed by any public certificate the Velociraptor CA issued to another user. The leaf passes TLS but is skipped by the authenticator. The appended victim certificate passes the authenticator's check, so the request is authenticated as the victim without the victim's private key.</description>
-</item>
-<item>
-<title>Certs authenticator takes the username from any certificate in the client chain, not the certificate the client provided</title>
-<link>https://vip.tophant.com/detail/2137724877241716736</link>
-<guid isPermaLink="false">323daf2cfdc659814fe00ba2a64bedcd</guid>
-<pubDate>Mon, 28 Dec 2026 23:52:48 GMT</pubDate>
+<title>（CVE-2026-161409）Koillection 1.9.0之前版本基于重定向的服务器端请求伪造漏洞</title>
+<link>https://vip.tophant.com/detail/2137792275357503488</link>
+<guid isPermaLink="false">1c2acbca08bf1576dbf13c46ffd496b2</guid>
+<pubDate>Tue, 29 Dec 2026 05:20:04 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
 <description>斗象漏洞情报 · 威胁情报 · 高危
-Certs authenticator takes the username from any certificate in the client chain, not the certificate the client provided
-失效的身份认证</description>
+（CVE-2026-161409）Koillection 1.9.0之前版本基于重定向的服务器端请求伪造漏洞
+服务器端请求伪造</description>
 </item>
 <item>
-<title>Ransomware Group Atlas Hits: Alkeme Insurance Services</title>
-<link>https://www.hookphish.com/blog/ransomware-group-atlas-hits-alkeme-insurance-services/</link>
-<guid isPermaLink="false">c9350c31407906c434fdec289621e363</guid>
-<pubDate>Mon, 28 Dec 2026 23:50:15 GMT</pubDate>
+<title>（CVE-2026-161408）Koillection 共享页面灯箱标题存储型跨站脚本漏洞</title>
+<link>https://vip.tophant.com/detail/2137792275319754752</link>
+<guid isPermaLink="false">6680da868645a09af449007f81b49d22</guid>
+<pubDate>Tue, 29 Dec 2026 05:20:03 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-161408）Koillection 共享页面灯箱标题存储型跨站脚本漏洞
+跨站脚本攻击</description>
+</item>
+<item>
+<title>CVE-2026-161408 · Koillection before 1.9.0 allows stored cross-site scripting (XSS) in lightbox captions on shared item and signature pages. An authenticated user can store HTML</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161408</link>
+<guid isPermaLink="false">56c11c2b7ca455caf9e50d24ea63ecca</guid>
+<pubDate>Tue, 29 Dec 2026 05:20:03 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Koillection before 1.9.0 allows stored cross-site scripting (XSS) in lightbox captions on shared item and signature pages. An authenticated user can store HTML in a datum label or an item name. Koillection writes that value into the data-sub-html attribute of lightbox anchors, which Twig escapes for the attribute context, but lightGallery reads the decoded attribute value and inserts the caption as HTML with .html(subHtml). When a visitor opens the gallery on the shared page, including an anonymous visitor or an administrator, attacker-controlled JavaScript executes in the Koillection origin. With an authenticated victim, the script can read CSRF tokens, change the victim's password, and, for an administrator, take over the instance. No CSP is set on application pages. This is fixed in Koillection 1.9.0 by escaping the caption values.</description>
+</item>
+<item>
+<title>（CVE-2026-156989）timeline_add函数权限校验不当导致仅需READ_RESULTS权限即可修改超级时间线</title>
+<link>https://vip.tophant.com/detail/2137792275282006016</link>
+<guid isPermaLink="false">903adb30dd22c29d83393e93f86c6059</guid>
+<pubDate>Tue, 29 Dec 2026 05:20:01 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-156989）timeline_add函数权限校验不当导致仅需READ_RESULTS权限即可修改超级时间线
+授权不当</description>
+</item>
+<item>
+<title>CVE-2026-156989 · The timeline_add() VQL function writes a child timeline into a notebook’s super timeline. It only requires the READ_RESULTS permission, even though it is able t</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-156989</link>
+<guid isPermaLink="false">0daaba56fc3302199a1beedc9c0bc891</guid>
+<pubDate>Tue, 29 Dec 2026 05:20:01 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+The timeline_add() VQL function writes a child timeline into a notebook’s super timeline. It only requires the READ_RESULTS permission, even though it is able to modify the timeline.</description>
+</item>
+<item>
+<title>（CVE-2026-156987）Velociraptor http_client() 插件错误信息回显导致托管秘密泄露</title>
+<link>https://vip.tophant.com/detail/2137792275063902209</link>
+<guid isPermaLink="false">d6065f98e96502a64fc144453ac4d72c</guid>
+<pubDate>Tue, 29 Dec 2026 05:20:00 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-156987）Velociraptor http_client() 插件错误信息回显导致托管秘密泄露
+错误信息导致信息泄露</description>
+</item>
+<item>
+<title>CVE-2026-156987 · Velociraptor allows for managed secrets to be shared with users. Users should not be able to see the content of the secret (e.g. URL parameters, authorization h</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-156987</link>
+<guid isPermaLink="false">cb31100d5af94bee49d39a4d144cc580</guid>
+<pubDate>Tue, 29 Dec 2026 05:20:00 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Velociraptor allows for managed secrets to be shared with users. Users should not be able to see the content of the secret (e.g. URL parameters, authorization headers etc). However the http_client() plugin echos some of the errors generated by the underlying Golang library which may include the URLs actually used. This leads to leaking of some of the secret fields (like URL, GET parameters).</description>
+</item>
+<item>
+<title>（CVE-2026-156988）VQL query()插件模拟权限可冒充Root组织管理员执行敏感插件并影响其他组织</title>
+<link>https://vip.tophant.com/detail/2137792275063902211</link>
+<guid isPermaLink="false">c1f18ff249c9a298471c95e22f454e80</guid>
+<pubDate>Tue, 29 Dec 2026 05:20:00 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-156988）VQL query()插件模拟权限可冒充Root组织管理员执行敏感插件并影响其他组织
+权限管理不当</description>
+</item>
+<item>
+<title>CVE-2026-156988 · The VQL query() plugin allows a user to run a query as another user given they have the impersonation permission. By impersonating an Root org admin, a user can</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-156988</link>
+<guid isPermaLink="false">855d5c96a62f1e1c6f1a6914fee02206</guid>
+<pubDate>Tue, 29 Dec 2026 05:20:00 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+The VQL query() plugin allows a user to run a query as another user given they have the impersonation permission. By impersonating an Root org admin, a user can run some sensitive plugins like (org_create, org_delete, user_grant etc) and affect orgs outside their control.</description>
+</item>
+<item>
+<title>Ransomware Group Paradox Hits: KKR</title>
+<link>https://www.hookphish.com/blog/ransomware-group-paradox-hits-kkr/</link>
+<guid isPermaLink="false">3c74271fe04baf1f98db2e51a370ce41</guid>
+<pubDate>Tue, 29 Dec 2026 04:40:24 GMT</pubDate>
 <category>安全资讯</category>
 <category>HookPhish</category>
 <description>HookPhish · 安全资讯 · 未知
-Summary In the latest cybersecurity news, Alkeme Insurance Services — an organization based in US — has fallen victim to a ransomware attack conducted…
-The post Ransomware Group Atlas Hits: Alkeme Insurance Services appeared first on HookPh</description>
+Summary In the latest cybersecurity news, KKR — an organization based in US — has fallen victim to a ransomware attack conducted by the…
+The post Ransomware Group Paradox Hits: KKR appeared first on HookPhish.</description>
 </item>
 <item>
-<title>Ransomware Group Atlas Hits: Franklin Street</title>
-<link>https://www.hookphish.com/blog/ransomware-group-atlas-hits-franklin-street/</link>
-<guid isPermaLink="false">117c2d6b0069fa085da6b7af014f6306</guid>
-<pubDate>Mon, 28 Dec 2026 23:50:09 GMT</pubDate>
-<category>安全资讯</category>
-<category>HookPhish</category>
-<description>HookPhish · 安全资讯 · 未知
-Summary In the latest cybersecurity news, Franklin Street — an organization based in US — has fallen victim to a ransomware attack conducted by…
-The post Ransomware Group Atlas Hits: Franklin Street appeared first on HookPhish.</description>
-</item>
-<item>
-<title>Any reader can crash the whole server process through SearchFile</title>
-<link>https://vip.tophant.com/detail/2137724834661142528</link>
-<guid isPermaLink="false">231800746a71ab25810568e9f9d312b1</guid>
-<pubDate>Mon, 28 Dec 2026 23:43:13 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-Any reader can crash the whole server process through SearchFile
-未捕获异常
-整数溢出</description>
-</item>
-<item>
-<title>trace() exposes all orgs' recent queries and server logs without permission</title>
-<link>https://vip.tophant.com/detail/2137724879187873792</link>
-<guid isPermaLink="false">cd42c9ecad0b3f4ad335cc8c7b6d232d</guid>
-<pubDate>Mon, 28 Dec 2026 23:39:25 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-trace() exposes all orgs' recent queries and server logs without permission
-失效的身份认证</description>
-</item>
-<item>
-<title>Insecure token generation</title>
-<link>https://vip.tophant.com/detail/2137724835059601408</link>
-<guid isPermaLink="false">b87491cb709fcb9d89ac8caf6a76dd09</guid>
-<pubDate>Mon, 28 Dec 2026 23:33:41 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-Insecure token generation
-可通过观察状态预测</description>
-</item>
-<item>
-<title>starl() lets users without NETWORK make server-side HTTP requests (SSRF)</title>
-<link>https://vip.tophant.com/detail/2137724879129153536</link>
-<guid isPermaLink="false">0ec6f153d0b02947f52b074316c4d998</guid>
-<pubDate>Mon, 28 Dec 2026 23:32:54 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-starl() lets users without NETWORK make server-side HTTP requests (SSRF)
-失效的身份认证</description>
-</item>
-<item>
-<title>Scan destination validation</title>
-<link>https://vip.tophant.com/detail/2137724854709915648</link>
-<guid isPermaLink="false">9bdd5d04535d337efbbf0719946fc2bd</guid>
-<pubDate>Mon, 28 Dec 2026 23:30:52 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-Scan destination validation
-文件包含</description>
-</item>
-<item>
-<title>Insufficient restrictions on card number conversion scripts</title>
-<link>https://vip.tophant.com/detail/2137724854768635904</link>
-<guid isPermaLink="false">1af7387312d4bf79efd1fc6aa644a2d0</guid>
-<pubDate>Mon, 28 Dec 2026 23:27:31 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-Insufficient restrictions on card number conversion scripts
-不安全的默认变量初始化</description>
-</item>
-<item>
-<title>Sensitive settings exposure</title>
-<link>https://vip.tophant.com/detail/2137724854693138432</link>
-<guid isPermaLink="false">8fc77ec1353d9922d743e27b9c929f48</guid>
-<pubDate>Mon, 28 Dec 2026 23:26:13 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-Sensitive settings exposure
-不完整的黑名单</description>
-</item>
-<item>
-<title>Configuration can be changed by non-privileged users</title>
-<link>https://vip.tophant.com/detail/2137724854680555520</link>
-<guid isPermaLink="false">6f2e3bac62bd495641b15efc37655348</guid>
-<pubDate>Mon, 28 Dec 2026 23:24:06 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-Configuration can be changed by non-privileged users
-访问控制粒度不足</description>
-</item>
-<item>
-<title>Privilege escalation via improper Unicode handling</title>
-<link>https://vip.tophant.com/detail/2137724854751858688</link>
-<guid isPermaLink="false">bb692949ecc3dad01c7a6ae98ba34ce4</guid>
-<pubDate>Mon, 28 Dec 2026 23:21:32 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-Privilege escalation via improper Unicode handling
-Unicode编码处理不当</description>
-</item>
-<item>
-<title>（CVE-2026-161320）node-forge 重复扩展OID导致证书链验证绕过漏洞</title>
-<link>https://vip.tophant.com/detail/2137701733890134016</link>
-<guid isPermaLink="false">8a79088296ffd4e43349ba0a635f178c</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:37 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-161320）node-forge 重复扩展OID导致证书链验证绕过漏洞
-不正确的证书校验</description>
-</item>
-<item>
-<title>CVE-2026-161320 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, pki.verifyCertificateChain() accepts certif</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161320</link>
-<guid isPermaLink="false">22cf6eeb87ec4397d68b034eaddf378b</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:37 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, pki.verifyCertificateChain() accepts certificates containing duplicate extension OIDs and cert.getExtension() uses only the first matching copy. A requester whose issuing CA copies requested extensions and then appends its own restrictions can place permissive basicConstraints and keyUsage values first, causing node-forge to accept the resulting certificate as a CA or to ignore a later pathLenConstraint and enabling unauthorized certificate or subordinate-CA issuance. This issue is fixed in version 1.4.5.</description>
-</item>
-<item>
-<title>CVE-2026-161316 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, the AES-GCM mode of forge.cipher accepts an</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161316</link>
-<guid isPermaLink="false">fd7d1d839662c1c44ece2e64a9135780</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:36 GMT</pubDate>
+<title>CVE-2026-161378 · ZTE Z80 Ultra has an improper access control vulnerability in its location-related interface. Successful exploitation may compromise confidentiality.</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161378</link>
+<guid isPermaLink="false">7e96e3e849b1f95c89fb96d6c53b1c9d</guid>
+<pubDate>Tue, 29 Dec 2026 04:18:11 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
 <description>NVD · 漏洞库 · 中危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, the AES-GCM mode of forge.cipher accepts an empty initialization vector and converts unsupported IV or additional-data types to an empty buffer. Encryption with an empty IV reveals the GHASH key through the tag of an empty message and reuses a keystream across messages, allowing an attacker who observes affected ciphertexts to derive plaintext relationships and forge authenticated ciphertext under the same key; decryption alone does not expose the GHASH key. This issue is fixed in version 1.4.5.</description>
+ZTE Z80 Ultra has an improper access control vulnerability in its location-related interface. Successful exploitation may compromise confidentiality.</description>
 </item>
 <item>
-<title>CVE-2026-161319 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() applie</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161319</link>
-<guid isPermaLink="false">f2440f2eac42096b99d089eab6e0b862</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:36 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() applies the issuing trust anchor's nameConstraints only when the last supplied certificate is not self-issued. A holder of the constrained anchor key can create a different self-issued certificate with the anchor's name, or a rollover-style CA certificate and leaf, so certificates below it are accepted for names outside the anchor's permitted scope even though the anchor still verifies the final signature. This issue is fixed in version 1.4.5.</description>
-</item>
-<item>
-<title>CVE-2026-161315 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 0.9.1 until 1.4.5, a forge.tls client using TLS 1.1 AE</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161315</link>
-<guid isPermaLink="false">ee3759d0cfbb34ef62623bc977be4d11</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:36 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 0.9.1 until 1.4.5, a forge.tls client using TLS 1.1 AES-CBC reads the first 16 bytes of an encrypted record as the explicit IV without first checking the fragment length. A malicious server or on-path attacker can send a record with a zero-to-fifteen-byte fragment before MAC validation, causing connection.process() to throw an uncaught invalid-IV-length error and potentially terminate the Node.js process; forge.tls servers and TLS 1.0 connections are not affected. This issue is fixed in version 1.4.5.</description>
-</item>
-<item>
-<title>CVE-2026-161318 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() checks</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161318</link>
-<guid isPermaLink="false">e7753aa440884d33790b054efade3e68</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:36 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() checks only subjectAltName extensions using OID 2.5.29.17 even though node-forge also parses deprecated OID 2.5.29.7 under the same extension name. A constrained CA holder can place a forbidden name in the deprecated extension and an allowed name in the current extension so verification checks only the allowed name while cert.getExtension('subjectAltName') returns the unchecked forbidden name to the application. This issue is fixed in version 1.4.5.</description>
-</item>
-<item>
-<title>（CVE-2026-161316）node-forge AES-GCM 接受空初始化向量导致 GHASH 密钥泄露与认证密文伪造漏洞</title>
-<link>https://vip.tophant.com/detail/2137701732300492800</link>
-<guid isPermaLink="false">df640a399facd69f7ec0aebd865d8c14</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:36 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-161316）node-forge AES-GCM 接受空初始化向量导致 GHASH 密钥泄露与认证密文伪造漏洞
-未正确校验输入</description>
-</item>
-<item>
-<title>（CVE-2026-161319）node-forge 证书链验证中 nameConstraints 约束绕过漏洞</title>
-<link>https://vip.tophant.com/detail/2137701732908666880</link>
-<guid isPermaLink="false">b5ccc7462756dab5f15b7f95de806d0c</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:36 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-161319）node-forge 证书链验证中 nameConstraints 约束绕过漏洞
-不正确的证书校验</description>
-</item>
-<item>
-<title>（CVE-2026-161318）node-forge 证书链验证未检查弃用的 subjectAltName 扩展导致名称约束绕过</title>
-<link>https://vip.tophant.com/detail/2137701732610871296</link>
-<guid isPermaLink="false">9cda7cbcb387944a0d3dffdd28aa988c</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:36 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-161318）node-forge 证书链验证未检查弃用的 subjectAltName 扩展导致名称约束绕过
-不正确的证书校验</description>
-</item>
-<item>
-<title>（CVE-2026-161315）node-forge TLS 1.1 AES-CBC 客户端未校验加密记录片段长度导致未捕获异常和进程崩溃</title>
-<link>https://vip.tophant.com/detail/2137701732153692160</link>
-<guid isPermaLink="false">8b829f75244ed5f539804c6c995b0b45</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:36 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-161315）node-forge TLS 1.1 AES-CBC 客户端未校验加密记录片段长度导致未捕获异常和进程崩溃
-未捕获异常</description>
-</item>
-<item>
-<title>（CVE-2026-161317）node-forge 证书链验证中目录名解码与 URI 主机解析不一致导致受限 CA 约束绕过</title>
-<link>https://vip.tophant.com/detail/2137701732451487744</link>
-<guid isPermaLink="false">76a31ff2339f723ba05ca3662d71f0e9</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:36 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-161317）node-forge 证书链验证中目录名解码与 URI 主机解析不一致导致受限 CA 约束绕过
-不正确的证书校验</description>
-</item>
-<item>
-<title>CVE-2026-161317 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compar</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161317</link>
-<guid isPermaLink="false">4c93922aa451e785036e2d1405fe021c</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:36 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares directoryName attributes without decoding UTF8String, BMPString, UniversalString, and TeletexString values consistently, and extracts some URI hosts differently from WHATWG URL parsers. A constrained CA holder can issue a certificate whose excluded or nonpermitted name node-forge compares as a different value, while the application or another component interprets the intended directory name or URI host, causing the certificate to be accepted outside the CA's permitted scope. This issue is fixed in version 1.4.5.</description>
-</item>
-<item>
-<title>CVE-2026-161306 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, pki.rsa.generateKeyPair(), pki.rsa.createKe</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161306</link>
-<guid isPermaLink="false">f9e9057a6d51f23976cea2a157d04704</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:35 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, pki.rsa.generateKeyPair(), pki.rsa.createKeyPairGenerationState(), and pki.rsa.stepKeyPairGenerationState() do not validate the public exponent or modulus bit size. An application that passes attacker-controlled values can enter a nonterminating prime search for an even or non-integer exponent or a tiny or non-integer key size, blocking the calling thread at full CPU; other invalid exponents can produce unusable keys. This issue is fixed in version 1.4.5.</description>
-</item>
-<item>
-<title>CVE-2026-161314 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, a forge.tls connection with sessionCache st</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161314</link>
-<guid isPermaLink="false">b20a939f87bc4214abcc378475f77c2c</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:35 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, a forge.tls connection with sessionCache stores its session when closed even if the handshake did not complete and no master secret exists. A remote peer can interrupt a handshake with close_notify, then cause that incomplete session to be resumed so process() or handshake() dereferences the missing secret and throws an uncaught TypeError, potentially terminating a Node.js server or client process. This issue is fixed in version 1.4.5.</description>
-</item>
-<item>
-<title>（CVE-2026-161308）node-forge RC2 解密 PKCS#7 填充校验不当导致明文可被截断</title>
-<link>https://vip.tophant.com/detail/2137701731369357312</link>
-<guid isPermaLink="false">a0abb8f045bbe1bc4f1cc6274c6ba779</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:35 GMT</pubDate>
+<title>（CVE-2026-161379）中兴Z80 Ultra应用中心链接重定向入口访问控制不当漏洞</title>
+<link>https://vip.tophant.com/detail/2137792275068096512</link>
+<guid isPermaLink="false">4c367115f8a4993c79079d4bf2a86a91</guid>
+<pubDate>Tue, 29 Dec 2026 04:18:11 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
 <description>斗象漏洞情报 · 威胁情报 · 低危
-（CVE-2026-161308）node-forge RC2 解密 PKCS#7 填充校验不当导致明文可被截断
-未正确校验输入</description>
-</item>
-<item>
-<title>CVE-2026-161312 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, forge.form.serialize() follows inherited pr</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161312</link>
-<guid isPermaLink="false">925f10799bb9338ecdccbb7aee8046ec</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:35 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, forge.form.serialize() follows inherited properties while building its result from bracketed or dotted form field names. A page using the forge.all browser bundle and jQuery can have Object.prototype or Object modified when attacker-controlled HTML contributes a field name containing proto or constructor[prototype], allowing inherited authorization-like flags or methods to be changed and page logic or availability to be affected. This issue is fixed in version 1.4.5.</description>
-</item>
-<item>
-<title>CVE-2026-161305 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, asn1.oidToDer() parses OID arcs with parseI</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161305</link>
-<guid isPermaLink="false">917126fb5d412f57aa938248264fdfce</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:35 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, asn1.oidToDer() parses OID arcs with parseInt() and accepts trailing text, signs, spaces, leading zeros, empty arcs, and values without decimal digits. An application that validates an attacker-controlled OID string with an allow or deny list and then passes it to node-forge can encode a different security-sensitive OID, such as basicConstraints or a signature algorithm, than the text it checked. This issue is fixed in version 1.4.5.</description>
-</item>
-<item>
-<title>（CVE-2026-161312）node-forge 表单序列化原型污染漏洞</title>
-<link>https://vip.tophant.com/detail/2137701731763621888</link>
-<guid isPermaLink="false">7f523fe2fc59680f71c99a04318a5e2f</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:35 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-161312）node-forge 表单序列化原型污染漏洞
-对象原型属性修改不当控制（'原型污染'）</description>
-</item>
-<item>
-<title>（CVE-2026-161306）node-forge RSA密钥生成未验证公钥指数和模数位大小导致拒绝服务</title>
-<link>https://vip.tophant.com/detail/2137701731268694016</link>
-<guid isPermaLink="false">51a880798853dc1095d1a4b86d10ebe6</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:35 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 低危
-（CVE-2026-161306）node-forge RSA密钥生成未验证公钥指数和模数位大小导致拒绝服务
-资源管理不当导致资源耗尽</description>
-</item>
-<item>
-<title>（CVE-2026-161314）node-forge TLS会话缓存未完成握手可导致未捕获TypeError并引发拒绝服务</title>
-<link>https://vip.tophant.com/detail/2137701731910422528</link>
-<guid isPermaLink="false">440b6d3f71a3733b119ec3b8354175fd</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:35 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-161314）node-forge TLS会话缓存未完成握手可导致未捕获TypeError并引发拒绝服务
-未捕获异常</description>
-</item>
-<item>
-<title>（CVE-2026-161305）node-forge asn1.oidToDer() OID解析不当导致安全敏感OID校验绕过</title>
-<link>https://vip.tophant.com/detail/2137701730647937024</link>
-<guid isPermaLink="false">42073712f6f2c96deefcb4651c86d594</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:35 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 低危
-（CVE-2026-161305）node-forge asn1.oidToDer() OID解析不当导致安全敏感OID校验绕过
-未正确校验输入</description>
-</item>
-<item>
-<title>CVE-2026-161308 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, forge.rc2 decryption accepts PKCS#7 padding</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161308</link>
-<guid isPermaLink="false">0353a4cd14d7eb3380db6acab0c07e79</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:35 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, forge.rc2 decryption accepts PKCS#7 padding with a zero count, a count larger than the eight-byte block, or mismatched padding bytes. An attacker who can modify RC2-CBC ciphertext used by encrypted PKCS#8 or legacy PEM private keys, PKCS#12 content without an effective MAC, or direct RC2 callers can make malformed ciphertext appear valid and can remove up to 255 trailing plaintext bytes without knowing the key. This issue is fixed in version 1.4.5.</description>
-</item>
-<item>
-<title>（CVE-2026-161304）node-forge RSA公钥验证与加密未限制模数和公钥指数大小导致拒绝服务</title>
-<link>https://vip.tophant.com/detail/2137701729444171776</link>
-<guid isPermaLink="false">f7a9aff0404b37946f13f4639c0764e6</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:34 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-161304）node-forge RSA公钥验证与加密未限制模数和公钥指数大小导致拒绝服务
-资源管理不当导致资源耗尽</description>
-</item>
-<item>
-<title>CVE-2026-161292 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, pkcs12.pkcs12FromAsn1(), pki.decryptPrivate</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161292</link>
-<guid isPermaLink="false">e33a856aa105c97070c38570d015e620</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:34 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, pkcs12.pkcs12FromAsn1(), pki.decryptPrivateKeyInfo(), and pki.decryptRsaPrivateKey() perform synchronous key derivation using attacker-controlled PKCS#12 MAC, PBES2, or PKCS#12 PBE iteration counts without an upper bound. A file of only a few hundred bytes can request billions of iterations or a count parsed as Infinity, blocking the process for hours or indefinitely before password or MAC validity is established. This issue is fixed in version 1.4.5.</description>
-</item>
-<item>
-<title>（CVE-2026-161288）node-forge 通配符证书名称约束绕过导致主机冒充漏洞</title>
-<link>https://vip.tophant.com/detail/2137701730408861696</link>
-<guid isPermaLink="false">de0f9b4482b66ab8eca6a4e45f325e89</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:34 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-161288）node-forge 通配符证书名称约束绕过导致主机冒充漏洞
-不正确的证书校验</description>
-</item>
-<item>
-<title>CVE-2026-161288 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compar</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161288</link>
-<guid isPermaLink="false">915d80dd022758e4eb22f1884a7494a7</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:34 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares wildcard dNSName values literally with excluded name-constraint subtrees. A constrained CA holder can issue a certificate such as a wildcard for a parent domain that node-forge accepts even though application host matching treats it as valid for a specifically excluded host, enabling impersonation of a name the CA was forbidden to certify. This issue is fixed in version 1.4.5.</description>
-</item>
-<item>
-<title>（CVE-2026-161291）node-forge ASN.1解析BIT STRING存在二次复杂度拒绝服务漏洞</title>
-<link>https://vip.tophant.com/detail/2137701728072634368</link>
-<guid isPermaLink="false">742a35191f179b7f450410cf52173ee7</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:34 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-161291）node-forge ASN.1解析BIT STRING存在二次复杂度拒绝服务漏洞
-资源管理不当导致资源耗尽</description>
-</item>
-<item>
-<title>CVE-2026-161304 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, RSA public-key verify() and encrypt() opera</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161304</link>
-<guid isPermaLink="false">6ab8986ff24c7c38f0f1917b6308243e</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:34 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, RSA public-key verify() and encrypt() operations do not limit the modulus or public exponent size accepted from certificates, certificate requests, or direct key construction. An unauthenticated peer can supply a small certificate containing a costly RSA public exponent or modulus so certificate-chain, TLS, or CSR verification performs seconds or minutes of synchronous modular exponentiation before rejecting the input, blocking the JavaScript event loop. This issue is fixed in version 1.4.5.</description>
-</item>
-<item>
-<title>（CVE-2026-161292）node-forge 的 PKCS#12/PBES2 密钥派生迭代次数缺乏上限，使用攻击者可控参数会导致进程阻塞与拒绝服务</title>
-<link>https://vip.tophant.com/detail/2137701728580145152</link>
-<guid isPermaLink="false">47d32b4ffc5549690ca6dbdd2c5381ad</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:34 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-161292）node-forge 的 PKCS#12/PBES2 密钥派生迭代次数缺乏上限，使用攻击者可控参数会导致进程阻塞与拒绝服务
-资源管理不当导致资源耗尽</description>
-</item>
-<item>
-<title>CVE-2026-161290 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compar</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161290</link>
-<guid isPermaLink="false">3bd6bdc48ca52a6e3b38f029baf3b930</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:34 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares dNSName, rfc822Name, URI host, and commonName values with name constraints without normalizing a trailing dot. A constrained CA holder can issue a certificate for a fully qualified name ending in a dot that node-forge treats as outside an excluded subtree while common host-name parsers treat it as the excluded host, enabling forbidden-host impersonation. This issue is fixed in version 1.4.5.</description>
-</item>
-<item>
-<title>（CVE-2026-161290）node-forge 证书名称约束验证未规范化末尾点导致绕过</title>
-<link>https://vip.tophant.com/detail/2137701727917445120</link>
-<guid isPermaLink="false">28341226ee55fc4625428bd3a0897f53</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:34 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-161290）node-forge 证书名称约束验证未规范化末尾点导致绕过
-不正确的证书校验</description>
-</item>
-<item>
-<title>CVE-2026-161291 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, asn1.fromDer() bounds speculative decoding</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161291</link>
-<guid isPermaLink="false">052699353bcccd9e412929b27189ec1a</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:34 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, asn1.fromDer() bounds speculative decoding of a primitive BIT STRING by the bytes remaining in the enclosing ASN.1 structure instead of the BIT STRING's own length. A sequence of small BIT STRING values that begin an indefinite-length constructed value makes each decode rescan following siblings, causing quadratic parsing time and allowing tens of kilobytes of untrusted DER or PEM to block the JavaScript event loop for seconds across certificate, key, CSR, PKCS#7, PKCS#12, and forge.tls parsing. This issue is fixed in version 1.4.5.</description>
-</item>
-<item>
-<title>CVE-2026-161287 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. In 1.4.5, pki.verifyCertificateChain() repeatedly scans lon</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161287</link>
-<guid isPermaLink="false">b06ca9bd4ac022a30455ebe6ced36ea9</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:33 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. In 1.4.5, pki.verifyCertificateChain() repeatedly scans long commonName and dNSName values while checking wildcard names against excluded name-constraint subtrees. An unauthenticated TLS peer or certificate submitter can provide an untrusted chain containing either a very long commonName made of asterisk characters, which is slow even with one excluded subtree, or a long dNSName checked against many excluded subtrees. Either case can cause seconds of synchronous CPU work and block the JavaScript event loop before trust rejection. This issue is fixed in version 1.4.6.</description>
-</item>
-<item>
-<title>（CVE-2026-161287）node-forge 证书链验证通配符名称约束检查存在拒绝服务漏洞</title>
-<link>https://vip.tophant.com/detail/2137701728940855296</link>
-<guid isPermaLink="false">8e73989956ff755ae00250f2b2c4b173</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:33 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-161287）node-forge 证书链验证通配符名称约束检查存在拒绝服务漏洞
-算法低效导致性能损耗</description>
-</item>
-<item>
-<title>CVE-2026-160790 · MikoPBX through 2026.11.1 contains an unauthenticated path traversal vulnerability in the /pbxcore/api/cdr/v2/playback endpoint, where the nginx location valida</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160790</link>
-<guid isPermaLink="false">83b51114bd2b8d759ef4f1c0ee8f669a</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:33 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-MikoPBX through 2026.11.1 contains an unauthenticated path traversal vulnerability in the /pbxcore/api/cdr/v2/playback endpoint, where the nginx location validates the view parameter and then removes every occurrence of the document root from it with string.gsub, allowing the removal to reassemble traversal sequences and blocked file extensions after validation. Unauthenticated remote attackers can read arbitrary files from the appliance, including /etc/passwd and the mikopbx.db configuration database that stores SIP trunk and extension credentials. This vulnerability bypasses the fixes for GHSA-29cw-5q24-xq86 and GHSA-v6rc-m82g-g2hx. Exploitation evidence was first observed by VulnCheck Canary Intelligence on 2026-12-19.</description>
-</item>
-<item>
-<title>（CVE-2026-160790）MikoPBX 未认证路径遍历任意文件读取漏洞</title>
-<link>https://vip.tophant.com/detail/2137701727808393216</link>
-<guid isPermaLink="false">5b6dbc71e23b21528c72ae2e4f183bf8</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:33 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-160790）MikoPBX 未认证路径遍历任意文件读取漏洞
-路径遍历</description>
-</item>
-<item>
-<title>CVE-2026-158422 · A second-order OS command injection vulnerability exists in the TMP IPv6 firewall configuration controller of Deco W8100 V1.6. An authenticated administrator ca</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-158422</link>
-<guid isPermaLink="false">a886fb5e7d80ff8d8d54960d243f37fd</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:32 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-A second-order OS command injection vulnerability exists in the TMP IPv6 firewall configuration controller of Deco W8100 V1.6. An authenticated administrator can exploit this vulnerability by injecting shell syntax into a firewall rule's protocol field and subsequently modifying or deleting the rule. Successful exploitation may allow arbitrary OS command execution with root privileges.</description>
-</item>
-<item>
-<title>（CVE-2026-158422）Deco W8100 TMP IPv6防火墙配置控制器二阶OS命令注入漏洞</title>
-<link>https://vip.tophant.com/detail/2137701727426711553</link>
-<guid isPermaLink="false">1f63ac878a611309947bd94db27ce424</guid>
-<pubDate>Mon, 28 Dec 2026 23:18:32 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-158422）Deco W8100 TMP IPv6防火墙配置控制器二阶OS命令注入漏洞
-操作系统命令注入</description>
-</item>
-<item>
-<title>（CVE-2026-160619）PaperCut MF 设备集成反序列化不受信任数据导致远程代码执行</title>
-<link>https://vip.tophant.com/detail/2137724854735081472</link>
-<guid isPermaLink="false">545173a4be3d26a40f7e499a6ecd5eb9</guid>
-<pubDate>Mon, 28 Dec 2026 23:17:01 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-（CVE-2026-160619）PaperCut MF 设备集成反序列化不受信任数据导致远程代码执行
-不安全的反序列化</description>
-</item>
-<item>
-<title>（CVE-2026-161324）Exim SMTP接收状态机中BDAT分块处理不当导致守护进程崩溃</title>
-<link>https://vip.tophant.com/detail/2137724859818577920</link>
-<guid isPermaLink="false">381d9fe63be645a800aa12401308c977</guid>
-<pubDate>Mon, 28 Dec 2026 23:15:04 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-161324）Exim SMTP接收状态机中BDAT分块处理不当导致守护进程崩溃
-外部控制关键状态数据</description>
-</item>
-<item>
-<title>（CVE-2026-161286）node-forge TLS 证书警报先于连接失败状态发送导致同步重入绕过证书验证</title>
-<link>https://vip.tophant.com/detail/2137701727225384960</link>
-<guid isPermaLink="false">b883407ae861405f635e7492024e51e3</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:33 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-161286）node-forge TLS 证书警报先于连接失败状态发送导致同步重入绕过证书验证
-不正确的证书校验</description>
-</item>
-<item>
-<title>（CVE-2026-80070）WordPress MasterStudy LMS插件wpcfto_upload_file AJAX动作缺少授权检查漏洞</title>
-<link>https://vip.tophant.com/detail/2137701727426711552</link>
-<guid isPermaLink="false">99cb642b239da3dd458c90169c08fead</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:33 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-80070）WordPress MasterStudy LMS插件wpcfto_upload_file AJAX动作缺少授权检查漏洞
+（CVE-2026-161379）中兴Z80 Ultra应用中心链接重定向入口访问控制不当漏洞
 缺少授权</description>
 </item>
 <item>
-<title>CVE-2026-161286 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, forge.tls sends a fatal certificate alert t</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161286</link>
-<guid isPermaLink="false">2b863b0ed05aa15579f29d18ceace4b2</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:33 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, forge.tls sends a fatal certificate alert through tlsDataReady before marking the connection failed. If an application's tlsDataReady handler synchronously passes the peer's reply back to process(), an untrusted peer can continue and complete the handshake, exchange application data, and potentially cache the refused session, allowing server impersonation or client-certificate bypass depending on endpoint role. This issue is fixed in version 1.4.6.</description>
-</item>
-<item>
-<title>CVE-2026-80070 · MasterStudy LMS plugin for WordPress through 3.7.62 contains a missing authorization vulnerability in the wpcfto_upload_file AJAX action, which relies only on a</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-80070</link>
-<guid isPermaLink="false">1a06320d5ce181eea58dd2912319fdeb</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:33 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-MasterStudy LMS plugin for WordPress through 3.7.62 contains a missing authorization vulnerability in the wpcfto_upload_file AJAX action, which relies only on a nonce that the plugin prints on every front-end page for all users and performs no capability check. Attackers with any authenticated account, including Subscribers, can invoke the upload handler and trigger an uncaught PHP fatal error on demand, degrading availability and disclosing filesystem paths when error display is enabled.</description>
-</item>
-<item>
-<title>（CVE-2026-161283）node-forge TLS会话恢复客户端认证绕过漏洞</title>
-<link>https://vip.tophant.com/detail/2137701726860480512</link>
-<guid isPermaLink="false">e3542cc465bf85f329c54e761b7b5060</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:32 GMT</pubDate>
+<title>（CVE-2026-161378）中兴Z80 Ultra位置相关接口访问控制不当漏洞</title>
+<link>https://vip.tophant.com/detail/2137792275063902213</link>
+<guid isPermaLink="false">2aea8f84963d1c55532a4087c22e5f92</guid>
+<pubDate>Tue, 29 Dec 2026 04:18:11 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
 <description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-161283）node-forge TLS会话恢复客户端认证绕过漏洞
-失效的身份认证</description>
+（CVE-2026-161378）中兴Z80 Ultra位置相关接口访问控制不当漏洞
+不当访问控制</description>
 </item>
 <item>
-<title>（CVE-2026-161280）ArangoDB Foxx服务归档解压路径穿越导致任意文件写入漏洞</title>
-<link>https://vip.tophant.com/detail/2137701726642376704</link>
-<guid isPermaLink="false">e16a91a32cc639bac7c86a372ef5e72b</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:32 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-161280）ArangoDB Foxx服务归档解压路径穿越导致任意文件写入漏洞
-路径遍历</description>
-</item>
-<item>
-<title>CVE-2026-161280 · ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.0 until 3.12.10, Foxx service archive extraction does not adequately</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161280</link>
-<guid isPermaLink="false">b8c413ecdb6f1922c3e013b22c27a8da</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:32 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.0 until 3.12.10, Foxx service archive extraction does not adequately ensure that an archive entry's resolved output path remains within the intended service directory. An authenticated user with read-write access to the target database can submit a service archive that writes extracted content to arbitrary paths accessible to the arangod process, even when the service installation ultimately fails, causing integrity and availability impact. This issue is fixed in version 3.12.10.</description>
-</item>
-<item>
-<title>（CVE-2026-161282）ArangoDB 复制批次接口 TTL 无上限导致 RocksDB WAL 无法回收与磁盘耗尽漏洞</title>
-<link>https://vip.tophant.com/detail/2137701726814343168</link>
-<guid isPermaLink="false">b3db4d2e4ba6cac626dd9aa5c3fbda78</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:32 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-161282）ArangoDB 复制批次接口 TTL 无上限导致 RocksDB WAL 无法回收与磁盘耗尽漏洞
-资源分配未做限制</description>
-</item>
-<item>
-<title>（CVE-2026-161285）node-forge 对 ASN.1 BMPString 与 OCTET STRING 解析不一致导致 PKCS#12 篡改及非预期证书内容验证绕过</title>
-<link>https://vip.tophant.com/detail/2137701727019864064</link>
-<guid isPermaLink="false">afa0ed2e0c970e1d2d0efcf2c5b22ac1</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:32 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-161285）node-forge 对 ASN.1 BMPString 与 OCTET STRING 解析不一致导致 PKCS#12 篡改及非预期证书内容验证绕过
-数据加密签名验证不当</description>
-</item>
-<item>
-<title>CVE-2026-161281 · ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.11, POST /_api/tasks accepts a client-controlled isSystem flag an</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161281</link>
-<guid isPermaLink="false">99a33c35432055323eae3f010d883a28</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:32 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.11, POST /_api/tasks accepts a client-controlled isSystem flag and uses it to select the unrestricted internal JavaScript security context without checking that the caller is internal. Any authenticated user with write access to one database can run a task with the arangod process's filesystem and outbound-network privileges, allowing host file access and server compromise. This issue is fixed in version 3.12.11.</description>
-</item>
-<item>
-<title>CVE-2026-161285 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, node-forge accepts ASN.1 BMPString values w</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161285</link>
-<guid isPermaLink="false">929796b634908ccf26d0e5b7fac20466</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:32 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, node-forge accepts ASN.1 BMPString values where OCTET STRING values are required for constructed PKCS#7 data in PKCS#12 files, X.509 or CSR extension values, and certificates in PKCS#12 certificate bags. Because hashing reads the 16-bit BMPString characters differently from the subsequent parsers, a MAC or signature can validate data that is parsed as a different certificate or extension, allowing PKCS#12 modification or issuance and verification of unintended certificate content. This issue is fixed in version 1.4.6.</description>
-</item>
-<item>
-<title>（CVE-2026-161281）ArangoDB 任务接口 isSystem 标志权限校验不当导致远程代码执行与主机文件访问</title>
-<link>https://vip.tophant.com/detail/2137701726705291264</link>
-<guid isPermaLink="false">8887a9f97856346e2e0429ed1259f710</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:32 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-（CVE-2026-161281）ArangoDB 任务接口 isSystem 标志权限校验不当导致远程代码执行与主机文件访问
-高权限进行执行操作</description>
-</item>
-<item>
-<title>（CVE-2026-161284）node-forge TLS 会话缓存未绑定 virtualHost 导致跨主机会话重用与服务器冒充</title>
-<link>https://vip.tophant.com/detail/2137701726910812160</link>
-<guid isPermaLink="false">7815d005555d115d02d64cabf77b72c4</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:32 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-161284）node-forge TLS 会话缓存未绑定 virtualHost 导致跨主机会话重用与服务器冒充
-不正确的证书校验</description>
-</item>
-<item>
-<title>CVE-2026-161282 · ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.13, POST and PUT requests to /_api/replication/batch accept a cli</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161282</link>
-<guid isPermaLink="false">76cb030446346e795631e9e42eb66e53</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:32 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.13, POST and PUT requests to /_api/replication/batch accept a client-controlled positive ttl without a maximum. An authenticated non-admin user with ordinary database access, demonstrated with collection-level read-write access, can create a far-future replication-client expiry that pins the lowest served tick and prevents old RocksDB write-ahead-log data from being reclaimed, allowing sustained disk exhaustion. This issue is fixed in version 3.12.13.</description>
-</item>
-<item>
-<title>CVE-2026-161284 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, a forge.tls client using a session cache ca</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161284</link>
-<guid isPermaLink="false">71f161e1be594963b882fc31cd63f6c6</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:32 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, a forge.tls client using a session cache can offer a session established with one host to another host because cached sessions are not bound to virtualHost. A server that knows the session can resume it without certificate verification, allowing an attacker who controls a previously accepted host and can intercept a later connection to impersonate another server and read or modify application data. This issue is fixed in version 1.4.6.</description>
-</item>
-<item>
-<title>CVE-2026-161283 · Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, a forge.tls server with verifyClient set to</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161283</link>
-<guid isPermaLink="false">4e139767149a5eb6fc3d6b65358157ae</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:32 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, a forge.tls server with verifyClient set to true can resume a session that was originally established without a client certificate because the shared session cache does not record the session's authentication state. When servers with different verifyClient settings share a cache, a client can establish a session with the less restrictive server and resume it with the server that requires a certificate, bypassing client authentication. This issue is fixed in version 1.4.6.</description>
-</item>
-<item>
-<title>（CVE-2026-161278）ArangoDB 查询列表与取消接口未校验查询所有权导致敏感信息泄露及可终止他人查询</title>
-<link>https://vip.tophant.com/detail/2137701725002403840</link>
-<guid isPermaLink="false">f31ae30c9736fe3be151c4ff91e4bd03</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:31 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-161278）ArangoDB 查询列表与取消接口未校验查询所有权导致敏感信息泄露及可终止他人查询
-信息泄露</description>
-</item>
-<item>
-<title>CVE-2026-161274 · ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.13, validation of an unauthenticated application/x-velocypack req</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161274</link>
-<guid isPermaLink="false">eeef6312e9f2efc8be98ad3b76e726f1</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:31 GMT</pubDate>
+<title>CVE-2026-161379 · ZTE Z80 Ultra has an improper access control vulnerability in the application center's link redirection entry. Successful exploitation may compromise confidenti</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161379</link>
+<guid isPermaLink="false">1ceb7a48588229cb4bac523d57da15d0</guid>
+<pubDate>Tue, 29 Dec 2026 04:18:11 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
 <description>NVD · 漏洞库 · 低危
-ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.13, validation of an unauthenticated application/x-velocypack request body reads the length field of a Binary value or compact array or object before ensuring that the field fits in the supplied buffer. A truncated body can cause an out-of-bounds read of up to eight bytes before the request is rejected, although no information disclosure or crash has been demonstrated. This issue is fixed in version 3.12.13.</description>
+ZTE Z80 Ultra has an improper access control vulnerability in the application center's link redirection entry. Successful exploitation may compromise confidentiality and integrity.</description>
 </item>
 <item>
-<title>（CVE-2026-161279）ArangoDB 访问令牌过期校验绕过导致过期委托令牌可被使用并续签新令牌</title>
-<link>https://vip.tophant.com/detail/2137701726357164032</link>
-<guid isPermaLink="false">e8ea5082f952c57fbc6c4c92c495d742</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:31 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-161279）ArangoDB 访问令牌过期校验绕过导致过期委托令牌可被使用并续签新令牌
-会话过期</description>
-</item>
-<item>
-<title>CVE-2026-161279 · ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.5 until 3.12.10.1, the access-token expiry condition in auth::User::c</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161279</link>
-<guid isPermaLink="false">9558859643c3ebfddea06544695d39c1</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:31 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.5 until 3.12.10.1, the access-token expiry condition in auth::User::checkAccessToken short-circuits for the numeric valid_until value stored with each token. A holder can use an expired delegated token on an affected release and mint a replacement with a new expiry. That separately issued replacement remains legitimately valid after upgrade until its own expiry unless it is explicitly revoked or the account is disabled. This issue is fixed in version 3.12.10.1.</description>
-</item>
-<item>
-<title>CVE-2026-161278 · ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.13, the default database-scoped query listing and cancellation AP</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161278</link>
-<guid isPermaLink="false">88132e47253c25246363078263dfdc3d</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:31 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.13, the default database-scoped query listing and cancellation APIs do not enforce query ownership. An authenticated user with read access can list other users' current or slow AQL queries, including tracked query text and bind-variable values, and can terminate another user's running query. This issue is fixed in version 3.12.13.</description>
-</item>
-<item>
-<title>CVE-2026-161276 · ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.13, POST /_api/dump/start performs no collection authorization wh</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161276</link>
-<guid isPermaLink="false">5c6ee51cc551658f388e2a716bc4dfeb</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:31 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.13, POST /_api/dump/start performs no collection authorization when the client supplies an empty shards list, and the same request accepts an unclamped prefetchCount that sizes an immediate dump-context allocation. An authenticated user with ordinary database access can allocate excessive process memory and cause denial of service without dump permission. This issue is fixed in version 3.12.13.</description>
-</item>
-<item>
-<title>（CVE-2026-161277）ArangoDB停用账户可通过JWT令牌继续访问并重新激活漏洞</title>
-<link>https://vip.tophant.com/detail/2137701724771717120</link>
-<guid isPermaLink="false">29427ef39dfb0379ec40cd3183dcfc48</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:31 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-161277）ArangoDB停用账户可通过JWT令牌继续访问并重新激活漏洞
-会话过期</description>
-</item>
-<item>
-<title>CVE-2026-161277 · ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, including affected 3.11 releases, JWT validation checks that</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161277</link>
-<guid isPermaLink="false">1ad700c7cf96473dca05ee6a0d13df39</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:31 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, including affected 3.11 releases, JWT validation checks that a user exists but does not require the account to remain active, and token renewal can issue replacement tokens to a deactivated user. On an affected release, a deactivated account can continue using an existing token, renew access beyond the original token's expiry, or reactivate itself. After upgrade, tokens for an inactive account are rejected, but the upgrade does not undo a reactivation that already occurred. This issue is fixed in versions 3.12.12 and 4.0.0.</description>
-</item>
-<item>
-<title>（CVE-2026-161274）ArangoDB 未认证 VelocyPack 请求体校验越界读取漏洞</title>
-<link>https://vip.tophant.com/detail/2137701723668615168</link>
-<guid isPermaLink="false">0b5d1fd777cb6ca6617a9b8e1cf96d67</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:31 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 低危
-（CVE-2026-161274）ArangoDB 未认证 VelocyPack 请求体校验越界读取漏洞
-越界读取</description>
-</item>
-<item>
-<title>（CVE-2026-161276）ArangoDB 转储接口权限缺失及预取计数未限制导致内存耗尽拒绝服务</title>
-<link>https://vip.tophant.com/detail/2137701724159348736</link>
-<guid isPermaLink="false">0912fb6ec61f65334b8c562c9c6afef2</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:31 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-161276）ArangoDB 转储接口权限缺失及预取计数未限制导致内存耗尽拒绝服务
-资源分配未做限制</description>
-</item>
-<item>
-<title>（CVE-2026-161268）ArangoDB Foxx管理操作缺少授权检查导致无限制内部上下文代码执行</title>
-<link>https://vip.tophant.com/detail/2137701721198170112</link>
-<guid isPermaLink="false">e9107492719d0d67bb34945044cd1ece</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:30 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-（CVE-2026-161268）ArangoDB Foxx管理操作缺少授权检查导致无限制内部上下文代码执行
-高权限进行执行操作</description>
-</item>
-<item>
-<title>CVE-2026-161268 · ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, Foxx management actions under /_admin/foxx/ lack an authoriza</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161268</link>
-<guid isPermaLink="false">c529b731307e3af4921cac1b94384f73</guid>
-<pubDate>Mon, 28 Dec 2026 22:19:30 GMT</pubDate>
+<title>CVE-2026-156984 · The debug server under /debug/ is limited to root-org SERVER_ADMIN users. The server displays a number of debug "profile"s. The logs profile shows the server’s</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-156984</link>
+<guid isPermaLink="false">fd9533a54bfeb1446f0dd2e216eef41e</guid>
+<pubDate>Tue, 29 Dec 2026 04:18:10 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
 <description>NVD · 漏洞库 · 严重
-ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, Foxx management actions under /_admin/foxx/ lack an authorization check for running service JavaScript in the unrestricted internal context. An authenticated user with database read access can invoke installed service code through the affected actions; installing service code requires database write access. Code invoked in this context can read or write host files with the privileges of the arangod process and make unrestricted outbound requests. This issue is fixed in version 3.12.12.</description>
+The debug server under /debug/ is limited to root-org SERVER_ADMIN users. The server displays a number of debug "profile"s. The logs profile shows the server’s in-memory log ring. It is possible to inject unsanitized html into the server's log without authenticating, such that when viewed by the user XSS occurs.</description>
+</item>
+<item>
+<title>CVE-2026-156986 · Velociraptor allows accessing files on the server's file store using the fs accessor. To prevent access to sensitive data (including other org's data), the fs</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-156986</link>
+<guid isPermaLink="false">d5e40ffa8bac4d4204ea22965de332ea</guid>
+<pubDate>Tue, 29 Dec 2026 04:18:10 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Velociraptor allows accessing files on the server's file store using the fs accessor. To prevent access to sensitive data  (including other org's data), the fs accessor masks part of the filestore with a prefix filter.  Due to incosistant case folding application it was possible to bypass this prefix filter using UTF characters. This allows read only access to usually protected areas of the filestore.</description>
+</item>
+<item>
+<title>CVE-2026-156985 · When a child org uses a secret shared from the root org, Velociraptor returns a mutable Secret object itself. secret_modify() in the child org (allowed to the c</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-156985</link>
+<guid isPermaLink="false">bf1c1f2b5860d0d329f23913fba873a7</guid>
+<pubDate>Tue, 29 Dec 2026 04:18:10 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+When a child org uses a secret shared from the root org, Velociraptor returns a mutable Secret object itself. secret_modify() in the child org (allowed to the child org’s SERVER_ADMIN) then edits Users and Orgs on that object, modifying the object so other orgs and users get access.</description>
+</item>
+<item>
+<title>（CVE-2026-156985）Velociraptor 子组织共享密钥可变对象导致跨组织权限提升</title>
+<link>https://vip.tophant.com/detail/2137792275063902210</link>
+<guid isPermaLink="false">90c4f45b99483e525efb545793837d92</guid>
+<pubDate>Tue, 29 Dec 2026 04:18:10 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-156985）Velociraptor 子组织共享密钥可变对象导致跨组织权限提升
+将可变对象传递给不受信任的方法</description>
+</item>
+<item>
+<title>（CVE-2026-156984）调试服务器日志未净化HTML注入导致存储型XSS</title>
+<link>https://vip.tophant.com/detail/2137792275063902208</link>
+<guid isPermaLink="false">8e50084ec85a3ca8d958bc99ad23ec80</guid>
+<pubDate>Tue, 29 Dec 2026 04:18:10 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 严重
+（CVE-2026-156984）调试服务器日志未净化HTML注入导致存储型XSS
+跨站脚本攻击</description>
+</item>
+<item>
+<title>（CVE-2026-156986）Velociraptor 文件存储前缀过滤大小写折叠不一致导致敏感文件只读访问绕过漏洞</title>
+<link>https://vip.tophant.com/detail/2137792275059707904</link>
+<guid isPermaLink="false">8ba42e7cc7dffc539aba1849c3843e44</guid>
+<pubDate>Tue, 29 Dec 2026 04:18:10 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-156986）Velociraptor 文件存储前缀过滤大小写折叠不一致导致敏感文件只读访问绕过漏洞
+大小写敏感性处理不当</description>
+</item>
+<item>
+<title>CVE-2026-118877 · ZTE Z80 Ultra has an improper privilege control vulnerability in the App Center detail page component. Successful exploitation of this vulnerability may comprom</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-118877</link>
+<guid isPermaLink="false">57099bb762e514ddb41bd8f8e910c18c</guid>
+<pubDate>Tue, 29 Dec 2026 04:18:09 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+ZTE Z80 Ultra has an improper privilege control vulnerability in the App Center detail page component. Successful exploitation of this vulnerability may compromise integrity.</description>
+</item>
+<item>
+<title>（CVE-2026-118877）中兴Z80 Ultra应用中心详情页组件权限控制不当漏洞</title>
+<link>https://vip.tophant.com/detail/2137792275063902212</link>
+<guid isPermaLink="false">3dc46707aee43939c7174cd4679503b4</guid>
+<pubDate>Tue, 29 Dec 2026 04:18:09 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 低危
+（CVE-2026-118877）中兴Z80 Ultra应用中心详情页组件权限控制不当漏洞
+缺少授权</description>
+</item>
+<item>
+<title>Ransomware Group Wasp Hits: iTalk Global Communications (iTalkBB)</title>
+<link>https://www.hookphish.com/blog/ransomware-group-wasp-hits-italk-global-communications-italkbb/</link>
+<guid isPermaLink="false">6a4ea748e23c5e1cfd9e518841f3992e</guid>
+<pubDate>Tue, 29 Dec 2026 03:20:36 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, iTalk Global Communications (iTalkBB) — an organization based in US — has fallen victim to a ransomware attack…
+The post Ransomware Group Wasp Hits: iTalk Global Communications (iTalkBB) appeared fi</description>
+</item>
+<item>
+<title>（CVE-2026-118876）中兴Z80 Ultra应用中心应用推荐功能访问控制不当漏洞</title>
+<link>https://vip.tophant.com/detail/2137762175006150656</link>
+<guid isPermaLink="false">6a4acc76c440bac8197986c37561e95f</guid>
+<pubDate>Tue, 29 Dec 2026 03:18:04 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-118876）中兴Z80 Ultra应用中心应用推荐功能访问控制不当漏洞
+缺少授权</description>
+</item>
+<item>
+<title>CVE-2026-118876 · ZTE Z80 Ultra has an improper access control vulnerability in the application center's app recommendation feature. Successful exploitation may compromise integr</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-118876</link>
+<guid isPermaLink="false">53d4ea4a18f56f60a9517ddad33142a7</guid>
+<pubDate>Tue, 29 Dec 2026 03:18:04 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+ZTE Z80 Ultra has an improper access control vulnerability in the application center's app recommendation feature. Successful exploitation may compromise integrity.</description>
+</item>
+<item>
+<title>（CVE-2026-118874）中兴Z80 Ultra卡信息获取接口访问控制不当漏洞</title>
+<link>https://vip.tophant.com/detail/2137762176113446912</link>
+<guid isPermaLink="false">d1296d1c828674816b14a5fbd66a956e</guid>
+<pubDate>Tue, 29 Dec 2026 03:18:01 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-118874）中兴Z80 Ultra卡信息获取接口访问控制不当漏洞
+不当访问控制</description>
+</item>
+<item>
+<title>CVE-2026-118875 · The ZTE Z80 Ultra App Center Download Service Module contains an improper access control vulnerability. Successful exploitation may affect integrity.</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-118875</link>
+<guid isPermaLink="false">c4f24977389e1e7c1e1eab0275483051</guid>
+<pubDate>Tue, 29 Dec 2026 03:18:01 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+The ZTE Z80 Ultra App Center Download Service Module contains an improper access control vulnerability. Successful exploitation may affect integrity.</description>
+</item>
+<item>
+<title>（CVE-2026-118875）中兴Z80 Ultra应用中心下载服务模块访问控制不当漏洞</title>
+<link>https://vip.tophant.com/detail/2137762172967718912</link>
+<guid isPermaLink="false">6e08353d1a2278264f2166bc0915ed2f</guid>
+<pubDate>Tue, 29 Dec 2026 03:18:01 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-118875）中兴Z80 Ultra应用中心下载服务模块访问控制不当漏洞
+不当访问控制</description>
+</item>
+<item>
+<title>CVE-2026-118874 · ZTE Z80 Ultra has an improper access control vulnerability in the card information acquisition interface. Successful exploitation of this vulnerability may comp</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-118874</link>
+<guid isPermaLink="false">0f931041b73241ad1d38cdb61bacc076</guid>
+<pubDate>Tue, 29 Dec 2026 03:18:01 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+ZTE Z80 Ultra has an improper access control vulnerability in the card information acquisition interface. Successful exploitation of this vulnerability may compromise confidentiality.</description>
+</item>
+<item>
+<title>CVE-2026-118873 · An improper access control vulnerability exists in the Market Service Module of the ZTE Z80 Ultra App Center. Successful exploitation may compromise integrity.</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-118873</link>
+<guid isPermaLink="false">b62ddeb7defc6026da15877e79c64754</guid>
+<pubDate>Tue, 29 Dec 2026 03:18:00 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+An improper access control vulnerability exists in the Market Service Module of the ZTE Z80 Ultra App Center. Successful exploitation may compromise integrity.</description>
+</item>
+<item>
+<title>（CVE-2026-118873）中兴Z80 Ultra应用中心市场服务模块访问控制不当漏洞</title>
+<link>https://vip.tophant.com/detail/2137762175589158912</link>
+<guid isPermaLink="false">254b8f60d246fbe1f503f0cbbac5edeb</guid>
+<pubDate>Tue, 29 Dec 2026 03:18:00 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 低危
+（CVE-2026-118873）中兴Z80 Ultra应用中心市场服务模块访问控制不当漏洞
+缺少授权</description>
+</item>
+<item>
+<title>（CVE-2026-161360）2FAuth 授权不当漏洞导致被拒绝的个人访问令牌可绕过仅SSO锁定并读取或修改用户2FA账户与密钥</title>
+<link>https://vip.tophant.com/detail/2137762171873005568</link>
+<guid isPermaLink="false">e469a9c66edb50cc7067f691e843bb72</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:35 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-161360）2FAuth 授权不当漏洞导致被拒绝的个人访问令牌可绕过仅SSO锁定并读取或修改用户2FA账户与密钥
+授权不当</description>
+</item>
+<item>
+<title>（CVE-2026-161359）Papercut SMTP 未认证日志接口泄露明文 SMTP 密码漏洞</title>
+<link>https://vip.tophant.com/detail/2137762171159973888</link>
+<guid isPermaLink="false">a650db87a32c6575946f3d8f24ec3cc4</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:35 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-161359）Papercut SMTP 未认证日志接口泄露明文 SMTP 密码漏洞
+日志文件中包含敏感信息</description>
+</item>
+<item>
+<title>CVE-2026-161359 · Papercut SMTP 8.0.0 before 8.1.2 contains an information disclosure vulnerability that allows unauthenticated attackers to read stored SMTP passwords by queryin</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161359</link>
+<guid isPermaLink="false">833b8636266912a7d91621a318854782</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:35 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Papercut SMTP 8.0.0 before 8.1.2 contains an information disclosure vulnerability that allows unauthenticated attackers to read stored SMTP passwords by querying the unauthenticated /api/logs endpoint. Attackers can trigger or wait for a Forward or Relay rule send failure, which logs the rule's SmtpPassword in clear text, exposing upstream SMTP credentials.</description>
+</item>
+<item>
+<title>CVE-2026-161362 · Langroid 0.65.7 before 0.70.6 contains an incorrect authorization vulnerability in TaskTool._set_up_task() that enables requested tools in sub-agents while igno</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161362</link>
+<guid isPermaLink="false">8156ed86f0deb3c42a20b41eee9520f8</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:35 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Langroid 0.65.7 before 0.70.6 contains an incorrect authorization vulnerability in TaskTool._set_up_task() that enables requested tools in sub-agents while ignoring the parent's per-tool use and handle policy. Chat users can send a task_tool message naming a tool registered with use=False and handle=False, causing its handler to run with attacker-supplied arguments.</description>
+</item>
+<item>
+<title>（CVE-2026-161363）Padloc 组织创建与删除接口授权绕过导致跨账户保险库删除漏洞</title>
+<link>https://vip.tophant.com/detail/2137762175119396864</link>
+<guid isPermaLink="false">764c226c904cc77eb743c34a719121df</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:35 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161363）Padloc 组织创建与删除接口授权绕过导致跨账户保险库删除漏洞
+权限绕过</description>
+</item>
+<item>
+<title>（CVE-2026-161361）getID3 ASF解析器与FLV AMFReader::readArray()资源耗尽拒绝服务漏洞</title>
+<link>https://vip.tophant.com/detail/2137762172716060672</link>
+<guid isPermaLink="false">68d7430983d6ad8ee27e0f4522ddae25</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:35 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-161361）getID3 ASF解析器与FLV AMFReader::readArray()资源耗尽拒绝服务漏洞
+资源分配未做限制</description>
+</item>
+<item>
+<title>CVE-2026-161361 · getID3 before 1.9.29 contains an allocation of resources without limits vulnerability in its ASF parser and FLV AMFReader::readArray() that trusts file-supplied</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161361</link>
+<guid isPermaLink="false">4e07e939393fd312a757e4621c53dcb9</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:35 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+getID3 before 1.9.29 contains an allocation of resources without limits vulnerability in its ASF parser and FLV AMFReader::readArray() that trusts file-supplied entry counts as loop bounds. Attackers can supply a crafted ASF or FLV file under 100 bytes to getID3::analyze() to exhaust the PHP memory_limit and terminate the process.</description>
+</item>
+<item>
+<title>CVE-2026-161363 · Padloc before 4.4.0 contains an authorization bypass vulnerability in Controller.createOrg() and Controller.deleteOrg() that allows authenticated users to delet</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161363</link>
+<guid isPermaLink="false">3a2df8b27c156fb0335eab507b297c7f</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:35 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Padloc before 4.4.0 contains an authorization bypass vulnerability in Controller.createOrg() and Controller.deleteOrg() that allows authenticated users to delete other accounts' vaults. Attackers can create an organization whose client-supplied vaults list references another account's vault identifier, then delete the organization to make the server delete that vault.</description>
+</item>
+<item>
+<title>CVE-2026-161360 · 2FAuth 9.0.1 before 9.0.2 contains an incorrect authorization vulnerability that allows holders of refused personal access tokens to bypass SSO-only lockout via</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161360</link>
+<guid isPermaLink="false">32475532fc5b2516ffca376e567911ca</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:35 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+2FAuth 9.0.1 before 9.0.2 contains an incorrect authorization vulnerability that allows holders of refused personal access tokens to bypass SSO-only lockout via the POST /oauth/token/refresh route. Attackers can exchange a personal access token for a laravel_token cookie that authenticates as an unchecked TransientToken, letting them read and modify the owner's 2FA accounts and secrets.</description>
+</item>
+<item>
+<title>（CVE-2026-161362）Langroid TaskTool._set_up_task 权限校验不当导致子代理未授权启用并调用受限工具</title>
+<link>https://vip.tophant.com/detail/2137762174666412032</link>
+<guid isPermaLink="false">1fd81de27de847d3fe3d23f8df79295b</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:35 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-161362）Langroid TaskTool._set_up_task 权限校验不当导致子代理未授权启用并调用受限工具
+授权不当</description>
+</item>
+<item>
+<title>（CVE-2026-161358）DRYTRIX TimeTracker GPSTrackingService 授权绕过漏洞，可修改他人里程轨迹并创建费用</title>
+<link>https://vip.tophant.com/detail/2137762170384027648</link>
+<guid isPermaLink="false">d34aa2ebccb6b2fcbd2d9e194c3dce32</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:34 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161358）DRYTRIX TimeTracker GPSTrackingService 授权绕过漏洞，可修改他人里程轨迹并创建费用
+权限绕过</description>
+</item>
+<item>
+<title>CVE-2026-161355 · Tunarr before 2026.12.1 contains an insufficiently protected credentials vulnerability that allows unauthenticated attackers to change a media source uri withou</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161355</link>
+<guid isPermaLink="false">c90b6c08892b8003ec249345c9475021</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:34 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 严重
+Tunarr before 2026.12.1 contains an insufficiently protected credentials vulnerability that allows unauthenticated attackers to change a media source uri without supplying a new accessToken. Attackers can send PUT requests to /api/media-sources/:id to rebind Plex, Jellyfin or Emby sources to their server, capturing the stored access token.</description>
+</item>
+<item>
+<title>（CVE-2026-161357）DRYTRIX TimeTracker 客户端更新接口授权绕过漏洞</title>
+<link>https://vip.tophant.com/detail/2137762169566138368</link>
+<guid isPermaLink="false">c861750f3f56f734d83b894db1832b10</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:34 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161357）DRYTRIX TimeTracker 客户端更新接口授权绕过漏洞
+权限绕过</description>
+</item>
+<item>
+<title>CVE-2026-161357 · DRYTRIX TimeTracker 5.11.1 before 5.23.0 contains an authorization bypass vulnerability in update_client_api() that allows authenticated users to modify clients</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161357</link>
+<guid isPermaLink="false">c62a05b961f2b32c5c12603a967380fd</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:34 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+DRYTRIX TimeTracker 5.11.1 before 5.23.0 contains an authorization bypass vulnerability in update_client_api() that allows authenticated users to modify clients they cannot access. Attackers can send PUT or PATCH requests to /api/v1/clients/&lt;client_id&gt; with default write:* tokens to change client names, emails, hourly rates, and Peppol identifiers.</description>
+</item>
+<item>
+<title>CVE-2026-161358 · DRYTRIX TimeTracker 4.21.0 before 5.23.0 contains an authorization bypass vulnerability in GPSTrackingService that loads mileage tracks by track_id without chec</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161358</link>
+<guid isPermaLink="false">b59c7d883ae896881f17b9d94b9861dc</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:34 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+DRYTRIX TimeTracker 4.21.0 before 5.23.0 contains an authorization bypass vulnerability in GPSTrackingService that loads mileage tracks by track_id without checking ownership. Authenticated attackers can call the GPS mileage point, stop, and expense routes to modify another user's track and create expenses with attacker-chosen rate_per_km.</description>
+</item>
+<item>
+<title>（CVE-2026-161356）DRYTRIX TimeTracker 5.20.0至5.23.0之前SAML认证模式登录认证绕过漏洞</title>
+<link>https://vip.tophant.com/detail/2137762167578038272</link>
+<guid isPermaLink="false">afa6ab5f8601237d7c61c74734286124</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:34 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 严重
+（CVE-2026-161356）DRYTRIX TimeTracker 5.20.0至5.23.0之前SAML认证模式登录认证绕过漏洞
+通过请求其它路径导致权限绕过</description>
+</item>
+<item>
+<title>CVE-2026-161356 · DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml. Una</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161356</link>
+<guid isPermaLink="false">6cbb162929888f0bee51e6142231431a</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:34 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 严重
+DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml. Unauthenticated attackers can send POST /login with a valid username such as admin and no password to obtain an authenticated session for accounts without two-factor authentication.</description>
+</item>
+<item>
+<title>（CVE-2026-161355）Tunarr 凭据保护不足导致未授权更改媒体源并窃取访问令牌</title>
+<link>https://vip.tophant.com/detail/2137762166256832512</link>
+<guid isPermaLink="false">57d03a49829ac08be059879dbbd6b1e9</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:34 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-161355）Tunarr 凭据保护不足导致未授权更改媒体源并窃取访问令牌
+身份凭据保护不当</description>
+</item>
+<item>
+<title>CVE-2026-161352 · Writebook before 1.2.0 contains a stored cross-site scripting vulnerability that allows authenticated book editors to inject scripts through FTS5 highlight() an</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161352</link>
+<guid isPermaLink="false">fd747b48f0a76ce270d613dd041038cd</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:33 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Writebook before 1.2.0 contains a stored cross-site scripting vulnerability that allows authenticated book editors to inject scripts through FTS5 highlight() and snippet() search output rendered with html_safe. Attackers can store HTML or JavaScript in a leaf title or section body that executes in browsers of users, including unauthenticated published book visitors, who search matching terms.</description>
+</item>
+<item>
+<title>（CVE-2026-161351）Cua cua-daemon child_env_passthrough 授权绕过漏洞</title>
+<link>https://vip.tophant.com/detail/2137762164373590016</link>
+<guid isPermaLink="false">f8c6cd73235d8b9dcb11a638d1223ee8</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:33 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161351）Cua cua-daemon child_env_passthrough 授权绕过漏洞
+URL编码（十六进制编码）处理不当</description>
+</item>
+<item>
+<title>CVE-2026-161351 · Cua before 0.36.8 contains an authorization bypass vulnerability in child_env_passthrough() of the cua-daemon crate that allows parent Spaces to evade the CHILD</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161351</link>
+<guid isPermaLink="false">cc65a73cd2622a5bbfd9a03ecdb8258e</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:33 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Cua before 0.36.8 contains an authorization bypass vulnerability in child_env_passthrough() of the cua-daemon crate that allows parent Spaces to evade the CHILD_ENV_DENIED denylist using percent-encoded paths. Attackers can append %3F to the method path on the /v1/spaces/{key}/env route to dispatch host-only StartSpawn or StopSpawn RPCs to descendant Spaces.</description>
+</item>
+<item>
+<title>（CVE-2026-161353）langchain4j-aideepin 存在未验证节点URL导致的服务端请求伪造漏洞</title>
+<link>https://vip.tophant.com/detail/2137762165673824256</link>
+<guid isPermaLink="false">c315fcd7759b4138f68b5401ba2801d2</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:33 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-161353）langchain4j-aideepin 存在未验证节点URL导致的服务端请求伪造漏洞
+服务器端请求伪造</description>
+</item>
+<item>
+<title>（CVE-2026-161352）Writebook 1.2.0 之前版本通过 FTS5 搜索高亮输出触发的存储型跨站脚本漏洞</title>
+<link>https://vip.tophant.com/detail/2137762164683968512</link>
+<guid isPermaLink="false">b0c3f5b9f528ba4f57fc583141f02909</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:33 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161352）Writebook 1.2.0 之前版本通过 FTS5 搜索高亮输出触发的存储型跨站脚本漏洞
+跨站脚本攻击</description>
+</item>
+<item>
+<title>CVE-2026-161353 · langchain4j-aideepin before 3.34.0 contains a server-side request forgery vulnerability in HttpRequestNode.onProcess() that allows authenticated users to reach</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161353</link>
+<guid isPermaLink="false">ad9bc25b2d0cca7b866a916f8dc5802e</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:33 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+langchain4j-aideepin before 3.34.0 contains a server-side request forgery vulnerability in HttpRequestNode.onProcess() that allows authenticated users to reach internal hosts via unvalidated node URLs. Attackers can create a workflow with an HTTP Request node targeting loopback, private or link-local addresses, run it via POST /workflow/run/{wfUuid}, and read responses exposing internal services and cloud metadata.</description>
+</item>
+<item>
+<title>CVE-2026-161354 · NewsBlur before commit d11247aad9bdb1c5cf07ce0ddf1ed76863e66537 contains an authorization bypass vulnerability in starred_stories_rss_feed_tag() and folder_rss_</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161354</link>
+<guid isPermaLink="false">9ef994f7b60771e43135c0ab41f4c9ec</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:33 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+NewsBlur before commit d11247aad9bdb1c5cf07ce0ddf1ed76863e66537 contains an authorization bypass vulnerability in starred_stories_rss_feed_tag() and folder_rss_feed() that never validates secret_token against Profile.secret_token. Unauthenticated attackers can enumerate sequential user_id values with any token to read private saved stories and folder feeds, and cached responses leak owners' secret_token values.</description>
+</item>
+<item>
+<title>（CVE-2026-161350）Cua 0.36.5 之前版本 cua-volume crate 中 Vfs::rename() 路径遍历漏洞</title>
+<link>https://vip.tophant.com/detail/2137762163467620352</link>
+<guid isPermaLink="false">9a322ce4add1d5e733020b611ca1734f</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:33 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161350）Cua 0.36.5 之前版本 cua-volume crate 中 Vfs::rename() 路径遍历漏洞
+路径遍历</description>
+</item>
+<item>
+<title>（CVE-2026-161354）NewsBlur 星标故事与文件夹 RSS 订阅接口授权绕过漏洞</title>
+<link>https://vip.tophant.com/detail/2137762165946454016</link>
+<guid isPermaLink="false">816698d13ba951cd8d4b92f78496bf4b</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:33 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-161354）NewsBlur 星标故事与文件夹 RSS 订阅接口授权绕过漏洞
+权限绕过</description>
+</item>
+<item>
+<title>CVE-2026-161350 · Cua before 0.36.5 contains a path traversal vulnerability in Vfs::rename() of the cua-volume crate that allows guest principals to move host files by supplying</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161350</link>
+<guid isPermaLink="false">54cff6031d0fb0a0bddd29a1989fbba3</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:33 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Cua before 0.36.5 contains a path traversal vulnerability in Vfs::rename() of the cua-volume crate that allows guest principals to move host files by supplying unvalidated source names. Attackers can send a volume RPC rename request with '..' segments in the source and a .DS_Store target to move host files into spool storage and read them.</description>
+</item>
+<item>
+<title>（CVE-2026-161345）Backuparr 3.0.6之前存在源验证错误，未校验Host头导致未认证的重置、初始化和恢复接口可被DNS重绑定攻击利用</title>
+<link>https://vip.tophant.com/detail/2137762158933577728</link>
+<guid isPermaLink="false">e655e6f92a8f96382baf8139d41875b6</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:32 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161345）Backuparr 3.0.6之前存在源验证错误，未校验Host头导致未认证的重置、初始化和恢复接口可被DNS重绑定攻击利用
+未正确验证数据来源</description>
+</item>
+<item>
+<title>CVE-2026-161345 · Backuparr before 3.0.6 contains an origin validation error in webui/auth.py that serves unauthenticated /api/reset, /api/setup and /api/setup/restore routes wit</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161345</link>
+<guid isPermaLink="false">e3b045c7181814922080e41840e42052</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:32 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Backuparr before 3.0.6 contains an origin validation error in webui/auth.py that serves unauthenticated /api/reset, /api/setup and /api/setup/restore routes without checking the Host header. Attackers can lure a user to a malicious page and use DNS rebinding to wipe settings, the administrator account and local backups, then create their own administrator account.</description>
+</item>
+<item>
+<title>CVE-2026-161346 · Namingo Registrar before 1.2.12 contains a missing release of resource vulnerability in whois/start_whois.php that allows unauthenticated attackers to leak pool</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161346</link>
+<guid isPermaLink="false">cc030ae6651c5d2ec722a14ca38c2f6f</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:32 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Namingo Registrar before 1.2.12 contains a missing release of resource vulnerability in whois/start_whois.php that allows unauthenticated attackers to leak pooled PDO connections when queries are refused by rate limiting. Attackers can send a few hundred WHOIS queries beyond the rate limit to exhaust the connection pool, leaving the WHOIS service unresponsive until restarted.</description>
+</item>
+<item>
+<title>CVE-2026-161349 · Cua before 0.36.3 contains a command injection vulnerability in rootfs::build_ext4() that allows attackers to inject debugfs commands through newline characters</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161349</link>
+<guid isPermaLink="false">c2c7250ee7be06d9a2077c04a9d36927</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:32 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Cua before 0.36.3 contains a command injection vulnerability in rootfs::build_ext4() that allows attackers to inject debugfs commands through newline characters in OCI tar entry paths. Attackers can publish an OCI image with crafted tar entry names that escape debugfs_quote() and inject commands into fixups.debugfs to execute host commands or read and write host files.</description>
+</item>
+<item>
+<title>（CVE-2026-161348）Unmark Marks::edit() 授权绕过漏洞</title>
+<link>https://vip.tophant.com/detail/2137762162490347520</link>
+<guid isPermaLink="false">bd7cea8ac47496a83d9cece9bce00775</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:32 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-161348）Unmark Marks::edit() 授权绕过漏洞
+权限绕过</description>
+</item>
+<item>
+<title>（CVE-2026-161349）Cua rootfs::build_ext4() 通过 OCI tar 条目路径换行符注入 debugfs 命令导致主机命令执行</title>
+<link>https://vip.tophant.com/detail/2137762162922360832</link>
+<guid isPermaLink="false">95f80594cd5afe01e29c6e245a7eef63</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:32 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-161349）Cua rootfs::build_ext4() 通过 OCI tar 条目路径换行符注入 debugfs 命令导致主机命令执行
+命令注入</description>
+</item>
+<item>
+<title>（CVE-2026-161346）Namingo Registrar 1.2.12之前版本 whois/start_whois.php 资源未释放导致 PDO 连接池耗尽和 WHOIS 服务无响应</title>
+<link>https://vip.tophant.com/detail/2137762158996492288</link>
+<guid isPermaLink="false">79e7f21a21616a2f03a86860cd36b92d</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:32 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-161346）Namingo Registrar 1.2.12之前版本 whois/start_whois.php 资源未释放导致 PDO 连接池耗尽和 WHOIS 服务无响应
+缺少资源释放</description>
+</item>
+<item>
+<title>（CVE-2026-161347）Unmark 2026.2之前版本Plain_Controller::getUserInfo()未授权SQL注入漏洞可致数据库数据泄露与账户接管</title>
+<link>https://vip.tophant.com/detail/2137762159109738496</link>
+<guid isPermaLink="false">680800fa2403088d93efac8d51eda933</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:32 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 严重
+（CVE-2026-161347）Unmark 2026.2之前版本Plain_Controller::getUserInfo()未授权SQL注入漏洞可致数据库数据泄露与账户接管
+SQL注入</description>
+</item>
+<item>
+<title>CVE-2026-161348 · Unmark 2020.1 before 2026.2 contains an authorization bypass vulnerability in Marks::edit() that allows authenticated users to access other users' bookmarks by</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161348</link>
+<guid isPermaLink="false">21f9c592f8a331b1861f00d767f134dc</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:32 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Unmark 2020.1 before 2026.2 contains an authorization bypass vulnerability in Marks::edit() that allows authenticated users to access other users' bookmarks by supplying their mark_id. Attackers can call /mark/edit with another user's sequential bookmark ID, omitting title, label_id and notes, to read its title, URL and notes and add tags.</description>
+</item>
+<item>
+<title>CVE-2026-161347 · Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161347</link>
+<guid isPermaLink="false">1ad77f98757d3ec3d13ac8af436b6001</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:32 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 严重
+Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the user_token parameter. Attackers can read any database data, including private bookmarks and password reset tokens, and use reset tokens to take over accounts.</description>
+</item>
+<item>
+<title>CVE-2026-161342 · Leantime before 3.10.0 contains an authorization bypass vulnerability that allows authenticated API users to read logged hours by supplying arbitrary ticketId v</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161342</link>
+<guid isPermaLink="false">fb73809943a59e210523be8b5600a1c5</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:31 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Leantime before 3.10.0 contains an authorization bypass vulnerability that allows authenticated API users to read logged hours by supplying arbitrary ticketId values. Attackers with any JSON-RPC credential, including read-only API keys, can iterate ticket IDs via getSumLoggedHoursForTicket and getLoggedHoursForTicketByDate to view time logged in projects they cannot access.</description>
+</item>
+<item>
+<title>CVE-2026-161343 · Citadel 0.5.0 before 0.9.2 contains a stored cross-site scripting vulnerability in the RichTextEditor component that assigns unsanitized book descriptions to in</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161343</link>
+<guid isPermaLink="false">d917fdc5e4c3b0692741c97e0dce636e</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:31 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Citadel 0.5.0 before 0.9.2 contains a stored cross-site scripting vulnerability in the RichTextEditor component that assigns unsanitized book descriptions to innerHTML. Users with library edit access can save descriptions containing event handlers that execute in sessions of other users, including administrators, who edit that description.</description>
+</item>
+<item>
+<title>（CVE-2026-161341）Leantime 3.10.0之前版本授权绕过漏洞</title>
+<link>https://vip.tophant.com/detail/2137762158769999872</link>
+<guid isPermaLink="false">cd3409f6ed5ee672ac3ae2a7e249040c</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:31 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161341）Leantime 3.10.0之前版本授权绕过漏洞
+权限绕过</description>
+</item>
+<item>
+<title>（CVE-2026-161342）Leantime 3.10.0之前版本授权绕过漏洞导致已认证API用户可读取未授权项目工时记录</title>
+<link>https://vip.tophant.com/detail/2137762158811942912</link>
+<guid isPermaLink="false">c8daf5a92d9d97c0839fddf8bdbaf83f</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:31 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161342）Leantime 3.10.0之前版本授权绕过漏洞导致已认证API用户可读取未授权项目工时记录
+权限绕过</description>
+</item>
+<item>
+<title>（CVE-2026-161343）Citadel 0.9.2之前版本RichTextEditor组件存储型跨站脚本漏洞</title>
+<link>https://vip.tophant.com/detail/2137762158845497344</link>
+<guid isPermaLink="false">9e1ef87003d503af5d8fdc4c94093838</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:31 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161343）Citadel 0.9.2之前版本RichTextEditor组件存储型跨站脚本漏洞
+跨站脚本攻击</description>
+</item>
+<item>
+<title>CVE-2026-161341 · Leantime before 3.10.0 contains an authorization bypass vulnerability that allows authenticated API users to modify other users' dashboard settings by supplying</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161341</link>
+<guid isPermaLink="false">6910dbd7a9146674faa8a572dce8e181</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:31 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Leantime before 3.10.0 contains an authorization bypass vulnerability that allows authenticated API users to modify other users' dashboard settings by supplying an arbitrary userId to Widgets and Dashboard JSON-RPC methods. Attackers holding any JSON-RPC credential, including read-only API keys, can delete or overwrite dashboard layouts, alter todo sorting and collapse state, and read widget settings.</description>
+</item>
+<item>
+<title>（CVE-2026-161344）CloudTAK 表单校验正则表达式复杂度漏洞导致拒绝服务</title>
+<link>https://vip.tophant.com/detail/2137762158891634688</link>
+<guid isPermaLink="false">5d7112c84c1f46eb565db589eab76a68</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:31 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161344）CloudTAK 表单校验正则表达式复杂度漏洞导致拒绝服务
+低效正则表达式复杂度</description>
+</item>
+<item>
+<title>CVE-2026-161344 · CloudTAK 13.71.0 before 14.20.1 contains an inefficient regular expression complexity vulnerability in FormControl.ensureValidSchema() and FormControl.validateR</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161344</link>
+<guid isPermaLink="false">2bce3d1ba46191bd3d93b0f8bd0d9ea8</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:31 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+CloudTAK 13.71.0 before 14.20.1 contains an inefficient regular expression complexity vulnerability in FormControl.ensureValidSchema() and FormControl.validateResponse() that allows authenticated non-admin users to supply catastrophic regex patterns. Attackers can create a Core Form whose JSON Schema pattern triggers backtracking, then submit a non-matching response to block the Node.js API event loop for minutes.</description>
+</item>
+<item>
+<title>（CVE-2026-161339）SQLite FTS5扩展释放后使用漏洞</title>
+<link>https://vip.tophant.com/detail/2137762158690308096</link>
+<guid isPermaLink="false">da36c302c99e71d759802efb4298acc9</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:30 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161339）SQLite FTS5扩展释放后使用漏洞
+内存释放后再次引用</description>
+</item>
+<item>
+<title>CVE-2026-161339 · SQLite through 3.55.0 contains a use-after-free vulnerability in the FTS5 extension because fts5TripCursors() skips reseeking the FTS5_PLAN_SOURCE cursor used b</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161339</link>
+<guid isPermaLink="false">d79655e661dd01edf22e329cd1f193c8</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:30 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+SQLite through 3.55.0 contains a use-after-free vulnerability in the FTS5 extension because fts5TripCursors() skips reseeking the FTS5_PLAN_SOURCE cursor used by ORDER BY rank queries. Attackers who can execute SQL can use auxiliary functions like highlight() to flush the table, causing stale segment pointer reads that disclose heap memory or crash the process.</description>
+</item>
+<item>
+<title>CVE-2026-161340 · Twenty before 2.38.0 contains a privilege escalation vulnerability in ApiKeyResolver that allows workspace members to bind arbitrary roles to API keys via creat</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161340</link>
+<guid isPermaLink="false">9a8be70c1ddd393a256dbb65fe2e1fed</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:30 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Twenty before 2.38.0 contains a privilege escalation vulnerability in ApiKeyResolver that allows workspace members to bind arbitrary roles to API keys via createApiKey and assignRoleToApiKey mutations. Members holding only the API_KEYS_AND_WEBHOOKS permission can create an Admin-bound API key to modify roles, access all object records, and change workspace settings.</description>
+</item>
+<item>
+<title>（CVE-2026-161336）MLflow 评分器 inference_params 参数校验不严导致的服务端请求伪造漏洞</title>
+<link>https://vip.tophant.com/detail/2137762158518341632</link>
+<guid isPermaLink="false">6a28388f9531035d7d2a9b141c51d8b5</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:30 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161336）MLflow 评分器 inference_params 参数校验不严导致的服务端请求伪造漏洞
+服务器端请求伪造</description>
+</item>
+<item>
+<title>CVE-2026-161338 · SQLite through 3.55.0 contains a use-after-free and heap buffer overflow vulnerability in the FTS5 extension because the bInSync guard in sqlite3Fts5IndexSync()</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161338</link>
+<guid isPermaLink="false">5a2769b7b21292d78f01164cb81fc84e</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:30 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+SQLite through 3.55.0 contains a use-after-free and heap buffer overflow vulnerability in the FTS5 extension because the bInSync guard in sqlite3Fts5IndexSync() misses direct fts5IndexFlush() callers. Attackers able to execute SQL including DDL and FTS5 writes can trigger reentrant flushes via xSavepoint or xRelease callbacks to corrupt heap memory or crash the process.</description>
+</item>
+<item>
+<title>CVE-2026-161337 · OSGeo libgeotiff through 1.7.4 contains a heap-based out-of-bounds write in GTIFKeySet() that appends TYPE_DOUBLE GeoKey values without checking gt_double array</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161337</link>
+<guid isPermaLink="false">58e4b92393b029e3fecb8a1e0ff19f3d</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:30 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+OSGeo libgeotiff through 1.7.4 contains a heap-based out-of-bounds write in GTIFKeySet() that appends TYPE_DOUBLE GeoKey values without checking gt_double array capacity. Attackers can supply crafted .geo metadata processed through GTIFImport(), such as via applygeo, to overflow the buffer and corrupt memory or crash the process.</description>
+</item>
+<item>
+<title>（CVE-2026-161340）Twenty 2.38.0之前API密钥角色任意绑定权限提升漏洞</title>
+<link>https://vip.tophant.com/detail/2137762158732251136</link>
+<guid isPermaLink="false">4478f730ed4d369b3645f26fd2c4f796</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:30 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-161340）Twenty 2.38.0之前API密钥角色任意绑定权限提升漏洞
+权限管理不当</description>
+</item>
+<item>
+<title>CVE-2026-161336 · MLflow before 3.18.1 contains a server-side request forgery vulnerability that allows attackers to redirect judge requests by injecting api_base or base_url int</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161336</link>
+<guid isPermaLink="false">1ae24d965ff0ad21908abf6c60255be1</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:30 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+MLflow before 3.18.1 contains a server-side request forgery vulnerability that allows attackers to redirect judge requests by injecting api_base or base_url into scorer inference_params, which validation fails to reject. Attackers who can register or invoke scorers or run GenAI evaluations can make the server contact internal hosts and read response bodies returned in error messages.</description>
+</item>
+<item>
+<title>（CVE-2026-161338）SQLite FTS5扩展因同步保护缺失导致重入刷新引发释放后使用与堆缓冲区溢出漏洞</title>
+<link>https://vip.tophant.com/detail/2137762158556090370</link>
+<guid isPermaLink="false">1321f313ab83431e215b371212cd2a25</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:30 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161338）SQLite FTS5扩展因同步保护缺失导致重入刷新引发释放后使用与堆缓冲区溢出漏洞
+内存释放后再次引用</description>
+</item>
+<item>
+<title>（CVE-2026-161337）OSGeo libgeotiff GTIFKeySet 堆缓冲区越界写入漏洞</title>
+<link>https://vip.tophant.com/detail/2137762158556090369</link>
+<guid isPermaLink="false">0287f6543d489ce5e333863db2741438</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:30 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161337）OSGeo libgeotiff GTIFKeySet 堆缓冲区越界写入漏洞
+越界写入</description>
+</item>
+<item>
+<title>（CVE-2026-161334）Sharkey UrlPreviewService.fetchSummary 未配置出站代理时跳过私网拦截导致未授权服务器端请求伪造漏洞</title>
+<link>https://vip.tophant.com/detail/2137762285123407872</link>
+<guid isPermaLink="false">d3e6c7ef3e761f9b134939023c413306</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:29 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161334）Sharkey UrlPreviewService.fetchSummary 未配置出站代理时跳过私网拦截导致未授权服务器端请求伪造漏洞
+服务器端请求伪造</description>
+</item>
+<item>
+<title>CVE-2026-161333 · MCPHub Desktop through 26.11.25 contains a hard-coded cryptographic key vulnerability because the Tauri updater private key src-tauri/updater/mcphub.key is comm</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161333</link>
+<guid isPermaLink="false">b4dd40b8593d23a174ae2360eb49cb25</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:29 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+MCPHub Desktop through 26.11.25 contains a hard-coded cryptographic key vulnerability because the Tauri updater private key src-tauri/updater/mcphub.key is committed publicly with an empty password. Attackers who can serve an update manifest or bundle can sign malicious updates that clients accept as authentic, achieving code execution as the desktop user upon installation.</description>
+</item>
+<item>
+<title>CVE-2026-161335 · protoc-gen-validate before 1.3.4 contains an improper null byte neutralization vulnerability in the C++ runtime helpers IsIpv4() and IsIpv6() that allows remote</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161335</link>
+<guid isPermaLink="false">7341f03a2981b50fd555d76340a6f834</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:29 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+protoc-gen-validate before 1.3.4 contains an improper null byte neutralization vulnerability in the C++ runtime helpers IsIpv4() and IsIpv6() that allows remote attackers to bypass IP address validation. Attackers can submit a valid address followed by a NUL byte and arbitrary data in ip, ipv4, ipv6 or address fields, causing applications to accept unvalidated values.</description>
+</item>
+<item>
+<title>（CVE-2026-161335）protoc-gen-validate C++运行时IP地址验证空字节绕过漏洞</title>
+<link>https://vip.tophant.com/detail/2137762158556090371</link>
+<guid isPermaLink="false">71735ce4a9cc8788e555b32bdfe7c59d</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:29 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161335）protoc-gen-validate C++运行时IP地址验证空字节绕过漏洞
+空字节或NUL字符的处理不当</description>
+</item>
+<item>
+<title>CVE-2026-161334 · Sharkey through 2025.4.8 contains a server-side request forgery vulnerability in UrlPreviewService.fetchSummary() that skips private network blocking agents whe</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161334</link>
+<guid isPermaLink="false">68a03c22bc58a743637f2304917c997e</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:29 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Sharkey through 2025.4.8 contains a server-side request forgery vulnerability in UrlPreviewService.fetchSummary() that skips private network blocking agents when no outbound proxy is configured. Unauthenticated attackers can send GET requests to the /url endpoint, directly or via public redirects, to reach loopback, link-local and private addresses and read returned metadata.</description>
+</item>
+<item>
+<title>（CVE-2026-161334）Sharkey UrlPreviewService.fetchSummary() 未配置出站代理时跳过私有网络拦截导致服务端请求伪造漏洞</title>
+<link>https://vip.tophant.com/detail/2137762333714419712</link>
+<guid isPermaLink="false">649546f817b7b3aee02c22c24c227708</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:29 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161334）Sharkey UrlPreviewService.fetchSummary() 未配置出站代理时跳过私有网络拦截导致服务端请求伪造漏洞
+服务器端请求伪造</description>
+</item>
+<item>
+<title>（CVE-2026-161333）MCPHub Desktop 硬编码更新签名私钥导致恶意更新代码执行漏洞</title>
+<link>https://vip.tophant.com/detail/2137762158556090368</link>
+<guid isPermaLink="false">61fd5843c24562e2c8e0461f7a779e75</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:29 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-161333）MCPHub Desktop 硬编码更新签名私钥导致恶意更新代码执行漏洞
+使用硬编码的加密密钥</description>
+</item>
+<item>
+<title>（CVE-2026-161332）Pingvin Share 密码重置后未删除现有刷新令牌导致会话过期不足漏洞</title>
+<link>https://vip.tophant.com/detail/2137762158551896064</link>
+<guid isPermaLink="false">37028a7a20cf693900a296e4afe360e2</guid>
+<pubDate>Tue, 29 Dec 2026 02:25:29 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-161332）Pingvin Share 密码重置后未删除现有刷新令牌导致会话过期不足漏洞
+会话过期</description>
 </item>
 </channel>
 </rss>
