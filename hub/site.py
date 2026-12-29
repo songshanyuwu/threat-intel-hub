@@ -3,8 +3,10 @@
 import hashlib
 import json
 from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime
 from html import escape
 from pathlib import Path
+from xml.sax.saxutils import escape as xml_escape
 
 from hub.config import ROOT, settings
 from hub.sources import DOMESTIC_SOURCE_IDS, KIND_LABELS, SOURCES
@@ -52,6 +54,61 @@ def page_record(record):
 
 def _asset_version(relative_path):
     return hashlib.sha256(Path(ROOT, 'docs', relative_path).read_bytes()).hexdigest()[:12]
+
+
+FEED_LIMIT = 100
+
+
+def _rss_date(value):
+    try:
+        dt = datetime.strptime((value or '')[:19], '%Y-%m-%d %H:%M:%S').replace(tzinfo=timezone.utc)
+        return format_datetime(dt, usegmt=True)
+    except (TypeError, ValueError):
+        return ''
+
+
+def _rss_feed(records, now, base_url, title, limit=FEED_LIMIT):
+    """生成 RSS 2.0 订阅源，取最新 limit 条记录。"""
+    base = (base_url or '').rstrip('/') + '/'
+    feed_url = base + 'feed.xml'
+    parts = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+        '<channel>',
+        '<title>%s</title>' % xml_escape(title),
+        '<link>%s</link>' % xml_escape(base),
+        '<description>公开漏洞情报聚合：漏洞库、厂商通告、AI 发现与安全资讯，每 3 小时自动更新。</description>',
+        '<language>zh-CN</language>',
+        '<lastBuildDate>%s</lastBuildDate>' % format_datetime(now, usegmt=True),
+        '<atom:link href="%s" rel="self" type="application/rss+xml"/>' % xml_escape(feed_url),
+    ]
+    for record in records[:limit]:
+        url = record.get('url') or ''
+        link = url if url.startswith(('http://', 'https://')) else base
+        title_text = record.get('title') or record.get('id') or '未命名情报'
+        severity = SEVERITY_LABELS.get((record.get('severity') or 'unknown').lower(), '未知')
+        desc = ' · '.join(x for x in (record.get('source'), record.get('kind_label'), severity) if x)
+        if record.get('summary'):
+            desc += '\n' + record['summary']
+        parts.extend([
+            '<item>',
+            '<title>%s</title>' % xml_escape(title_text),
+            '<link>%s</link>' % xml_escape(link),
+            '<guid isPermaLink="false">%s</guid>' % xml_escape(record.get('md5') or record.get('id') or link),
+        ])
+        pub = _rss_date(record.get('time'))
+        if pub:
+            parts.append('<pubDate>%s</pubDate>' % pub)
+        if record.get('kind_label'):
+            parts.append('<category>%s</category>' % xml_escape(record['kind_label']))
+        if record.get('source'):
+            parts.append('<category>%s</category>' % xml_escape(record['source']))
+        parts.extend([
+            '<description>%s</description>' % xml_escape(desc),
+            '</item>',
+        ])
+    parts.extend(['</channel>', '</rss>', ''])
+    return '\n'.join(parts)
 
 
 def _row_html(record):
@@ -131,6 +188,10 @@ def render(store, docs_dir=None):
         json.dumps(latest_payload, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (data_dir / 'sources.json').write_text(
         json.dumps(sources_payload, ensure_ascii=False, indent=1), encoding='utf-8')
+    (docs_dir / 'feed.xml').write_text(
+        _rss_feed(records, now, settings.site.get('base_url', ''),
+                  settings.site.get('title', 'Threat Intel Hub')),
+        encoding='utf-8')
 
     # 服务端首屏与前端默认筛选一致：威胁情报 + 国内来源。
     default_records = [record for record in records

@@ -3,7 +3,7 @@
 [![CI](https://github.com/songshanyuwu/threat-intel-hub/actions/workflows/crawl.yml/badge.svg)](https://github.com/songshanyuwu/threat-intel-hub/actions/workflows/crawl.yml)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
-**[在线看板](https://songshanyuwu.github.io/threat-intel-hub/)** · [采集与验证任务](https://github.com/songshanyuwu/threat-intel-hub/actions/workflows/crawl.yml) · [数据接口](docs/data/latest.json)
+**[在线看板](https://songshanyuwu.github.io/threat-intel-hub/)** · [RSS 订阅](https://songshanyuwu.github.io/threat-intel-hub/feed.xml) · [采集与验证任务](https://github.com/songshanyuwu/threat-intel-hub/actions/workflows/crawl.yml) · [数据接口](docs/data/latest.json)
 
 把 `EXP-Tools/threat-broadcast` 与 `AegisOps` 威胁情报模块两边的采集源合并到一个项目：21 个公开来源统一采集，输出类 EXP 的静态看板，支持钉钉、企业微信、个人微信（Server酱）与邮箱推送，并提供 MCP stdio 服务供 AI 客户端查询；GitHub Actions 每 3 小时自动采集、生成看板并提交。
 
@@ -62,6 +62,7 @@
   docs/data/archives/YYYY-MM.json.gz（月度全量归档，提交到仓库，作持久化）
   docs/data/latest.json（近 90 天看板数据）
   docs/data/sources.json（来源状态）
+  docs/feed.xml（RSS 2.0 订阅源，最新 100 条）
   docs/index.html（静态看板）
         ↓
   通知（钉钉 / 企业微信 / Server酱 / 邮箱）  +  MCP stdio 服务（mcp_server.py）
