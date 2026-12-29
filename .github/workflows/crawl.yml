@@ -5,6 +5,12 @@ on:
     # 每 3 小时跑一次，错开整点以降低 GitHub Actions 调度延迟/丢任务概率
     - cron: '15 */3 * * *'
   workflow_dispatch:
+    inputs:
+      force:
+        description: '强制运行（忽略 2 小时内已成功运行的去重）'
+        required: false
+        default: false
+        type: boolean
   push:
     branches: [master]
     paths:
@@ -17,6 +23,7 @@ on:
       - 'docs/css/**'
 
 permissions:
+  actions: read
   contents: read
 
 concurrency:
@@ -27,22 +34,69 @@ jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      skip: ${{ steps.dedup.outputs.skip }}
     steps:
+      - name: Dedup check (skip if a successful run finished within 2 hours)
+        id: dedup
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          python3 - <<'PY'
+          import datetime, json, os, urllib.request
+
+          if os.environ.get("FORCE", "").lower() == "true":
+              print("force=true，跳过去重")
+              open(os.environ["GITHUB_OUTPUT"], "a").write("skip=false\n")
+              raise SystemExit(0)
+
+          now = datetime.datetime.now(datetime.timezone.utc)
+          cutoff = now - datetime.timedelta(hours=2)
+          repo = os.environ["GITHUB_REPOSITORY"]
+          url = (f"https://api.github.com/repos/{repo}"
+                 "/actions/workflows/crawl.yml/runs?status=success&per_page=20")
+          req = urllib.request.Request(url, headers={
+              "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+              "Accept": "application/vnd.github+json",
+          })
+          runs = json.load(urllib.request.urlopen(req, timeout=20)).get("workflow_runs", [])
+          recent = []
+          for r in runs:
+              ts = datetime.datetime.fromisoformat(r["updated_at"].replace("Z", "+00:00"))
+              if ts >= cutoff:
+                  recent.append(r)
+          if recent:
+              print(f"2 小时内已有成功运行（run {recent[0]['id']}，{recent[0]['updated_at']}），本次跳过")
+              skip = "true"
+          else:
+              print("2 小时内没有成功运行，继续")
+              skip = "false"
+          open(os.environ["GITHUB_OUTPUT"], "a").write(f"skip={skip}\n")
+          PY
+
       - uses: actions/checkout@v4
+        if: steps.dedup.outputs.skip != 'true'
       - uses: actions/setup-python@v5
+        if: steps.dedup.outputs.skip != 'true'
         with:
           python-version: '3.11'
           cache: pip
-      - run: python -m pip install -r requirements.txt
-      - run: python -m pip check
+      - if: steps.dedup.outputs.skip != 'true'
+        run: python -m pip install -r requirements.txt
+      - if: steps.dedup.outputs.skip != 'true'
+        run: python -m pip check
       - name: Run unit tests
+        if: steps.dedup.outputs.skip != 'true'
         run: python -m unittest discover -s tests -v
 
   crawl:
     needs: test
+    if: needs.test.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
+      actions: read
       contents: write
     steps:
       - uses: actions/checkout@v4
