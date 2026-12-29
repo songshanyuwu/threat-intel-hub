@@ -2,7 +2,8 @@ name: Crawl threat intelligence
 
 on:
   schedule:
-    - cron: '0 0/3 * * *'
+    # 每 3 小时跑一次，错开整点以降低 GitHub Actions 调度延迟/丢任务概率
+    - cron: '15 */3 * * *'
   workflow_dispatch:
   push:
     branches: [master]
