@@ -5,1078 +5,1115 @@
 <link>https://songshanyuwu.github.io/threat-intel-hub/</link>
 <description>公开漏洞情报聚合：漏洞库、厂商通告、AI 发现与安全资讯，每 3 小时自动更新。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 31 Dec 2026 10:47:09 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 19:50:05 GMT</lastBuildDate>
 <atom:link href="https://songshanyuwu.github.io/threat-intel-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>（CVE-2026-162745）Froala WYSIWYG Editor 5.6.0及以下版本 html.set 函数跨站脚本漏洞</title>
-<link>https://vip.tophant.com/detail/2138577481463107584</link>
-<guid isPermaLink="false">da152f46506f2a1b6cf4851a949ef810</guid>
-<pubDate>Thu, 31 Dec 2026 09:18:03 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-162745）Froala WYSIWYG Editor 5.6.0及以下版本 html.set 函数跨站脚本漏洞
-跨站脚本攻击</description>
+<title>CVE-2026-163604 · In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds() passes the criteria of the relatedToEntries, relatedToAssets, relatedToCategories, relat</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163604</link>
+<guid isPermaLink="false">97a086a168269b86674c671a2ecbd616</guid>
+<pubDate>Thu, 31 Dec 2026 18:19:43 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 严重
+In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds() passes the criteria of the relatedToEntries, relatedToAssets, relatedToCategories, relatedToTags and relatedToUsers GraphQL arguments to the element type’s resolver, which calls a query method for each criteria key. When Dev Mode is off, Craft doesn’t reject fields that the type they’re selected on doesn’t define, so their arguments aren’t validated, nor are the arguments of the fields within them, but eager loading still passes them to these handlers and to eager-loading queries. A request to /actions/graphql/api can therefore call query methods such as andWhere() with raw SQL, or attachBehaviors() with arbitrary object configuration.</description>
 </item>
 <item>
-<title>（CVE-2026-162745）Froala WYSIWYG Editor 5.6.0及以下版本 html.set 函数跨站脚本漏洞</title>
-<link>https://vip.tophant.com/detail/2138577503109910528</link>
-<guid isPermaLink="false">197ddaa9aebaf0c9be81120e5a58964b</guid>
-<pubDate>Thu, 31 Dec 2026 09:18:03 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-162745）Froala WYSIWYG Editor 5.6.0及以下版本 html.set 函数跨站脚本漏洞
-跨站脚本攻击</description>
+<title>CVE-2026-162941 · A vulnerability was detected in macrozheng mall up to dcaa93b3150352e5044708d7211b5bed0af4509f. The affected element is the function getPayloadFromToken of the</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162941</link>
+<guid isPermaLink="false">3acf91c48513e17fd1c95c4f0e342146</guid>
+<pubDate>Thu, 31 Dec 2026 18:19:40 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A vulnerability was detected in macrozheng mall up to dcaa93b3150352e5044708d7211b5bed0af4509f. The affected element is the function getPayloadFromToken of the file JwtTokenUtil.java of the component JWT Authentication Token Validation. Performing a manipulation results in improper verification of cryptographic signature. It is possible to initiate the attack remotely. The exploit is now public and may be used. The pull request to fix this issue was closed without further explanation.</description>
 </item>
 <item>
-<title>WordPress MainWP plugin &lt; 6.5.5 - Cross Site Scripting (XSS) vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577223366610944</link>
-<guid isPermaLink="false">c899c74af4f5114d43163bfb038ada2b</guid>
-<pubDate>Thu, 31 Dec 2026 08:47:04 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress MainWP plugin &lt; 6.5.5 - Cross Site Scripting (XSS) vulnerability
-跨站脚本攻击</description>
+<title>CVE-2026-162940 · A security vulnerability has been detected in WPManageNinja FluentAuth Plugin up to 3.2.0. Impacted is the function isUnattendedRequest of the file app/Hooks/Ha</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162940</link>
+<guid isPermaLink="false">56ab0d2d04a83e5597c64d34aa3704a8</guid>
+<pubDate>Thu, 31 Dec 2026 18:19:39 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A security vulnerability has been detected in WPManageNinja FluentAuth Plugin up to 3.2.0. Impacted is the function isUnattendedRequest of the file app/Hooks/Handlers/TwoFaHandler.php of the component Two-Factor Authentication. Such manipulation of the argument fls_al leads to authentication bypass using alternate channel. The attack may be performed from remote. The exploit has been disclosed publicly and may be used. Upgrading to version 3.2.1 is recommended to address this issue. The name of the patch is cb1ca188830ee525fe27a07c225ebdb59c8d64a6. Upgrading the affected component is advised. The vendor was contacted early, responded in a very professional manner and quickly released a fixed version of the affected product.</description>
 </item>
 <item>
-<title>WordPress Quiz And Survey Master plugin &lt; 11.3.6 - Cross Site Scripting (XSS) vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577223299502080</link>
-<guid isPermaLink="false">75fde6de3feb16241dea26b333239550</guid>
-<pubDate>Thu, 31 Dec 2026 08:46:51 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress Quiz And Survey Master plugin &lt; 11.3.6 - Cross Site Scripting (XSS) vulnerability
-跨站脚本攻击</description>
+<title>CVE-2026-162939 · A weakness has been identified in TOTOLINK EX200 5.2.3c.7200_B20190524. This issue affects the function web_getData of the file /cgi-bin/cstecgi.cgi of the comp</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162939</link>
+<guid isPermaLink="false">3fb239abe43470cf9c3203b9492ead06</guid>
+<pubDate>Thu, 31 Dec 2026 18:19:39 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+A weakness has been identified in TOTOLINK EX200 5.2.3c.7200_B20190524. This issue affects the function web_getData of the file /cgi-bin/cstecgi.cgi of the component Web Data Handler. This manipulation of the argument aptopicurl causes stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for attacks.</description>
 </item>
 <item>
-<title>WordPress WP Directory Kit plugin &lt; 1.6.13 - Cross Site Scripting (XSS) vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577223320473600</link>
-<guid isPermaLink="false">2d80d11a704dda9398c0d78fdb8e1a5b</guid>
-<pubDate>Thu, 31 Dec 2026 08:46:46 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress WP Directory Kit plugin &lt; 1.6.13 - Cross Site Scripting (XSS) vulnerability
-跨站脚本攻击</description>
+<title>CVE-2026-162938 · A security flaw has been discovered in Tenda AC15 15.03.05.19. This vulnerability affects the function formGetPortStatus of the file /bin/httpd. The manipulatio</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162938</link>
+<guid isPermaLink="false">1c95c5bd6219b0dcfb4d16c2849d75a8</guid>
+<pubDate>Thu, 31 Dec 2026 18:19:39 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+A security flaw has been discovered in Tenda AC15 15.03.05.19. This vulnerability affects the function formGetPortStatus of the file /bin/httpd. The manipulation of the argument wan.ipv6.en results in stack-based buffer overflow. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks.</description>
 </item>
 <item>
-<title>WordPress Countdown Timer plugin &lt; 1.4.1 - Cross Site Scripting (XSS) vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577225832861696</link>
-<guid isPermaLink="false">7ddd814181629761db57cdab10c6ca03</guid>
-<pubDate>Thu, 31 Dec 2026 08:46:12 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress Countdown Timer plugin &lt; 1.4.1 - Cross Site Scripting (XSS) vulnerability
-跨站脚本攻击</description>
+<title>CVE-2026-160964 · Joomla Extension - joomboost.com - Improper validation of file names, addresses and settings in video processing in JoomVideos extension 1.0.0-6.2.0 - Video pro</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160964</link>
+<guid isPermaLink="false">f291aefc25f3da76c407fc4f40ccf65d</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:06 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+Joomla Extension - joomboost.com - Improper validation of file names, addresses and settings in video processing in JoomVideos extension 1.0.0-6.2.0 - Video processing accepted file names, addresses and settings without checking them. The issue is fixed in version 6.2.1.</description>
 </item>
 <item>
-<title>WordPress APIExperts Square for WooCommerce plugin &lt; 4.8.0 - Broken Access Control vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577225820278784</link>
-<guid isPermaLink="false">37d7b3d8cb36166382fa23eb48149369</guid>
-<pubDate>Thu, 31 Dec 2026 08:45:28 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress APIExperts Square for WooCommerce plugin &lt; 4.8.0 - Broken Access Control vulnerability
-缺少授权</description>
-</item>
-<item>
-<title>Documenso Webhooks get-all-webhooks-by-event-trigger.ts getAllWebhooksByEventTrigger authorization</title>
-<link>https://vip.tophant.com/detail/2138577225006583808</link>
-<guid isPermaLink="false">52aa5f5b40169d20de8cfc7cf79669b1</guid>
-<pubDate>Thu, 31 Dec 2026 08:45:08 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-Documenso Webhooks get-all-webhooks-by-event-trigger.ts getAllWebhooksByEventTrigger authorization
-权限绕过
-失效的身份授权</description>
-</item>
-<item>
-<title>activepieces MCP Server Tools ap_run_action code injection</title>
-<link>https://vip.tophant.com/detail/2138577224977223680</link>
-<guid isPermaLink="false">63db889aa704cb86926c2ff57f868076</guid>
-<pubDate>Thu, 31 Dec 2026 08:30:08 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-activepieces MCP Server Tools ap_run_action code injection
-注入
-代码注入</description>
-</item>
-<item>
-<title>Ransomware Group everest Hits: Mr.Hi Smart+</title>
-<link>https://www.hookphish.com/blog/ransomware-group-everest-hits-mr-hi-smart/</link>
-<guid isPermaLink="false">dcf7c7a0e3494332f88f9a30a20fc5db</guid>
-<pubDate>Thu, 31 Dec 2026 08:20:29 GMT</pubDate>
-<category>安全资讯</category>
-<category>HookPhish</category>
-<description>HookPhish · 安全资讯 · 未知
-Summary In the latest cybersecurity news, Mr.Hi Smart+ — an organization based in US — has fallen victim to a ransomware attack conducted by…
-The post Ransomware Group everest Hits: Mr.Hi Smart+ appeared first on HookPhish.</description>
-</item>
-<item>
-<title>sveltejs svelte Compiler ast.js is_event_attribute cross site scripting</title>
-<link>https://vip.tophant.com/detail/2138577224943669248</link>
-<guid isPermaLink="false">415619b8f624fe4cc6b6071fbab80b9b</guid>
-<pubDate>Thu, 31 Dec 2026 08:15:11 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-sveltejs svelte Compiler ast.js is_event_attribute cross site scripting
-跨站脚本攻击
-代码注入</description>
-</item>
-<item>
-<title>WordPress Visual Composer Website Builder plugin &lt; 45.16.8 - Cross Site Scripting (XSS) vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577210850807808</link>
-<guid isPermaLink="false">92ab7053d7ff9827231542b3d501ca74</guid>
-<pubDate>Thu, 31 Dec 2026 08:04:50 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress Visual Composer Website Builder plugin &lt; 45.16.8 - Cross Site Scripting (XSS) vulnerability
-跨站脚本攻击</description>
-</item>
-<item>
-<title>WordPress BEAF plugin &lt; 4.7.25 - Cross Site Scripting (XSS) vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577209370218496</link>
-<guid isPermaLink="false">d9f62717774b1e5369b386218b4cd7d1</guid>
-<pubDate>Thu, 31 Dec 2026 08:03:44 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress BEAF plugin &lt; 4.7.25 - Cross Site Scripting (XSS) vulnerability
-跨站脚本攻击</description>
-</item>
-<item>
-<title>WordPress Motors plugin &lt; 1.4.132 - Cross Site Scripting (XSS) vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577208304865280</link>
-<guid isPermaLink="false">9a332ca39c5f60031a85bca09be16cd1</guid>
-<pubDate>Thu, 31 Dec 2026 08:01:23 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress Motors plugin &lt; 1.4.132 - Cross Site Scripting (XSS) vulnerability
-跨站脚本攻击</description>
-</item>
-<item>
-<title>WordPress WS Form LITE plugin &lt; 1.12.28 - Cross Site Scripting (XSS) vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577208497803264</link>
-<guid isPermaLink="false">898e79f25265480de7a0d78da0414398</guid>
-<pubDate>Thu, 31 Dec 2026 08:01:23 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-WordPress WS Form LITE plugin &lt; 1.12.28 - Cross Site Scripting (XSS) vulnerability
-跨站脚本攻击</description>
-</item>
-<item>
-<title>WordPress Motors plugin &lt; 1.4.132 - Arbitrary File Deletion vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577208283893760</link>
-<guid isPermaLink="false">71aff737ddd96ccabbaad5252d985b42</guid>
-<pubDate>Thu, 31 Dec 2026 08:01:23 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress Motors plugin &lt; 1.4.132 - Arbitrary File Deletion vulnerability
-路径遍历</description>
-</item>
-<item>
-<title>WordPress Appointment Hour Booking plugin &lt; 1.6.20 - Denial of Service Attack vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577208351002624</link>
-<guid isPermaLink="false">6444e7a48aa769e79503ff362b7c0761</guid>
-<pubDate>Thu, 31 Dec 2026 08:01:22 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-WordPress Appointment Hour Booking plugin &lt; 1.6.20 - Denial of Service Attack vulnerability
-资源分配未做限制</description>
-</item>
-<item>
-<title>WordPress WS Form LITE plugin &lt; 1.12.28 - Denial of Service Attack vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577208476831744</link>
-<guid isPermaLink="false">1aa32cc0cdc423dc9d02e3eabff4d48b</guid>
-<pubDate>Thu, 31 Dec 2026 08:01:22 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-WordPress WS Form LITE plugin &lt; 1.12.28 - Denial of Service Attack vulnerability
-资源分配未做限制</description>
-</item>
-<item>
-<title>WordPress Yatra plugin &lt; 3.3.7 - Cross Site Request Forgery (CSRF) vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577208522969088</link>
-<guid isPermaLink="false">05a7d0fc8cdb46e67b030d01ebfed414</guid>
-<pubDate>Thu, 31 Dec 2026 08:01:22 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-WordPress Yatra plugin &lt; 3.3.7 - Cross Site Request Forgery (CSRF) vulnerability
-跨站请求伪造</description>
-</item>
-<item>
-<title>GridLAB-D GLM Parser load.cpp process_macro stack-based overflow</title>
-<link>https://vip.tophant.com/detail/2138577210007752704</link>
-<guid isPermaLink="false">56d11795d2ece6015f6992509c261727</guid>
-<pubDate>Thu, 31 Dec 2026 08:00:13 GMT</pubDate>
+<title>（CVE-2026-161488）JoomVideos扩展管理员列表过滤器值验证不当</title>
+<link>https://vip.tophant.com/detail/2138698455202271232</link>
+<guid isPermaLink="false">dd1343b2368135113cc257fec377ac7a</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:06 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
 <description>斗象漏洞情报 · 威胁情报 · 低危
-GridLAB-D GLM Parser load.cpp process_macro stack-based overflow
-内存损坏
-栈溢出</description>
+（CVE-2026-161488）JoomVideos扩展管理员列表过滤器值验证不当
+输入中指定数量的验证不当</description>
 </item>
 <item>
-<title>WordPress Tainacan plugin &lt; 1.5.4 - Broken Access Control vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577208439083008</link>
-<guid isPermaLink="false">03189ddc8214ff00f7e78f9ec4075c04</guid>
-<pubDate>Thu, 31 Dec 2026 07:49:17 GMT</pubDate>
+<title>（CVE-2026-160908）JoomVideos扩展受保护视频文件访问控制绕过漏洞</title>
+<link>https://vip.tophant.com/detail/2138698413301174272</link>
+<guid isPermaLink="false">dccfdd156e300e0ae1a0f7cfdf157f0e</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:06 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
 <description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress Tainacan plugin &lt; 1.5.4 - Broken Access Control vulnerability
+（CVE-2026-160908）JoomVideos扩展受保护视频文件访问控制绕过漏洞
+权限绕过</description>
+</item>
+<item>
+<title>（CVE-2026-162937）Tenda AC15 httpd 组件 formGetSysToolDDNS 函数堆栈缓冲区溢出漏洞</title>
+<link>https://vip.tophant.com/detail/2138698367994302464</link>
+<guid isPermaLink="false">b9430331173c53df282526efdbde9a24</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:06 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-162937）Tenda AC15 httpd 组件 formGetSysToolDDNS 函数堆栈缓冲区溢出漏洞
+内存损坏</description>
+</item>
+<item>
+<title>（CVE-2026-160906）JoomVideos扩展缺少授权与所有权检查导致越权修改他人视频、频道、播放列表和文件</title>
+<link>https://vip.tophant.com/detail/2138698413280202752</link>
+<guid isPermaLink="false">b717192d7a8c415b64bf122583d8e575</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:06 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-160906）JoomVideos扩展缺少授权与所有权检查导致越权修改他人视频、频道、播放列表和文件
 缺少授权</description>
 </item>
 <item>
-<title>WordPress Flexible Subscriptions plugin &lt; 1.8.16 - Broken Access Control vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577208564912128</link>
-<guid isPermaLink="false">d55bd64ab16a30dc58eeb583ce9867ea</guid>
-<pubDate>Thu, 31 Dec 2026 07:48:52 GMT</pubDate>
+<title>CVE-2026-161488 · Joomla Extension - joomboost.com - Improper validation of list filter values in the administrator in JoomVideos extension 1.0.0-6.2.0 - The filters of the lists</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161488</link>
+<guid isPermaLink="false">ae0e2d0798b070909ccee4260f046c69</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:06 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Joomla Extension - joomboost.com - Improper validation of list filter values in the administrator in JoomVideos extension 1.0.0-6.2.0 - The filters of the lists in the administrator accepted arbitrary values instead of only valid ones. The issue is fixed in version 6.2.1.</description>
+</item>
+<item>
+<title>CVE-2026-160965 · Joomla Extension - joomboost.com - Stored XSS in titles, descriptions, reports and search words in JoomVideos extension 1.0.0-6.2.0 - Titles, descriptions, repo</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160965</link>
+<guid isPermaLink="false">ac3a1d74f3573cd8e77f27847c228111</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:06 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Joomla Extension - joomboost.com - Stored XSS in titles, descriptions, reports and search words in JoomVideos extension 1.0.0-6.2.0 - Titles, descriptions, reports and search words were printed into pages without escaping or filtering, allowing the injection of arbitrary HTML and JavaScript. The issue is fixed in version 6.2.1.</description>
+</item>
+<item>
+<title>（CVE-2026-160964）Joomla JoomVideos扩展视频处理文件名、地址和设置验证不当漏洞</title>
+<link>https://vip.tophant.com/detail/2138698413343117312</link>
+<guid isPermaLink="false">990b295bc9b2d7a7aa8054b1ef76577f</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:06 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
 <description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress Flexible Subscriptions plugin &lt; 1.8.16 - Broken Access Control vulnerability
-缺少授权</description>
+（CVE-2026-160964）Joomla JoomVideos扩展视频处理文件名、地址和设置验证不当漏洞
+参数注入</description>
 </item>
 <item>
-<title>WordPress Quiz And Survey Master plugin &lt; 11.3.6 - Content Injection vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577208602660864</link>
-<guid isPermaLink="false">e350626fc390f37cad97ef29434cef3b</guid>
-<pubDate>Thu, 31 Dec 2026 07:48:48 GMT</pubDate>
+<title>CVE-2026-162937 · A vulnerability was identified in Tenda AC15 15.03.05.19. This affects the function formGetSysToolDDNS of the file /goform/setcfm of the component httpd. The ma</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162937</link>
+<guid isPermaLink="false">93494a2961f395f2da51914384c43dd8</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:06 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+A vulnerability was identified in Tenda AC15 15.03.05.19. This affects the function formGetSysToolDDNS of the file /goform/setcfm of the component httpd. The manipulation of the argument adv.ddns1.pwd leads to stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit is publicly available and might be used.</description>
+</item>
+<item>
+<title>CVE-2026-160907 · Joomla Extension - joomboost.com - Disclosure of hidden and restricted videos, channels, playlists and categories in JoomVideos extension 1.0.0-6.2.0 - Videos t</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160907</link>
+<guid isPermaLink="false">756d19085d2187406408d085f4de3827</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:06 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Joomla Extension - joomboost.com - Disclosure of hidden and restricted videos, channels, playlists and categories in JoomVideos extension 1.0.0-6.2.0 - Videos that are hidden, scheduled, expired or restricted were still shown in players, playlists, channel previews, articles and Smart Search, and unpublished or restricted channels, playlists and categories stayed in the Smart Search results. The issue is fixed in version 6.2.1.</description>
+</item>
+<item>
+<title>CVE-2026-160906 · Joomla Extension - joomboost.com - Missing authorization and ownership checks in site and administrator actions in JoomVideos extension 1.0.0-6.2.0 - Actions on</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160906</link>
+<guid isPermaLink="false">2f84facfb36981e172cf15aafc7aa64c</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:06 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Joomla Extension - joomboost.com - Missing authorization and ownership checks in site and administrator actions in JoomVideos extension 1.0.0-6.2.0 - Actions on the site and in the administrator did not consistently check the rights of the member and the owner of the item. Members and staff with only the rights for their own items could change videos, channels, playlists and files of other users. The issue is fixed in version 6.2.1.</description>
+</item>
+<item>
+<title>（CVE-2026-160907）JoomVideos扩展隐藏及受限视频、频道、播放列表和分类信息泄露漏洞</title>
+<link>https://vip.tophant.com/detail/2138698371328774144</link>
+<guid isPermaLink="false">2aedfb2b6eed1d0f8cbad3759b744c6e</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:06 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
 <description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress Quiz And Survey Master plugin &lt; 11.3.6 - Content Injection vulnerability
-基础跨站脚本</description>
-</item>
-<item>
-<title>WordPress Checkout Fields for Blocks plugin &lt; 1.4.4 - Cross Site Scripting (XSS) vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577208543940608</link>
-<guid isPermaLink="false">df1d5aa5dd48eadce71e95a2e42aff8f</guid>
-<pubDate>Thu, 31 Dec 2026 07:48:48 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress Checkout Fields for Blocks plugin &lt; 1.4.4 - Cross Site Scripting (XSS) vulnerability
-跨站脚本攻击</description>
-</item>
-<item>
-<title>ICP DAS UA-5200 Web Server CGI ArmAngstromInstructionSet.js _GetWebAllLink_ os command injection</title>
-<link>https://vip.tophant.com/detail/2138577209990975488</link>
-<guid isPermaLink="false">a727bab909d10f55819f4b72f813bdeb</guid>
-<pubDate>Thu, 31 Dec 2026 07:45:09 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-ICP DAS UA-5200 Web Server CGI ArmAngstromInstructionSet.js _GetWebAllLink_ os command injection
-命令注入
-操作系统命令注入</description>
-</item>
-<item>
-<title>WordPress APIExperts Square for WooCommerce plugin &lt; 4.8.0 - Broken Access Control vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577208262922240</link>
-<guid isPermaLink="false">6c1f4a3274774a787a9d0c9e02bdcd87</guid>
-<pubDate>Thu, 31 Dec 2026 07:34:50 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress APIExperts Square for WooCommerce plugin &lt; 4.8.0 - Broken Access Control vulnerability
-缺少授权</description>
-</item>
-<item>
-<title>WordPress Tainacan plugin &lt; 1.5.4 - Cross Site Scripting (XSS) vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577207763800064</link>
-<guid isPermaLink="false">9627909f6d2cea7cd6fe8a61b2909526</guid>
-<pubDate>Thu, 31 Dec 2026 07:34:38 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress Tainacan plugin &lt; 1.5.4 - Cross Site Scripting (XSS) vulnerability
-跨站脚本攻击</description>
-</item>
-<item>
-<title>WordPress Extension for Leaflet Map plugin &lt; 6.3.5 - Cross Site Scripting (XSS) vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577208590077952</link>
-<guid isPermaLink="false">e62ab05e85213116743acb0e95e10b5e</guid>
-<pubDate>Thu, 31 Dec 2026 07:34:35 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress Extension for Leaflet Map plugin &lt; 6.3.5 - Cross Site Scripting (XSS) vulnerability
-跨站脚本攻击</description>
-</item>
-<item>
-<title>WordPress Kali Forms plugin &lt; 2.4.38 - Broken Access Control vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577209353441280</link>
-<guid isPermaLink="false">3e68460687259c71658534153b096f1d</guid>
-<pubDate>Thu, 31 Dec 2026 07:34:02 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress Kali Forms plugin &lt; 2.4.38 - Broken Access Control vulnerability
-缺少授权</description>
-</item>
-<item>
-<title>WordPress Kali Forms plugin &lt; 2.4.38 - Sensitive Data Exposure vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577209336664064</link>
-<guid isPermaLink="false">0246c56acf5ef7145796cc8bc77a5a99</guid>
-<pubDate>Thu, 31 Dec 2026 07:33:50 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress Kali Forms plugin &lt; 2.4.38 - Sensitive Data Exposure vulnerability
-文件或目录导致信息泄露</description>
-</item>
-<item>
-<title>（CVE-2026-162930）LZ4 压缩接口未校验无效 blockMode 导致堆越界写漏洞</title>
-<link>https://vip.tophant.com/detail/2138577253716594688</link>
-<guid isPermaLink="false">3b5ecfb141ea8617e9b63a196426b402</guid>
-<pubDate>Thu, 31 Dec 2026 07:32:53 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-162930）LZ4 压缩接口未校验无效 blockMode 导致堆越界写漏洞
-堆溢出</description>
-</item>
-<item>
-<title>Ransomware Group everest Hits: health and life AG</title>
-<link>https://www.hookphish.com/blog/ransomware-group-everest-hits-health-and-life-ag/</link>
-<guid isPermaLink="false">3d63e538ece98227ef0a8bf5aaf32e21</guid>
-<pubDate>Thu, 31 Dec 2026 07:30:18 GMT</pubDate>
-<category>安全资讯</category>
-<category>HookPhish</category>
-<description>HookPhish · 安全资讯 · 未知
-Summary In the latest cybersecurity news, health and life AG — an organization based in CH — has fallen victim to a ransomware attack…
-The post Ransomware Group everest Hits: health and life AG appeared first on HookPhish.</description>
-</item>
-<item>
-<title>ICP DAS UA-2200 LAN IPv4 Static IP ArmAngstromInstructionSet.js Lan2_SetIpv4StaticIp os command injection</title>
-<link>https://vip.tophant.com/detail/2138577209978392576</link>
-<guid isPermaLink="false">a93b965ff2c3626a1e3663044cb34af9</guid>
-<pubDate>Thu, 31 Dec 2026 07:30:09 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-ICP DAS UA-2200 LAN IPv4 Static IP ArmAngstromInstructionSet.js Lan2_SetIpv4StaticIp os command injection
-命令注入
-操作系统命令注入</description>
-</item>
-<item>
-<title>WordPress APIExperts Square for WooCommerce plugin &lt; 4.8.0 - SQL Injection vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577207654748160</link>
-<guid isPermaLink="false">58442e4fcf1d6b0674c8713ff81c79aa</guid>
-<pubDate>Thu, 31 Dec 2026 07:19:34 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-WordPress APIExperts Square for WooCommerce plugin &lt; 4.8.0 - SQL Injection vulnerability
-SQL注入</description>
-</item>
-<item>
-<title>WordPress Automatically Hierarchic Categories in Menu plugin &lt; 2.1.1 - Content Injection vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577208216784896</link>
-<guid isPermaLink="false">c0fb7c29fcebf3d1afe814a9c8dba3c6</guid>
-<pubDate>Thu, 31 Dec 2026 07:19:19 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress Automatically Hierarchic Categories in Menu plugin &lt; 2.1.1 - Content Injection vulnerability
-基础跨站脚本</description>
-</item>
-<item>
-<title>WordPress Bard theme &lt; 2.238 - Cross Site Scripting (XSS) vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577208401334272</link>
-<guid isPermaLink="false">731a7c07e5ba2e934183f678167d970a</guid>
-<pubDate>Thu, 31 Dec 2026 07:19:17 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress Bard theme &lt; 2.238 - Cross Site Scripting (XSS) vulnerability
-跨站脚本攻击</description>
-</item>
-<item>
-<title>WordPress Gutena Forms – Contact Form, Survey Form, Feedback Form, Booking Form, and Custom Form Builder plugin &lt; 2.4.0 - Cross Site Scripting (XSS) vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577207520530432</link>
-<guid isPermaLink="false">09af18124a95b97738cc5b8298eacb63</guid>
-<pubDate>Thu, 31 Dec 2026 07:19:02 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress Gutena Forms – Contact Form, Survey Form, Feedback Form, Booking Form, and Custom Form Builder plugin &lt; 2.4.0 - Cross Site Scripting (XSS) vulnerability
-跨站脚本攻击</description>
-</item>
-<item>
-<title>WordPress Bard theme &lt; 2.238 - Cross Site Scripting (XSS) vulnerability</title>
-<link>https://vip.tophant.com/detail/2138577207507947520</link>
-<guid isPermaLink="false">0615f75e53954a492b7b3d9774030690</guid>
-<pubDate>Thu, 31 Dec 2026 07:18:48 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-WordPress Bard theme &lt; 2.238 - Cross Site Scripting (XSS) vulnerability
-跨站脚本攻击</description>
-</item>
-<item>
-<title>（CVE-2026-162608）Button Block 存储型跨站脚本漏洞</title>
-<link>https://vip.tophant.com/detail/2138547246088720384</link>
-<guid isPermaLink="false">b956e49d5095dfb282feeabcaea656d6</guid>
-<pubDate>Thu, 31 Dec 2026 07:18:41 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-162608）Button Block 存储型跨站脚本漏洞
-跨站脚本攻击</description>
-</item>
-<item>
-<title>（CVE-2026-159880）WS Form LITE 跨站请求伪造（CSRF）漏洞</title>
-<link>https://vip.tophant.com/detail/2138547245988057088</link>
-<guid isPermaLink="false">8a11a80cd29076983561570d2b555872</guid>
-<pubDate>Thu, 31 Dec 2026 07:18:41 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-159880）WS Form LITE 跨站请求伪造（CSRF）漏洞
-跨站请求伪造</description>
-</item>
-<item>
-<title>（CVE-2026-159876）WPdevelop Booking Calendar 资源分配无限制或节流缺失导致 HTTP 拒绝服务漏洞</title>
-<link>https://vip.tophant.com/detail/2138547245975474176</link>
-<guid isPermaLink="false">4951ed7122220e69e7f3155ec274b144</guid>
-<pubDate>Thu, 31 Dec 2026 07:18:41 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-159876）WPdevelop Booking Calendar 资源分配无限制或节流缺失导致 HTTP 拒绝服务漏洞
-资源分配未做限制</description>
-</item>
-<item>
-<title>（CVE-2026-159843）Calculated Fields Form 跨站请求伪造漏洞</title>
-<link>https://vip.tophant.com/detail/2138547245967085568</link>
-<guid isPermaLink="false">d9b2b5b6b59fd41e7f6010ea9a967daf</guid>
-<pubDate>Thu, 31 Dec 2026 07:18:40 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-159843）Calculated Fields Form 跨站请求伪造漏洞
-跨站请求伪造</description>
-</item>
-<item>
-<title>（CVE-2026-128895）APIExperts Square for WooCommerce 缺失授权漏洞</title>
-<link>https://vip.tophant.com/detail/2138547245769953280</link>
-<guid isPermaLink="false">cdd4dea4e5155bce4daac7a32c884c70</guid>
-<pubDate>Thu, 31 Dec 2026 07:18:40 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-128895）APIExperts Square for WooCommerce 缺失授权漏洞
-缺少授权</description>
-</item>
-<item>
-<title>（CVE-2026-159846）WordPress插件Flexible Quantity – Measurement Price Calculator for WooCommerce存储型跨站脚本漏洞</title>
-<link>https://vip.tophant.com/detail/2138547245954502656</link>
-<guid isPermaLink="false">bf4915a91fc252b659c5e7b492ed4681</guid>
-<pubDate>Thu, 31 Dec 2026 07:18:40 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-159846）WordPress插件Flexible Quantity – Measurement Price Calculator for WooCommerce存储型跨站脚本漏洞
-跨站脚本攻击</description>
-</item>
-<item>
-<title>（CVE-2026-152453）impleCode Product Catalog Simple post-type-x 盲注 SQL 注入漏洞</title>
-<link>https://vip.tophant.com/detail/2138547245937725440</link>
-<guid isPermaLink="false">4a97716f8edfb325138aa66e80f9c4a8</guid>
-<pubDate>Thu, 31 Dec 2026 07:18:40 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-（CVE-2026-152453）impleCode Product Catalog Simple post-type-x 盲注 SQL 注入漏洞
-SQL注入</description>
-</item>
-<item>
-<title>DVDFab Passkey DVDFAB.SYS exposed ioctl with insufficient access control</title>
-<link>https://vip.tophant.com/detail/2138577209928060928</link>
-<guid isPermaLink="false">b90f0b26bc6196f1cd18a3310aa47f95</guid>
-<pubDate>Thu, 31 Dec 2026 07:15:09 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-DVDFab Passkey DVDFAB.SYS exposed ioctl with insufficient access control
-暴露的IOCTL访问控制不足</description>
-</item>
-<item>
-<title>Ransomware Group Wasp Hits: Palm Beach County</title>
-<link>https://www.hookphish.com/blog/ransomware-group-wasp-hits-palm-beach-county/</link>
-<guid isPermaLink="false">bbe4304258011d605021f19ece51ad7b</guid>
-<pubDate>Thu, 31 Dec 2026 07:10:21 GMT</pubDate>
-<category>安全资讯</category>
-<category>HookPhish</category>
-<description>HookPhish · 安全资讯 · 未知
-Summary In the latest cybersecurity news, Palm Beach County — an organization based in US — has fallen victim to a ransomware attack conducted…
-The post Ransomware Group Wasp Hits: Palm Beach County appeared first on HookPhish.</description>
-</item>
-<item>
-<title>jbroadway elefant Filemanager Zipper.php unzip path traversal</title>
-<link>https://vip.tophant.com/detail/2138546927862681600</link>
-<guid isPermaLink="false">b49da106c231bc2030f455426235b886</guid>
-<pubDate>Thu, 31 Dec 2026 07:00:11 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-jbroadway elefant Filemanager Zipper.php unzip path traversal
-路径遍历</description>
-</item>
-<item>
-<title>lrnselfreliance WROLPi Archive Microservice main.py extract_readability os command injection</title>
-<link>https://vip.tophant.com/detail/2138546927837515776</link>
-<guid isPermaLink="false">6fe3ef5d24e4b69605790e98f7524e6f</guid>
-<pubDate>Thu, 31 Dec 2026 06:45:09 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-lrnselfreliance WROLPi Archive Microservice main.py extract_readability os command injection
-命令注入
-操作系统命令注入</description>
-</item>
-<item>
-<title>ICP DAS U-7526M Firmware - OS Command Injection</title>
-<link>https://vip.tophant.com/detail/2138546926419841024</link>
-<guid isPermaLink="false">e59ef710dd87c82bf0fb2b211c4bc645</guid>
-<pubDate>Thu, 31 Dec 2026 06:34:31 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-ICP DAS U-7526M Firmware - OS Command Injection
-操作系统命令注入</description>
-</item>
-<item>
-<title>ICP DAS U-7526M Firmware - OS Command Injection</title>
-<link>https://vip.tophant.com/detail/2138546926398869504</link>
-<guid isPermaLink="false">23ff4fd6bc99e369b4604e0c276020bb</guid>
-<pubDate>Thu, 31 Dec 2026 06:34:09 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-ICP DAS U-7526M Firmware - OS Command Injection
-操作系统命令注入</description>
-</item>
-<item>
-<title>ICP DAS U-7526M Firmware - OS Command Injection</title>
-<link>https://vip.tophant.com/detail/2138546926382092288</link>
-<guid isPermaLink="false">faddf7586e5e2285e694dac09698886f</guid>
-<pubDate>Thu, 31 Dec 2026 06:33:43 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-ICP DAS U-7526M Firmware - OS Command Injection
-操作系统命令注入</description>
-</item>
-<item>
-<title>ICP DAS U-7526M Firmware - OS Command Injection</title>
-<link>https://vip.tophant.com/detail/2138546926369509376</link>
-<guid isPermaLink="false">aa46c8b9d78dd485fec02f8164971db0</guid>
-<pubDate>Thu, 31 Dec 2026 06:33:00 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-ICP DAS U-7526M Firmware - OS Command Injection
-操作系统命令注入</description>
-</item>
-<item>
-<title>（CVE-2026-162322）Moxa MXview One Series 用户账户管理API授权不当导致Supervisor角色越权管理用户账户</title>
-<link>https://vip.tophant.com/detail/2138546927082541056</link>
-<guid isPermaLink="false">872e3b05b08110dc2cf9c049b75cab34</guid>
-<pubDate>Thu, 31 Dec 2026 06:32:47 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 低危
-（CVE-2026-162322）Moxa MXview One Series 用户账户管理API授权不当导致Supervisor角色越权管理用户账户
+（CVE-2026-160907）JoomVideos扩展隐藏及受限视频、频道、播放列表和分类信息泄露漏洞
 授权不当</description>
 </item>
 <item>
-<title>ICP DAS U-7526M Firmware - OS Command Injection</title>
-<link>https://vip.tophant.com/detail/2138546926344343552</link>
-<guid isPermaLink="false">28ce4ea818cbe07c8b1c61764db1eca4</guid>
-<pubDate>Thu, 31 Dec 2026 06:32:26 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-ICP DAS U-7526M Firmware - OS Command Injection
-操作系统命令注入</description>
+<title>CVE-2026-160908 · Joomla Extension - joomboost.com - Access control bypass for protected video files in JoomVideos extension 1.0.0-6.2.0 - Protected video links could be used to</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160908</link>
+<guid isPermaLink="false">28b849451e86c154ebb05d7f8aefa422</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:06 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Joomla Extension - joomboost.com - Access control bypass for protected video files in JoomVideos extension 1.0.0-6.2.0 - Protected video links could be used to open other files than the one they were made for, and the video folder stayed directly accessible while the protection of local video files was switched on. The issue is fixed in version 6.2.1.</description>
 </item>
 <item>
-<title>ICP DAS U-7526M Firmware - OS Command Injection</title>
-<link>https://vip.tophant.com/detail/2138546926327566336</link>
-<guid isPermaLink="false">a4d19b5a14a6d48d48a2e4cc9f82e4fc</guid>
-<pubDate>Thu, 31 Dec 2026 06:32:00 GMT</pubDate>
+<title>（CVE-2026-160965）JoomVideos扩展标题、描述、举报和搜索词存储型跨站脚本漏洞</title>
+<link>https://vip.tophant.com/detail/2138698455202271233</link>
+<guid isPermaLink="false">26b881755910ef0940f62ca9fea4906c</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:06 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-ICP DAS U-7526M Firmware - OS Command Injection
-操作系统命令注入</description>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-160965）JoomVideos扩展标题、描述、举报和搜索词存储型跨站脚本漏洞
+跨站脚本攻击</description>
 </item>
 <item>
-<title>ICP DAS U-7526M Firmware - OS Command Injection</title>
-<link>https://vip.tophant.com/detail/2138546926306594816</link>
-<guid isPermaLink="false">8919c0a5fddaf472f57aa61054a60ccd</guid>
-<pubDate>Thu, 31 Dec 2026 06:31:20 GMT</pubDate>
+<title>（CVE-2026-160905）Joomla Astroid Template Framework 扩展小部件 javascript: 链接存储型跨站脚本漏洞</title>
+<link>https://vip.tophant.com/detail/2138698287153287168</link>
+<guid isPermaLink="false">f70f6083fa3c616b1f3a6f78cac67395</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:05 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-ICP DAS U-7526M Firmware - OS Command Injection
-操作系统命令注入</description>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-160905）Joomla Astroid Template Framework 扩展小部件 javascript: 链接存储型跨站脚本漏洞
+跨站脚本攻击</description>
 </item>
 <item>
-<title>ICP DAS U-7526M Firmware - OS Command Injection</title>
-<link>https://vip.tophant.com/detail/2138546926294011904</link>
-<guid isPermaLink="false">7eb6952a0ab074aff8a9eaabb9cac295</guid>
-<pubDate>Thu, 31 Dec 2026 06:30:48 GMT</pubDate>
+<title>CVE-2026-160903 · Joomla Extension - rolandd.com - SAML private keys readable by other local users after an update in RO Single Sign On extension 2.2.0-2.3.1 - During an update t</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160903</link>
+<guid isPermaLink="false">e549d28322095d7a33853c9baee4751f</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:05 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Joomla Extension - rolandd.com - SAML private keys readable by other local users after an update in RO Single Sign On extension 2.2.0-2.3.1 - During an update the package installer backed up and restored the SAML private keys without preserving their file permissions. Keys that were readable only by their owner could become readable by other local users of the server. The issue is fixed in version 3.0.0.</description>
+</item>
+<item>
+<title>CVE-2026-160375 · Joomla Extension - rolandd.com - Open redirect in the login task in RO Single Sign On extension 1.2.0-2.3.1 - The login task of the component redirected to the</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160375</link>
+<guid isPermaLink="false">bc4ca1daddc3633378d844114b6c6cf1</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:05 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Joomla Extension - rolandd.com - Open redirect in the login task in RO Single Sign On extension 1.2.0-2.3.1 - The login task of the component redirected to the address given in the return parameter after a successful login without checking that it belongs to the same website. Attackers can craft login links that send users to another website after they logged in. Only profiles with the redirect set to the active page are affected. The issue is fixed in version 3.0.0.</description>
+</item>
+<item>
+<title>（CVE-2026-160904）Joomla Astroid Template Framework 扩展 Map 小部件标题存储型 XSS 漏洞</title>
+<link>https://vip.tophant.com/detail/2138698287081984000</link>
+<guid isPermaLink="false">89c9be5d91d6850198bde0908b226b15</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:05 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-ICP DAS U-7526M Firmware - OS Command Injection
-操作系统命令注入</description>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-160904）Joomla Astroid Template Framework 扩展 Map 小部件标题存储型 XSS 漏洞
+跨站脚本攻击</description>
 </item>
 <item>
-<title>ICP DAS U-7526M Firmware - OS Command Injection</title>
-<link>https://vip.tophant.com/detail/2138546926277234688</link>
-<guid isPermaLink="false">a15a92fae1ebed5160d1b14f58b92ed1</guid>
-<pubDate>Thu, 31 Dec 2026 06:30:23 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-ICP DAS U-7526M Firmware - OS Command Injection
-操作系统命令注入</description>
-</item>
-<item>
-<title>prasathmani TinyFileManager Archive Viewer tinyfilemanager.php cross site scripting</title>
-<link>https://vip.tophant.com/detail/2138546927850098688</link>
-<guid isPermaLink="false">44088857f17e56ea52127c303fee88b8</guid>
-<pubDate>Thu, 31 Dec 2026 06:30:10 GMT</pubDate>
+<title>（CVE-2026-160375）Joomla RO Single Sign On 扩展登录任务开放重定向漏洞</title>
+<link>https://vip.tophant.com/detail/2138698328970498048</link>
+<guid isPermaLink="false">662c5462011a8ccbfe172eea2247086d</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:05 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
 <description>斗象漏洞情报 · 威胁情报 · 低危
-prasathmani TinyFileManager Archive Viewer tinyfilemanager.php cross site scripting
-跨站脚本攻击
-代码注入</description>
+（CVE-2026-160375）Joomla RO Single Sign On 扩展登录任务开放重定向漏洞
+任意重定向</description>
 </item>
 <item>
-<title>ICP DAS U-7526M Firmware - OS Command Injection</title>
-<link>https://vip.tophant.com/detail/2138546926260457472</link>
-<guid isPermaLink="false">1cb673025cd42d6c9408770054038758</guid>
-<pubDate>Thu, 31 Dec 2026 06:29:48 GMT</pubDate>
+<title>（CVE-2026-160903）RO Single Sign On扩展更新后未保留SAML私钥文件权限导致其他本地用户可读</title>
+<link>https://vip.tophant.com/detail/2138698329037606912</link>
+<guid isPermaLink="false">3a21dcecea5ffdda3106cd3df9fe8e98</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:05 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-ICP DAS U-7526M Firmware - OS Command Injection
-操作系统命令注入</description>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-160903）RO Single Sign On扩展更新后未保留SAML私钥文件权限导致其他本地用户可读
+权限分配不正确</description>
 </item>
 <item>
-<title>ICP DAS U-7526M Firmware - OS Command Injection</title>
-<link>https://vip.tophant.com/detail/2138546926235291648</link>
-<guid isPermaLink="false">42fb7fa95f03ad66e6d390743b92d4bf</guid>
-<pubDate>Thu, 31 Dec 2026 06:29:07 GMT</pubDate>
+<title>CVE-2026-160905 · Joomla Extension - astroidframe.work - Stored XSS through javascript: links in widgets in Astroid Template Framework extension 3.1.0-4.0.2 - Widgets printed lin</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160905</link>
+<guid isPermaLink="false">28db5cf452cd858c619522e785e85064</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:05 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Joomla Extension - astroidframe.work - Stored XSS through javascript: links in widgets in Astroid Template Framework extension 3.1.0-4.0.2 - Widgets printed link addresses without checking their scheme, among them the address of the Video widget and the redirect of the Form Builder. A user who can edit widget content could store a link that runs JavaScript when a visitor follows it. The issue is fixed in version 4.0.3.</description>
+</item>
+<item>
+<title>CVE-2026-160904 · Joomla Extension - astroidframe.work - Stored XSS through the title of the Map widget in Astroid Template Framework extension 3.1.0-4.0.2 - The Map widget print</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160904</link>
+<guid isPermaLink="false">1ce181808a9b06f0d3daf9da2c8fc595</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:05 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Joomla Extension - astroidframe.work - Stored XSS through the title of the Map widget in Astroid Template Framework extension 3.1.0-4.0.2 - The Map widget printed its data, including the title, into the HTML of the page without escaping. A title, for example one taken from Dynamic Content, could inject arbitrary HTML and JavaScript into the page. The issue is fixed in version 4.0.3.</description>
+</item>
+<item>
+<title>（CVE-2026-154486）wolfBoot 未验证签名覆盖范围外的镜像头 TLV 导致设备树摘要和内核命令行被篡改</title>
+<link>https://vip.tophant.com/detail/2138698244493021184</link>
+<guid isPermaLink="false">cf564c6a883f597785bc5247cb063cef</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:04 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-ICP DAS U-7526M Firmware - OS Command Injection
-操作系统命令注入</description>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-154486）wolfBoot 未验证签名覆盖范围外的镜像头 TLV 导致设备树摘要和内核命令行被篡改
+数据加密签名验证不当</description>
 </item>
 <item>
-<title>ICP DAS U-7526M Firmware - OS Command Injection</title>
-<link>https://vip.tophant.com/detail/2138546926222708736</link>
-<guid isPermaLink="false">d52071e96703ffd516badca696c67e61</guid>
-<pubDate>Thu, 31 Dec 2026 06:28:18 GMT</pubDate>
+<title>CVE-2026-154486 · wolfBoot 2.10.0 does not verify that certain image-header TLVs are within the signature-covered part of the header before trusting them. The image signature cov</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-154486</link>
+<guid isPermaLink="false">3265b1aa7ae774e8ff85f958d2daa61e</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:04 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+wolfBoot 2.10.0 does not verify that certain image-header TLVs are within the signature-covered part of the header before trusting them. The image signature covers the header only up to the image hash TLV, but the lookups for the device tree digest (HDR_DEVICE_TREE_DIGEST, src/update_ram.c) and the EFI kernel command line (HDR_CMDLINE, include/wolfboot_efi.h) returned the first matching TLV anywhere in the header. An attacker who can write to boot storage can append such a TLV to a validly signed image that carries none: a device tree digest causes a modified device tree to be treated as authenticated (also bypassing WOLFBOOT_REQUIRE_SIGNED_DTB), and a command line is passed to the kernel via EFI LoadOptions. The signed kernel image itself cannot be modified. Images signed with the sign tool's --dts or --cmdline option (so the TLV is signature-covered) are not affected.</description>
+</item>
+<item>
+<title>CVE-2026-118099 · Insufficient validation of the claimed partition identifier in the A/B boot paths (RAM boot, hardware swap, disk A/B boot) in wolfSSL wolfBoot 1.12 through 2.10</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-118099</link>
+<guid isPermaLink="false">ba4018cf1022a14174bbb1a334426ebb</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:03 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+Insufficient validation of the claimed partition identifier in the A/B boot paths (RAM boot, hardware swap, disk A/B boot) in wolfSSL wolfBoot 1.12 through 2.10.0 on all supported platforms allows an attacker holding a signing key whose permission mask is restricted to a different partition to boot a firmware image claiming a foreign partition on the target core, crossing the intended trust boundary and enabling code execution there via staging the image in the target core's A/B partition in a multi-partition deployment using a shared keystore.</description>
+</item>
+<item>
+<title>（CVE-2026-118099）wolfBoot A/B启动路径分区标识校验不足导致跨分区信任边界代码执行漏洞</title>
+<link>https://vip.tophant.com/detail/2138698243989704705</link>
+<guid isPermaLink="false">0151d664f68599d46fb4b8009eec6acb</guid>
+<pubDate>Thu, 31 Dec 2026 17:18:03 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-ICP DAS U-7526M Firmware - OS Command Injection
-操作系统命令注入</description>
+<description>斗象漏洞情报 · 威胁情报 · 低危
+（CVE-2026-118099）wolfBoot A/B启动路径分区标识校验不足导致跨分区信任边界代码执行漏洞
+权限绕过</description>
 </item>
 <item>
-<title>OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwright/artisan, /playwright/query, /playwright/select and /playwright/user) without any authentication or authorization check. The controller only verifies that ENVIRONMENT is "development" or "testing" (or that demo mode is enabled), so any remote unauthenticated attacker who can reach an instance running in such a configuration - which includes the project's Docker deployment, where CI_ENV is set to development - can invoke arbitrary Laravel Artisan commands and execute arbitrary SQL statements, including writes, against the application database. This permits disclosure and modification of all stored data (for example, user password hashes, the application key, SMTP credentials, and third-party API tokens) and execution of destructive commands such as migrate:fresh or db:wipe, resulting in a complete loss of confidentiality, integrity, and availability of the application and its database.</title>
-<link>https://www.tenable.com/cve/CVE-2026-162918</link>
-<guid isPermaLink="false">d332008ed256e3fbb746a35513745d11</guid>
-<pubDate>Thu, 31 Dec 2026 05:19:38 GMT</pubDate>
+<title>Ransomware Group Spirals Hits: WorkWell</title>
+<link>https://www.hookphish.com/blog/ransomware-group-spirals-hits-workwell/</link>
+<guid isPermaLink="false">58b806c5926caff262a064371efab5fc</guid>
+<pubDate>Thu, 31 Dec 2026 17:10:09 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, WorkWell — an organization based in US — has fallen victim to a ransomware attack conducted by the…
+The post Ransomware Group Spirals Hits: WorkWell appeared first on HookPhish.</description>
+</item>
+<item>
+<title>'It's worth getting those sites moved or covered now': Experts warn over 30,000 top websites could soon be running unsupported PHP</title>
+<link>https://www.techradar.com/pro/security/its-worth-getting-those-sites-moved-or-covered-now-experts-warn-over-30-000-top-websites-could-soon-be-running-unsupported-php</link>
+<guid isPermaLink="false">187d15c7a816f60e2bd43265a22cca3e</guid>
+<pubDate>Thu, 31 Dec 2026 17:05:00 GMT</pubDate>
+<category>安全资讯</category>
+<category>TechRadar 安全</category>
+<description>TechRadar 安全 · 安全资讯 · 未知
+PHP 8.2 has officially reached end of life, meaning tens of thousands of websites are now exposed to whatever flaws are found tomorrow.</description>
+</item>
+<item>
+<title>Ransomware Group m3rx Hits: profileproducts.com.au</title>
+<link>https://www.hookphish.com/blog/ransomware-group-m3rx-hits-profileproducts-com-au/</link>
+<guid isPermaLink="false">7643f58eedc8efd14bf011c1c5cd5dd8</guid>
+<pubDate>Thu, 31 Dec 2026 17:00:29 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, profileproducts.com.au — an organization based in AU — has fallen victim to a ransomware attack conducted by the…
+The post Ransomware Group m3rx Hits: profileproducts.com.au appeared first on HookPh</description>
+</item>
+<item>
+<title>（CVE-2026-162935）ZoneMinder 事件导出归档下载功能授权绕过漏洞</title>
+<link>https://vip.tophant.com/detail/2138698242282622978</link>
+<guid isPermaLink="false">ebff792f32bd2201e67a9a9b91243816</guid>
+<pubDate>Thu, 31 Dec 2026 16:22:08 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162935）ZoneMinder 事件导出归档下载功能授权绕过漏洞
+失效的身份授权</description>
+</item>
+<item>
+<title>CVE-2026-163579 · Jpom before 2.11.17 contains a missing authorization vulnerability in FileStorageController's hasFile() endpoint that allows authenticated users from any worksp</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163579</link>
+<guid isPermaLink="false">e2f77b571a942fba9c1c4089f918262b</guid>
+<pubDate>Thu, 31 Dec 2026 16:22:08 GMT</pubDate>
 <category>漏洞库</category>
-<category>Tenable (Nessus)</category>
-<description>Tenable (Nessus) · 漏洞库 · 严重
-OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwright/artisan, /playwright/query, /playwright/select and /playwright/user) without any authentication or authorization check. The controller only verifies that ENVIRONMENT is "development" or "testing" (or that demo mode is enabled), so any remote unauthenticated attacker who can reach an instance running in such a configuration - which includes the project's Docker deployment, where CI_ENV is set to development - can invoke arbitrary Laravel Artisan commands and execute arbitrary SQL statements, including writes, against the application database. This permits disclosure and modification of all stored data (for example, user password hashes, the application key, SMTP credentials, and third-party API tokens) and execution of destructive commands such as migrate:fresh or db:wipe, resulting in a complete loss of confidentiality, integrity, and availability of the application and its database.</description>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Jpom before 2.11.17 contains a missing authorization vulnerability in FileStorageController's hasFile() endpoint that allows authenticated users from any workspace to retrieve another workspace's file metadata by querying GET /file-storage/has-file with a known file MD5, since the handler resolves records without workspace-scoping and bypasses the PermissionInterceptor check applied to LIST methods. Attackers can leverage the leaked triggerToken and file alias from the disclosed metadata to anonymously download the victim workspace's file via the unauthenticated GET /api/file-storage/download/{id}/{token} endpoint, breaking the multi-tenant workspace isolation boundary.</description>
 </item>
 <item>
-<title>CVE-2026-162920 · Kroki Server before 0.37.1 has an unauthenticated remote command execution vulnerability in the default TikZ rendering endpoint. Kroki removes PostScript specia</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162920</link>
-<guid isPermaLink="false">be6382dcad94c2ee2e1fda66818b11b4</guid>
-<pubDate>Thu, 31 Dec 2026 05:19:38 GMT</pubDate>
+<title>（CVE-2026-162936）Tenda AC15 DHCP服务器表单formGetDhcpServer的dhcps.start参数栈缓冲区溢出</title>
+<link>https://vip.tophant.com/detail/2138698242282622976</link>
+<guid isPermaLink="false">bcbc939a28343865dfb6975fd63a60f0</guid>
+<pubDate>Thu, 31 Dec 2026 16:22:08 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162936）Tenda AC15 DHCP服务器表单formGetDhcpServer的dhcps.start参数栈缓冲区溢出
+内存损坏</description>
+</item>
+<item>
+<title>CVE-2026-162935 · A vulnerability was found in ZoneMinder up to 1.38.6. Affected by this vulnerability is an unknown functionality of the file web/views/download.php of the compo</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162935</link>
+<guid isPermaLink="false">89844dd90d6d689f8217f77845d28c2f</guid>
+<pubDate>Thu, 31 Dec 2026 16:22:08 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A vulnerability was found in ZoneMinder up to 1.38.6. Affected by this vulnerability is an unknown functionality of the file web/views/download.php of the component Event Export Archive Delivery. Performing a manipulation of the argument file/connkey/export_root results in authorization bypass. The attack may be initiated remotely. The exploit has been made public and could be used. The patch is named 46a9fdd56bcc3945b6d5e8144aa10e8b7b3640c1. Applying a patch is the recommended action to fix this issue.</description>
+</item>
+<item>
+<title>CVE-2026-162936 · A vulnerability was determined in Tenda AC15 15.03.05.19. Affected by this issue is the function formGetDhcpServer of the file /goform/setcfm of the component D</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162936</link>
+<guid isPermaLink="false">46d678056e689965a2493d489036ab15</guid>
+<pubDate>Thu, 31 Dec 2026 16:22:08 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A vulnerability was determined in Tenda AC15 15.03.05.19. Affected by this issue is the function formGetDhcpServer of the file /goform/setcfm of the component DHCP Server Form. Executing a manipulation of the argument dhcps.start can lead to stack-based buffer overflow. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized.</description>
+</item>
+<item>
+<title>（CVE-2026-163579）Jpom FileStorageController hasFile() 跨工作区授权缺失导致文件元数据泄露与匿名下载</title>
+<link>https://vip.tophant.com/detail/2138698242282622979</link>
+<guid isPermaLink="false">3a363dc42c65c8ec6c0b336a7d0dbb50</guid>
+<pubDate>Thu, 31 Dec 2026 16:22:08 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163579）Jpom FileStorageController hasFile() 跨工作区授权缺失导致文件元数据泄露与匿名下载
+权限绕过</description>
+</item>
+<item>
+<title>CVE-2026-160909 · Joomla Extension - joomboost.com - Uploads, imports and embed codes bypass member rights, file type and quota checks in JoomVideos extension 1.0.0-6.2.0 - Not e</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160909</link>
+<guid isPermaLink="false">f93f657c43632ceee79227f9c2f6adfa</guid>
+<pubDate>Thu, 31 Dec 2026 16:22:07 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
 <description>NVD · 漏洞库 · 严重
-Kroki Server before 0.37.1 has an unauthenticated remote command execution vulnerability in the default TikZ rendering endpoint. Kroki removes PostScript specials only from the top-level DVI file before invoking dvisvgm. An attacker-controlled TeX document can write a virtual-font file in the renderer's permitted temporary working directory. dvisvgm resolves that file after Kroki's sanitizer has completed, and executes its character packet as a nested DVI fragment. A nested PostScript special can therefore reach the Ghostscript-backed handler and execute an attacker-supplied OS command. The issue is reachable through POST /tikz/svg without authentication in the stock official image with secure mode enabled. 0.37.1 fixes the issue by rendering the sanitized DVI from an attacker-free directory. Attack prerequisites are only network access to the default TikZ endpoint. No authentication, user interaction, unsafe-mode setting, plugin, account, companion service, or writable host mount is required. The impact is that an unauthenticated remote attacker can execute arbitrary commands as the kroki container user, compromising confidentiality, integrity, and availability within that account's authority. (Container escape, host compromise, and privilege escalation have not been demonstrated and are not claimed.)</description>
+Joomla Extension - joomboost.com - Uploads, imports and embed codes bypass member rights, file type and quota checks in JoomVideos extension 1.0.0-6.2.0 - Not every form for uploads, imports and embed codes applied the rights of the member, the allowed file types and the quotas. The issue is fixed in version 6.2.1.</description>
 </item>
 <item>
-<title>rustypaste before 0.18.2 allows directory traversal. A flaw in util::safe_path_join (src/util.rs) and a sibling path traversal issue in Paste::store_url (src/paste.rs) allow attackers to write expiring URL paste files outside the intended upload subdirectory via crafted filename headers, when expiry_date is set. NOTE: this issue exists because of an incomplete fix for CVE-2026-90774.</title>
-<link>https://www.tenable.com/cve/CVE-2026-162919</link>
-<guid isPermaLink="false">8dd2d68758e31b29258b370590d8f3ed</guid>
-<pubDate>Thu, 31 Dec 2026 05:19:38 GMT</pubDate>
-<category>漏洞库</category>
-<category>Tenable (Nessus)</category>
-<description>Tenable (Nessus) · 漏洞库 · 低危
-rustypaste before 0.18.2 allows directory traversal. A flaw in util::safe_path_join (src/util.rs) and a sibling path traversal issue in Paste::store_url (src/paste.rs) allow attackers to write expiring URL paste files outside the intended upload subdirectory via crafted filename headers, when expiry_date is set. NOTE: this issue exists because of an incomplete fix for CVE-2026-90774.</description>
+<title>（CVE-2026-160909）JoomVideos扩展上传、导入和嵌入代码绕过成员权限、文件类型及配额检查</title>
+<link>https://vip.tophant.com/detail/2138698367948165120</link>
+<guid isPermaLink="false">c1072399d2993b88f7f17851d39457ae</guid>
+<pubDate>Thu, 31 Dec 2026 16:22:07 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-160909）JoomVideos扩展上传、导入和嵌入代码绕过成员权限、文件类型及配额检查
+任意上传</description>
 </item>
 <item>
-<title>CVE-2026-162919 · rustypaste before 0.18.2 allows directory traversal. A flaw in util::safe_path_join (src/util.rs) and a sibling path traversal issue in Paste::store_url (src/pa</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162919</link>
-<guid isPermaLink="false">730b1f357ef5237b4e066e93d8e7621f</guid>
-<pubDate>Thu, 31 Dec 2026 05:19:38 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-rustypaste before 0.18.2 allows directory traversal. A flaw in util::safe_path_join (src/util.rs) and a sibling path traversal issue in Paste::store_url (src/paste.rs) allow attackers to write expiring URL paste files outside the intended upload subdirectory via crafted filename headers, when expiry_date is set. NOTE: this issue exists because of an incomplete fix for CVE-2026-90774.</description>
-</item>
-<item>
-<title>CVE-2026-162918 · OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwright/artisan, /playwright/query, /playwright/select and /playwright/user</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162918</link>
-<guid isPermaLink="false">406a89117ecc4f4e2a29e060bf17121d</guid>
-<pubDate>Thu, 31 Dec 2026 05:19:38 GMT</pubDate>
+<title>CVE-2026-161489 · Joomla Extension - joomboost.com - Missing SSL certificate validation when fetching details from remote video sites in JoomVideos extension 1.0.0-6.1.9 - Reques</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161489</link>
+<guid isPermaLink="false">8476e741eb5f4cd2581bec8a8cfaf287</guid>
+<pubDate>Thu, 31 Dec 2026 16:22:07 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwright/artisan, /playwright/query, /playwright/select and /playwright/user) without any authentication or authorization check. The controller only verifies that ENVIRONMENT is "development" or "testing" (or that demo mode is enabled), so any remote unauthenticated attacker who can reach an instance running in such a configuration - which includes the project's Docker deployment, where CI_ENV is set to development - can invoke arbitrary Laravel Artisan commands and execute arbitrary SQL statements, including writes, against the application database. This permits disclosure and modification of all stored data (for example, user password hashes, the application key, SMTP credentials, and third-party API tokens) and execution of destructive commands such as migrate:fresh or db:wipe, resulting in a complete loss of confidentiality, integrity, and availability of the application and its database.</description>
+<description>NVD · 漏洞库 · 中危
+Joomla Extension - joomboost.com - Missing SSL certificate validation when fetching details from remote video sites in JoomVideos extension 1.0.0-6.1.9 - Requests that fetch video details from remote video sites did not validate the SSL certificate of the remote site. The issue is fixed in version 6.2.0.</description>
 </item>
 <item>
-<title>Kroki Server before 0.37.1 has an unauthenticated remote command execution vulnerability in the default TikZ rendering endpoint. Kroki removes PostScript specials only from the top-level DVI file before invoking dvisvgm. An attacker-controlled TeX document can write a virtual-font file in the renderer's permitted temporary working directory. dvisvgm resolves that file after Kroki's sanitizer has completed, and executes its character packet as a nested DVI fragment. A nested PostScript special can therefore reach the Ghostscript-backed handler and execute an attacker-supplied OS command. The issue is reachable through POST /tikz/svg without authentication in the stock official image with secure mode enabled. 0.37.1 fixes the issue by rendering the sanitized DVI from an attacker-free directory. Attack prerequisites are only network access to the default TikZ endpoint. No authentication, user interaction, unsafe-mode setting, plugin, account, companion service, or writable host mount is required. The impact is that an unauthenticated remote attacker can execute arbitrary commands as the kroki container user, compromising confidentiality, integrity, and availability within that account's authority. (Container escape, host compromise, and privilege escalation have not been demonstrated and are not claimed.)</title>
-<link>https://www.tenable.com/cve/CVE-2026-162920</link>
-<guid isPermaLink="false">1937cae352aeb46311797c66907d8771</guid>
-<pubDate>Thu, 31 Dec 2026 05:19:38 GMT</pubDate>
-<category>漏洞库</category>
-<category>Tenable (Nessus)</category>
-<description>Tenable (Nessus) · 漏洞库 · 严重
-Kroki Server before 0.37.1 has an unauthenticated remote command execution vulnerability in the default TikZ rendering endpoint. Kroki removes PostScript specials only from the top-level DVI file before invoking dvisvgm. An attacker-controlled TeX document can write a virtual-font file in the renderer's permitted temporary working directory. dvisvgm resolves that file after Kroki's sanitizer has completed, and executes its character packet as a nested DVI fragment. A nested PostScript special can therefore reach the Ghostscript-backed handler and execute an attacker-supplied OS command. The issue is reachable through POST /tikz/svg without authentication in the stock official image with secure mode enabled. 0.37.1 fixes the issue by rendering the sanitized DVI from an attacker-free directory. Attack prerequisites are only network access to the default TikZ endpoint. No authentication, user interaction, unsafe-mode setting, plugin, account, companion service, or writable host mount is required. The impact is that an unauthenticated remote attacker can execute arbitrary commands as the kroki container user, compromising confidentiality, integrity, and availability within that account's authority. (Container escape, host compromise, and privilege escalation have not been demonstrated and are not claimed.)</description>
-</item>
-<item>
-<title>A vulnerability was determined in Flix KuaiChuan up to 2.4.5. This affects an unknown part of the component LAN Device Channel Handler. Executing a manipulation can lead to cleartext transmission of sensitive information. The attack can be launched remotely. Attacks of this nature are highly complex. It is indicated that the exploitability is difficult. The exploit has been publicly disclosed and may be utilized.</title>
-<link>https://www.tenable.com/cve/CVE-2026-162632</link>
-<guid isPermaLink="false">dc0828dd50ff13a54a79246149d7ee34</guid>
-<pubDate>Thu, 31 Dec 2026 05:19:37 GMT</pubDate>
-<category>漏洞库</category>
-<category>Tenable (Nessus)</category>
-<description>Tenable (Nessus) · 漏洞库 · 中危
-A vulnerability was determined in Flix KuaiChuan up to 2.4.5. This affects an unknown part of the component LAN Device Channel Handler. Executing a manipulation can lead to cleartext transmission of sensitive information. The attack can be launched remotely. Attacks of this nature are highly complex. It is indicated that the exploitability is difficult. The exploit has been publicly disclosed and may be utilized.</description>
-</item>
-<item>
-<title>CVE-2026-162627 · A vulnerability was found in vgmstream up to r2168. Affected by this issue is the function block_update_mul of the file src/layout/blocked_mul.c of the componen</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162627</link>
-<guid isPermaLink="false">b45dc5086aa285d82efe334c61a20880</guid>
-<pubDate>Thu, 31 Dec 2026 05:19:37 GMT</pubDate>
+<title>CVE-2026-161911 · PHP::Serialization::XS versions before 0.13 for Perl read outside the input in unserialize via unchecked lengths.</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161911</link>
+<guid isPermaLink="false">82432d13d94ba37024d4c5bb9148ee4c</guid>
+<pubDate>Thu, 31 Dec 2026 16:22:07 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-A vulnerability was found in vgmstream up to r2168. Affected by this issue is the function block_update_mul of the file src/layout/blocked_mul.c of the component Blocked Layout Handler. Performing a manipulation results in infinite loop. The attack can be initiated remotely. The exploit has been made public and could be used. The reported GitHub issue was closed with the reason "completed". However, it was not possible to determine the PR or commit which could have fixed this issue.</description>
+<description>NVD · 漏洞库 · 未知
+PHP::Serialization::XS versions before 0.13 for Perl read outside the input in unserialize via unchecked lengths.
+
+PHP::Serialization::XS converts the output of PHP's serialize() into Perl data structures, using XS for unserialize.
+
+The bundled phpserialize parser gets the input without its size, and takes string and class name lengths from the input without checking them. A length larger than the input makes parsing continue in memory after it, and a truncated value such as "i" is read past its end. From version 0.07, the exception for a number that fails to parse quotes up to 16 bytes from that position. A negative length can crash the process.
+
+An attacker who supplies the serialized text can crash the process and, where the exception text is returned to them, read process memory.</description>
 </item>
 <item>
-<title>CVE-2026-162632 · A vulnerability was determined in Flix KuaiChuan up to 2.4.5. This affects an unknown part of the component LAN Device Channel Handler. Executing a manipulation</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162632</link>
-<guid isPermaLink="false">9e0611fab907358429657f7f6f0d43d1</guid>
-<pubDate>Thu, 31 Dec 2026 05:19:37 GMT</pubDate>
+<title>（CVE-2026-161489）Joomla JoomVideos扩展从远程视频站点获取视频详情时缺少SSL证书验证</title>
+<link>https://vip.tophant.com/detail/2138698367889444864</link>
+<guid isPermaLink="false">7d239a5d25e0a9af34e38503d25050f0</guid>
+<pubDate>Thu, 31 Dec 2026 16:22:07 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 低危
+（CVE-2026-161489）Joomla JoomVideos扩展从远程视频站点获取视频详情时缺少SSL证书验证
+不正确的证书校验</description>
+</item>
+<item>
+<title>（CVE-2026-161911）PHP::Serialization::XS 0.13 之前版本因未检查长度导致反序列化越界读取内存</title>
+<link>https://vip.tophant.com/detail/2138698243989704704</link>
+<guid isPermaLink="false">55b1aefb8baee05e6387130f87e0a322</guid>
+<pubDate>Thu, 31 Dec 2026 16:22:07 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 未知
+（CVE-2026-161911）PHP::Serialization::XS 0.13 之前版本因未检查长度导致反序列化越界读取内存
+越界读取</description>
+</item>
+<item>
+<title>（CVE-2026-120669）QUIC STREAM帧处理中因未持有流引用导致的释放后使用漏洞</title>
+<link>https://vip.tophant.com/detail/2138698242282622977</link>
+<guid isPermaLink="false">a5b330760ea6aab84fcb65f1b2d4b503</guid>
+<pubDate>Thu, 31 Dec 2026 16:19:18 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-120669）QUIC STREAM帧处理中因未持有流引用导致的释放后使用漏洞
+内存释放后再次引用</description>
+</item>
+<item>
+<title>CVE-2026-120669 · The QUIC STREAM frame handler handle_stream_frame() in subsys/net/lib/quic/quic_packet.c used the target struct quic_stream without holding a reference. For a s</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-120669</link>
+<guid isPermaLink="false">1b9ec22d87ae9d840a8bf61f346e0e88</guid>
+<pubDate>Thu, 31 Dec 2026 16:19:18 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-A vulnerability was determined in Flix KuaiChuan up to 2.4.5. This affects an unknown part of the component LAN Device Channel Handler. Executing a manipulation can lead to cleartext transmission of sensitive information. The attack can be launched remotely. Attacks of this nature are highly complex. It is indicated that the exploitability is difficult. The exploit has been publicly disclosed and may be utilized.</description>
+<description>NVD · 漏洞库 · 中危
+The QUIC STREAM frame handler handle_stream_frame() in subsys/net/lib/quic/quic_packet.c used the target struct quic_stream without holding a reference. For a stream opened by the peer, the only reference was handed to the accept queue (k_fifo_put(&amp;conn-&gt;incoming.stream_q, ...)) before the frame's data was delivered, and a stream returned by quic_find_stream() was likewise returned without a reference and without checking that it was still in use.
+
+The QUIC service thread runs at the lowest preemptive priority by default (CONFIG_QUIC_SERVICE_THREAD_PRIO = NUM_PREEMPT_PRIORITIES), so an application thread woken by accept() or by poll()/recv() readiness preempts it inside the frame handler. If the application then closes the stream, or closes the connection so that unaccepted streams are drained, the stream's last reference is dropped and its slot in the static stream pool is released, possibly to be reinitialized for a different stream. The service thread then calls quic_stream_receive_data() on, or writes received_early_data to, the released slot. A remote QUIC peer controls the frames and their timing, but the outcome depends on how the application reacts to the stream and on thread scheduling.
+
+The effect is a use-after-free of a pool-allocated stream object: peer data and flow-control state can be written into a stream that has been released or reassigned (including one belonging to another connection), and the stream's mutex and condition variable can be reinitialized while they are in use, which can corrupt state or crash the stack. Copies stay bounded by the stream receive buffer size. QUIC is marked experimental.</description>
 </item>
 <item>
-<title>A vulnerability has been found in vgmstream r2117/r2168. Affected by this vulnerability is the function get_ea_stream_mpeg_start_offset of the file src/meta/ea_schl.c of the component EA SCHl Parser. Such manipulation leads to infinite loop. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. The reported GitHub issue was closed with the reason "completed". However, it was not possible to determine the PR or commit which could have fixed this issue.</title>
-<link>https://www.tenable.com/cve/CVE-2026-162626</link>
-<guid isPermaLink="false">80a67ae85b8edddf7c73de0e5a04ed05</guid>
-<pubDate>Thu, 31 Dec 2026 05:19:37 GMT</pubDate>
-<category>漏洞库</category>
-<category>Tenable (Nessus)</category>
-<description>Tenable (Nessus) · 漏洞库 · 中危
-A vulnerability has been found in vgmstream r2117/r2168. Affected by this vulnerability is the function get_ea_stream_mpeg_start_offset of the file src/meta/ea_schl.c of the component EA SCHl Parser. Such manipulation leads to infinite loop. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. The reported GitHub issue was closed with the reason "completed". However, it was not possible to determine the PR or commit which could have fixed this issue.</description>
+<title>Apache Software Foundation reveals data breach, says attackers gained access to internal systems and backups</title>
+<link>https://www.techradar.com/pro/security/apache-software-foundation-reveals-data-breach-says-attackers-gained-access-to-internal-systems-and-backups</link>
+<guid isPermaLink="false">6e8fd981d54280f43be28a1aea9cd104</guid>
+<pubDate>Thu, 31 Dec 2026 16:05:00 GMT</pubDate>
+<category>安全资讯</category>
+<category>TechRadar 安全</category>
+<description>TechRadar 安全 · 安全资讯 · 未知
+The vulnerability used in the attack was fixed, but Apache tells users to be on guard anyways.</description>
 </item>
 <item>
-<title>A vulnerability was found in vgmstream up to r2168. Affected by this issue is the function block_update_mul of the file src/layout/blocked_mul.c of the component Blocked Layout Handler. Performing a manipulation results in infinite loop. The attack can be initiated remotely. The exploit has been made public and could be used. The reported GitHub issue was closed with the reason "completed". However, it was not possible to determine the PR or commit which could have fixed this issue.</title>
-<link>https://www.tenable.com/cve/CVE-2026-162627</link>
-<guid isPermaLink="false">704b3b6ae55e4ba72b7e76c26c5f0913</guid>
-<pubDate>Thu, 31 Dec 2026 05:19:37 GMT</pubDate>
-<category>漏洞库</category>
-<category>Tenable (Nessus)</category>
-<description>Tenable (Nessus) · 漏洞库 · 中危
-A vulnerability was found in vgmstream up to r2168. Affected by this issue is the function block_update_mul of the file src/layout/blocked_mul.c of the component Blocked Layout Handler. Performing a manipulation results in infinite loop. The attack can be initiated remotely. The exploit has been made public and could be used. The reported GitHub issue was closed with the reason "completed". However, it was not possible to determine the PR or commit which could have fixed this issue.</description>
+<title>Zoho says hackers stolen employee information to access its systems and steal customer data</title>
+<link>https://www.techradar.com/pro/security/zoho-says-hackers-stolen-employee-information-to-access-its-systems-and-steal-customer-data</link>
+<guid isPermaLink="false">f26df91bd5366a25cc6ef9deb1867634</guid>
+<pubDate>Thu, 31 Dec 2026 15:27:37 GMT</pubDate>
+<category>安全资讯</category>
+<category>TechRadar 安全</category>
+<description>TechRadar 安全 · 安全资讯 · 未知
+Two Zoho employees fell to a social engineering attack which gave unidentified attackers keys to the kingdom.</description>
 </item>
 <item>
-<title>CVE-2026-162626 · A vulnerability has been found in vgmstream r2117/r2168. Affected by this vulnerability is the function get_ea_stream_mpeg_start_offset of the file src/meta/ea_</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162626</link>
-<guid isPermaLink="false">178e7ee321a0cc44f8191939151cca2b</guid>
-<pubDate>Thu, 31 Dec 2026 05:19:37 GMT</pubDate>
+<title>CVE-2026-93469 · Net::Cmd versions before 3.16 for Perl buffer server responses of any size in memory.</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-93469</link>
+<guid isPermaLink="false">f47b9e0490ac1b8d05e855cc66ef455b</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:13 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-A vulnerability has been found in vgmstream r2117/r2168. Affected by this vulnerability is the function get_ea_stream_mpeg_start_offset of the file src/meta/ea_schl.c of the component EA SCHl Parser. Such manipulation leads to infinite loop. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. The reported GitHub issue was closed with the reason "completed". However, it was not possible to determine the PR or commit which could have fixed this issue.</description>
+<description>NVD · 漏洞库 · 未知
+Net::Cmd versions before 3.16 for Perl buffer server responses of any size in memory.
+
+getline collects data until a line ending arrives, response keeps every line of a multiline reply, and read_until_dot keeps every line up to the terminating dot when called without a filehandle. None of them has a size limit. The timeout only measures inactivity, so it does not stop a server that keeps sending.
+
+A malicious server can exhaust the memory of a client built on Net::Cmd, such as Net::SMTP, Net::FTP, Net::POP3 or Net::NNTP.</description>
 </item>
 <item>
-<title>CyberPanel before 3.0.9 contains an OS command injection vulnerability in submitDomainCreation() that allows authenticated website owners to execute commands by injecting shell metacharacters. Attackers can submit crafted alias or openBasedir values to the submitDomainCreation endpoint during child-domain creation to run commands as root on the panel host.</title>
-<link>https://www.tenable.com/cve/CVE-2027-21409</link>
-<guid isPermaLink="false">8a03a441c51dfeff1bb56fccb16a4ad3</guid>
-<pubDate>Thu, 31 Dec 2026 04:18:05 GMT</pubDate>
+<title>（CVE-2026-93469）Net::Cmd 服务器响应无限制缓冲导致内存耗尽漏洞</title>
+<link>https://vip.tophant.com/detail/2138668044992516096</link>
+<guid isPermaLink="false">64c13b28105874c4677b2d81e0cf0971</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:13 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 未知
+（CVE-2026-93469）Net::Cmd 服务器响应无限制缓冲导致内存耗尽漏洞
+资源分配未做限制</description>
+</item>
+<item>
+<title>（CVE-2026-163567）Jpom NodeWelcomeController 跨工作区授权绕过漏洞</title>
+<link>https://vip.tophant.com/detail/2138668037136584704</link>
+<guid isPermaLink="false">ee5cb1b8d02a0f4221a5b6ce2efd7d0e</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:11 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163567）Jpom NodeWelcomeController 跨工作区授权绕过漏洞
+权限绕过</description>
+</item>
+<item>
+<title>CVE-2026-163567 · Jpom before 2.11.17 contains an authorization bypass vulnerability in NodeWelcomeController that allows any authenticated user to access host information from m</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163567</link>
+<guid isPermaLink="false">ea9cf1b2410cc93d286a33bf429f2d35</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:11 GMT</pubDate>
 <category>漏洞库</category>
-<category>Tenable (Nessus)</category>
-<description>Tenable (Nessus) · 漏洞库 · 高危
-CyberPanel before 3.0.9 contains an OS command injection vulnerability in submitDomainCreation() that allows authenticated website owners to execute commands by injecting shell metacharacters. Attackers can submit crafted alias or openBasedir values to the submitDomainCreation endpoint during child-domain creation to run commands as root on the panel host.</description>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Jpom before 2.11.17 contains an authorization bypass vulnerability in NodeWelcomeController that allows any authenticated user to access host information from machines belonging to other workspaces by supplying a foreign machineId parameter to endpoints like processList, disk-info, hw-disk-info, network-interfaces, and machine-info. Attackers can exploit the missing workspace ownership check in MachineNodeServer to read sensitive data including process command lines, disk mount points, hardware models, and MAC/IP addresses, breaking the workspace tenant isolation boundary.</description>
 </item>
 <item>
-<title>CVE-2027-21409 · CyberPanel before 3.0.9 contains an OS command injection vulnerability in submitDomainCreation() that allows authenticated website owners to execute commands by</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2027-21409</link>
-<guid isPermaLink="false">53634ad81191aeedc164e55ce632bc54</guid>
-<pubDate>Thu, 31 Dec 2026 04:18:05 GMT</pubDate>
+<title>CVE-2026-163578 · Jpom before 2.11.17 contains a cross-workspace authorization bypass vulnerability in ScriptController that allows authenticated users with script edit rights in</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163578</link>
+<guid isPermaLink="false">dc1bc56a957a379dcfec01b2ece082b5</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:11 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
 <description>NVD · 漏洞库 · 高危
-CyberPanel before 3.0.9 contains an OS command injection vulnerability in submitDomainCreation() that allows authenticated website owners to execute commands by injecting shell metacharacters. Attackers can submit crafted alias or openBasedir values to the submitDomainCreation endpoint during child-domain creation to run commands as root on the panel host.</description>
+Jpom before 2.11.17 contains a cross-workspace authorization bypass vulnerability in ScriptController that allows authenticated users with script edit rights in their own workspace to write script templates onto nodes belonging to another workspace by supplying a foreign nodeId to the unscoped nodeService.getByKey() lookup in syncNodeScript(), reached via POST /script/save.json. Attackers can plant attacker-controlled script context, name, defArgs and autoExecCron onto another tenant's agent datastore, with the same unscoped lookup flaw also affecting script deletion via syncDelNodeScript(), persisting malicious script content across the tenant boundary.</description>
 </item>
 <item>
-<title>CyberPanel before 3.0.9 contains an OS command injection vulnerability in submitWebsiteCreation() that allows authenticated users to execute commands as root via unquoted mailDomain and openBasedir values. Users with the createWebsite permission, such as resellers, can POST crafted values to /websites/submitWebsiteCreation, which are executed through a shell via popenExecutioner().</title>
-<link>https://www.tenable.com/cve/CVE-2027-21410</link>
-<guid isPermaLink="false">4dc2469984e545968d73b8aa4d2a1dee</guid>
-<pubDate>Thu, 31 Dec 2026 04:18:05 GMT</pubDate>
-<category>漏洞库</category>
-<category>Tenable (Nessus)</category>
-<description>Tenable (Nessus) · 漏洞库 · 高危
-CyberPanel before 3.0.9 contains an OS command injection vulnerability in submitWebsiteCreation() that allows authenticated users to execute commands as root via unquoted mailDomain and openBasedir values. Users with the createWebsite permission, such as resellers, can POST crafted values to /websites/submitWebsiteCreation, which are executed through a shell via popenExecutioner().</description>
+<title>（CVE-2026-163578）Jpom ScriptController 跨工作区授权绕过漏洞</title>
+<link>https://vip.tophant.com/detail/2138668044883464192</link>
+<guid isPermaLink="false">6f2bad20b0b9511924380b60043655a1</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:11 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163578）Jpom ScriptController 跨工作区授权绕过漏洞
+权限绕过</description>
 </item>
 <item>
-<title>CVE-2027-21410 · CyberPanel before 3.0.9 contains an OS command injection vulnerability in submitWebsiteCreation() that allows authenticated users to execute commands as root vi</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2027-21410</link>
-<guid isPermaLink="false">4824f3d8e9a9337f57f322f33fd1ea2c</guid>
-<pubDate>Thu, 31 Dec 2026 04:18:05 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-CyberPanel before 3.0.9 contains an OS command injection vulnerability in submitWebsiteCreation() that allows authenticated users to execute commands as root via unquoted mailDomain and openBasedir values. Users with the createWebsite permission, such as resellers, can POST crafted values to /websites/submitWebsiteCreation, which are executed through a shell via popenExecutioner().</description>
+<title>（CVE-2026-163565）Pandora中LibreOffice子进程异常退出后服务无法自动恢复导致拒绝服务</title>
+<link>https://vip.tophant.com/detail/2138668044141072384</link>
+<guid isPermaLink="false">6c0ffd1350e232f36881ab9c1fbfeaae</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:10 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163565）Pandora中LibreOffice子进程异常退出后服务无法自动恢复导致拒绝服务
+异常情况处理不当</description>
 </item>
 <item>
-<title>CVE-2026-162914 · The json gem before 2.19.7 for Ruby allows the input string passed to JSON.parse to be mutated while the native parser still holds pointers into it. Parser call</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162914</link>
-<guid isPermaLink="false">dd8082f8c2630c95c255569573e15574</guid>
-<pubDate>Thu, 31 Dec 2026 04:18:04 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-The json gem before 2.19.7 for Ruby allows the input string passed to JSON.parse to be mutated while the native parser still holds pointers into it. Parser callback paths such as decimal_class, on_load, or warning handling can mutate the source string during parsing, leading to use-after-free or otherwise invalid memory access and a crash.</description>
-</item>
-<item>
-<title>CVE-2026-162911 · MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows unauthenticated attackers to inject Asterisk applications by embeddi</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162911</link>
-<guid isPermaLink="false">b2f49f3af733e4ec2b921d8fefa74061</guid>
-<pubDate>Thu, 31 Dec 2026 04:18:04 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows unauthenticated attackers to inject Asterisk applications by embedding unfiltered SIP call data in ExecIf() and $[...] expressions. Attackers calling through a trunk can send a crafted caller number containing ')' and ':' characters to add a MixMonitor application that executes OS commands as root.</description>
-</item>
-<item>
-<title>CVE-2026-162913 · PoDoFo before 1.1.3 has an integer overflow in PdfImage::getBufferSize() in src/podofo/main/PdfImage.cpp. The function computes the decoded image buffer size wi</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162913</link>
-<guid isPermaLink="false">a01eb0ff3b29f392b46b058f8c653eda</guid>
-<pubDate>Thu, 31 Dec 2026 04:18:04 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-PoDoFo before 1.1.3 has an integer overflow in PdfImage::getBufferSize() in src/podofo/main/PdfImage.cpp. The function computes the decoded image buffer size with 32-bit unsigned arithmetic (for example 4 * m_Width * m_Height for RGBA output) from the Width and Height entries of an untrusted PDF image dictionary. For a 32768x32768 image the result wraps to 0, and PdfImage::DecodeTo() resizes the output buffer to the wrapped size before decoding the image into it. This is fixed in PoDoFo 1.1.3 (commit cae99c4), which computes the size in 64-bit and caps image dimensions at 65535. (The issue was first found by the PoDoFo maintainer's own security audit and was reported independently.)</description>
-</item>
-<item>
-<title>CVE-2026-162915 · The json gem before 2.19.7 for Ruby misses Ruby garbage collector write barriers when duplicating JSON::State objects. Duplicating a generator state that refere</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162915</link>
-<guid isPermaLink="false">8a8a27839e3bc2c17fdeca6e2608560e</guid>
-<pubDate>Thu, 31 Dec 2026 04:18:04 GMT</pubDate>
+<title>CVE-2026-163565 · The unoserver_launcher.py component in pandora-analysis/pandora (version 1.14.1 per supplied context) fails to recover when the LibreOffice subprocess terminate</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163565</link>
+<guid isPermaLink="false">51bb9fda38611ac305553845a173a046</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:10 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
 <description>NVD · 漏洞库 · 中危
-The json gem before 2.19.7 for Ruby misses Ruby garbage collector write barriers when duplicating JSON::State objects. Duplicating a generator state that references Ruby string objects can leave those references untracked by the garbage collector, leading to use-after-free in later state use.</description>
+The unoserver_launcher.py component in pandora-analysis/pandora (version 1.14.1 per supplied context) fails to recover when the LibreOffice subprocess terminates unexpectedly. The _to_run_forever method, which is responsible for maintaining the service lifecycle, was implemented as a no-op (ellipsis body). As a result, when the underlying AbstractManager.run loop observed that the LibreOffice process had exited, the service stopped permanently instead of restarting the document converter. Because pandora processes untrusted and potentially malicious documents as part of its analysis workflow, a crafted or malformed document could cause LibreOffice to crash, leading to a persistent denial of service of the document conversion and analysis functionality. The impact is limited to availability; the patch evidence does not indicate confidentiality or integrity consequences. The vulnerability is a lack of resilience/recovery rather than a crash-prevention fix: the patch does not stop LibreOffice from crashing but ensures the service restarts afterward.</description>
 </item>
 <item>
-<title>CVE-2026-52351 · ILIAS before 9.20, 10 before 10.8 and 11 before 11.1 allows SQL injection in the MyStaff lists. ilTable2GUI::determineOffsetAndOrder() takes the sort field from</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-52351</link>
-<guid isPermaLink="false">52419479fbcf87b1232d589f41bb65f1</guid>
-<pubDate>Thu, 31 Dec 2026 04:18:04 GMT</pubDate>
+<title>CVE-2026-163566 · Jpom before 2.11.17 contains a cross-workspace information disclosure vulnerability in the whiteList() handler of WhitelistDirectoryController, which resolves a</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163566</link>
+<guid isPermaLink="false">2b790fca36ad7a37cee362236bb8f9e0</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:10 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-ILIAS before 9.20, 10 before 10.8 and 11 before 11.1 allows SQL injection in the MyStaff lists. ilTable2GUI::determineOffsetAndOrder() takes the sort field from an attacker-controlled table navigation request parameter, for example myst_lu_table_nav, and the in_array($order, $this-&gt;sortable_fields) allowlist is only applied when that parameter is empty, so setting it bypasses the allowlist. The unvalidated value is then concatenated into the ORDER BY clause of raw queries in ilMStListUsers::getData(), ilMStListCourses::getData(), and ilMStListCompetencesSkills::getData(). This allows arbitrary database content to be read, including password hashes and active session identifiers from usr_data and usr_session, which enables takeover of an administrator session. Because the manipulated sort value is persisted in the session by storeProperty(), the injected ORDER BY keeps executing on subsequent requests. (ILIAS 8 is also affected.)</description>
+<description>NVD · 漏洞库 · 中危
+Jpom before 2.11.17 contains a cross-workspace information disclosure vulnerability in the whiteList() handler of WhitelistDirectoryController, which resolves a caller-supplied machineId through a global lookup that does not verify workspace ownership, and lacks the @SystemPermission check applied to its sibling write handler. Any logged-in account, regardless of workspace permissions, can supply a foreign machineId to the POST /node/system/white-list endpoint to read another workspace's deployment whitelist, exposing absolute directory paths and editable file extensions on that host to aid further attacks.</description>
 </item>
 <item>
-<title>CVE-2026-52352 · Casdoor before 3.128.0 serves files uploaded through POST /api/upload-resource from the public /files static path without the X-Content-Type-Options, Content-Se</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-52352</link>
-<guid isPermaLink="false">43d635d7b1f3a5666ac9278f216ebe25</guid>
-<pubDate>Thu, 31 Dec 2026 04:18:04 GMT</pubDate>
+<title>（CVE-2026-163566）Jpom 白名单目录控制器 whiteList 接口跨工作区信息泄露漏洞</title>
+<link>https://vip.tophant.com/detail/2138668036616491008</link>
+<guid isPermaLink="false">1bc1618e435517dfed1a8441047044c3</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:10 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163566）Jpom 白名单目录控制器 whiteList 接口跨工作区信息泄露漏洞
+权限绕过</description>
+</item>
+<item>
+<title>CVE-2026-163563 · Cube-studio before 2026.11.01 contains a missing authorization vulnerability in the K8s_View API that allows authenticated non-admin users to read other tenants</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163563</link>
+<guid isPermaLink="false">ee2996a74a28cd2418fa689638c9ce04</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:09 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
 <description>NVD · 漏洞库 · 高危
-Casdoor before 3.128.0 serves files uploaded through POST /api/upload-resource from the public /files static path without the X-Content-Type-Options, Content-Security-Policy, and Content-Disposition response headers. Any authenticated user, regardless of role or organization, can upload an SVG file, which is served as image/svg+xml and therefore executes its embedded script as an active document in the origin of the Casdoor server when the file URL is opened. The script runs with the session of whoever opens the link and can drive the Casdoor API with that user's privileges, so an attacker holding a low-privileged account can escalate to administrator once an administrator opens the uploaded file. Exploitation requires a storage provider, for example the local file system, to be configured for the application.</description>
+Cube-studio before 2026.11.01 contains a missing authorization vulnerability in the K8s_View API that allows authenticated non-admin users to read other tenants' pod logs and metadata. Attackers can request the read_log, read_pod or download_log endpoints with another user's cluster, namespace and pod name to obtain credentials, API tokens and internal URLs from container logs.</description>
 </item>
 <item>
-<title>Casdoor before 3.128.0 serves files uploaded through POST /api/upload-resource from the public /files static path without the X-Content-Type-Options, Content-Security-Policy, and Content-Disposition response headers. Any authenticated user, regardless of role or organization, can upload an SVG file, which is served as image/svg+xml and therefore executes its embedded script as an active document in the origin of the Casdoor server when the file URL is opened. The script runs with the session of whoever opens the link and can drive the Casdoor API with that user's privileges, so an attacker holding a low-privileged account can escalate to administrator once an administrator opens the uploaded file. Exploitation requires a storage provider, for example the local file system, to be configured for the application.</title>
-<link>https://www.tenable.com/cve/CVE-2026-52352</link>
-<guid isPermaLink="false">306993d8a5f74ccb53d7e87ddb0f988c</guid>
-<pubDate>Thu, 31 Dec 2026 04:18:04 GMT</pubDate>
+<title>CVE-2026-162774 · A vulnerability was detected in Tencent WeKnora up to 0.9.3. Affected by this vulnerability is an unknown functionality of the component docker-compose neo4j/mi</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162774</link>
+<guid isPermaLink="false">cb164a964da56bd5505b0e860bd723e0</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:09 GMT</pubDate>
 <category>漏洞库</category>
-<category>Tenable (Nessus)</category>
-<description>Tenable (Nessus) · 漏洞库 · 高危
-Casdoor before 3.128.0 serves files uploaded through POST /api/upload-resource from the public /files static path without the X-Content-Type-Options, Content-Security-Policy, and Content-Disposition response headers. Any authenticated user, regardless of role or organization, can upload an SVG file, which is served as image/svg+xml and therefore executes its embedded script as an active document in the origin of the Casdoor server when the file URL is opened. The script runs with the session of whoever opens the link and can drive the Casdoor API with that user's privileges, so an attacker holding a low-privileged account can escalate to administrator once an administrator opens the uploaded file. Exploitation requires a storage provider, for example the local file system, to be configured for the application.</description>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A vulnerability was detected in Tencent WeKnora up to 0.9.3. Affected by this vulnerability is an unknown functionality of the component docker-compose neo4j/minio profile services. The manipulation results in insecure default initialization of resource. The attack may be performed from remote. A high complexity level is associated with this attack. The exploitation appears to be difficult. There is ongoing doubt regarding the real existence of this vulnerability. Tencent vendor statement disputes the report, asserting the findings involve third-party components bundled with WeKnora that are not enabled by default and require manual activation, and formally declining to treat them as WeKnora vulnerabilities requiring a vendor fix or advisory.</description>
 </item>
 <item>
-<title>ILIAS before 9.20, 10 before 10.8 and 11 before 11.1 allows SQL injection in the MyStaff lists. ilTable2GUI::determineOffsetAndOrder() takes the sort field from an attacker-controlled table navigation request parameter, for example myst_lu_table_nav, and the in_array($order, $this-&gt;sortable_fields) allowlist is only applied when that parameter is empty, so setting it bypasses the allowlist. The unvalidated value is then concatenated into the ORDER BY clause of raw queries in ilMStListUsers::getData(), ilMStListCourses::getData(), and ilMStListCompetencesSkills::getData(). This allows arbitrary database content to be read, including password hashes and active session identifiers from usr_data and usr_session, which enables takeover of an administrator session. Because the manipulated sort value is persisted in the session by storeProperty(), the injected ORDER BY keeps executing on subsequent requests. (ILIAS 8 is also affected.)</title>
-<link>https://www.tenable.com/cve/CVE-2026-52351</link>
-<guid isPermaLink="false">113b773472cafa3f2960c60ca5a579fa</guid>
-<pubDate>Thu, 31 Dec 2026 04:18:04 GMT</pubDate>
+<title>（CVE-2026-163563）Cube-studio K8s_View API 缺少授权导致跨租户 Pod 日志与元数据泄露漏洞</title>
+<link>https://vip.tophant.com/detail/2138668037082058752</link>
+<guid isPermaLink="false">6a5c521e7ccc8bb78ea87480af3d8c7e</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:09 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163563）Cube-studio K8s_View API 缺少授权导致跨租户 Pod 日志与元数据泄露漏洞
+缺少授权</description>
+</item>
+<item>
+<title>（CVE-2026-162774）腾讯WeKnora的docker-compose neo4j/minio配置服务存在不安全默认初始化漏洞</title>
+<link>https://vip.tophant.com/detail/2138668036708765696</link>
+<guid isPermaLink="false">352f4e6d577101799444741ae7d447f4</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:09 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162774）腾讯WeKnora的docker-compose neo4j/minio配置服务存在不安全默认初始化漏洞
+不安全的资源默认初始化</description>
+</item>
+<item>
+<title>（CVE-2026-162773）腾讯WeKnora Docker-compose Doris配置组件缺失身份认证漏洞</title>
+<link>https://vip.tophant.com/detail/2138668043134439424</link>
+<guid isPermaLink="false">b473042100a416fd293b7356c4d02571</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:08 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162773）腾讯WeKnora Docker-compose Doris配置组件缺失身份认证漏洞
+失效的身份认证</description>
+</item>
+<item>
+<title>CVE-2026-162773 · A security vulnerability has been detected in Tencent WeKnora up to 0.9.3. Affected is an unknown function of the file docker-compose.yml of the component Docke</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162773</link>
+<guid isPermaLink="false">1a6d3cd736cc7c8a370bcc29ab398a50</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:08 GMT</pubDate>
 <category>漏洞库</category>
-<category>Tenable (Nessus)</category>
-<description>Tenable (Nessus) · 漏洞库 · 严重
-ILIAS before 9.20, 10 before 10.8 and 11 before 11.1 allows SQL injection in the MyStaff lists. ilTable2GUI::determineOffsetAndOrder() takes the sort field from an attacker-controlled table navigation request parameter, for example myst_lu_table_nav, and the in_array($order, $this-&gt;sortable_fields) allowlist is only applied when that parameter is empty, so setting it bypasses the allowlist. The unvalidated value is then concatenated into the ORDER BY clause of raw queries in ilMStListUsers::getData(), ilMStListCourses::getData(), and ilMStListCompetencesSkills::getData(). This allows arbitrary database content to be read, including password hashes and active session identifiers from usr_data and usr_session, which enables takeover of an administrator session. Because the manipulated sort value is persisted in the session by storeProperty(), the injected ORDER BY keeps executing on subsequent requests. (ILIAS 8 is also affected.)</description>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A security vulnerability has been detected in Tencent WeKnora up to 0.9.3. Affected is an unknown function of the file docker-compose.yml of the component Docker-compose Doris Profile. The manipulation leads to missing authentication. The attack is possible to be carried out remotely. The complexity of an attack is rather high. The exploitability is told to be difficult. There are still doubts about whether this vulnerability truly exists. Tencent vendor statement disputes the report, asserting the findings involve third-party components bundled with WeKnora that are not enabled by default and require manual activation, and formally declining to treat them as WeKnora vulnerabilities requiring a vendor fix or advisory.</description>
 </item>
 <item>
-<title>CVE-2026-162623 · A security vulnerability has been detected in vgmstream r2117. This affects the function init_vgmstream_ghs of the file src/meta/ghs.c of the component GHS GTD</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162623</link>
-<guid isPermaLink="false">d97515b96e98537d90c5693826b6ec7c</guid>
-<pubDate>Thu, 31 Dec 2026 04:18:03 GMT</pubDate>
+<title>CVE-2026-162772 · A weakness has been identified in Tencent WeKnora up to 0.9.3. This impacts an unknown function of the file docker-compose.yml of the component Langfuse Tracing</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162772</link>
+<guid isPermaLink="false">b9dc3fdb4dd4361bb5faae03acc8a16d</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:07 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A weakness has been identified in Tencent WeKnora up to 0.9.3. This impacts an unknown function of the file docker-compose.yml of the component Langfuse Tracing Profile. Executing a manipulation can lead to hard-coded credentials. The attack can be executed remotely. This attack is characterized by high complexity. The exploitability is said to be difficult. The presence of this vulnerability remains uncertain at this time. Tencent vendor statement disputes the report, asserting the findings involve third-party components bundled with WeKnora that are not enabled by default and require manual activation, and formally declining to treat them as WeKnora vulnerabilities requiring a vendor fix or advisory.</description>
+</item>
+<item>
+<title>（CVE-2026-162772）腾讯WeKnora Langfuse Tracing Profile 硬编码凭据漏洞</title>
+<link>https://vip.tophant.com/detail/2138668036956229632</link>
+<guid isPermaLink="false">0ffa5b00b5e772b491004e54a393b66b</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:07 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162772）腾讯WeKnora Langfuse Tracing Profile 硬编码凭据漏洞
+硬编码凭据</description>
+</item>
+<item>
+<title>CVE-2026-161207 · Net::Config versions from 1.0607 before 3.19 for Perl run the user's .libnetrc file as Perl code in a set-gid process.</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161207</link>
+<guid isPermaLink="false">a48a3114c61002db79186a74c7661ca9</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:06 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 未知
+Net::Config versions from 1.0607 before 3.19 for Perl run the user's .libnetrc file as Perl code in a set-gid process.
+
+When loaded, Net::Config runs .libnetrc from the home directory of the user. It skips the file if the real and effective user IDs differ, but does not compare the group IDs.
+
+A local user can run arbitrary code with the group privileges of a set-gid Perl program that loads Net::Config, directly or through a module such as Net::FTP or Net::SMTP.</description>
+</item>
+<item>
+<title>（CVE-2026-162766）Dataelement BiSheng 2.6.0-fix2 API Router 组件 UserDao.get_user 函数缺少身份认证漏洞</title>
+<link>https://vip.tophant.com/detail/2138668036620685312</link>
+<guid isPermaLink="false">a0795c58d19a7386f241582eed35b658</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:06 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-162766）Dataelement BiSheng 2.6.0-fix2 API Router 组件 UserDao.get_user 函数缺少身份认证漏洞
+失效的身份认证</description>
+</item>
+<item>
+<title>CVE-2026-162766 · A security flaw has been discovered in Dataelement BiSheng 2.6.0-fix2. This affects the function UserDao.get_user of the file src/backend/bisheng/open_endpoints</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162766</link>
+<guid isPermaLink="false">4c72a287c97886773914d6259ad931fb</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:06 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A security flaw has been discovered in Dataelement BiSheng 2.6.0-fix2. This affects the function UserDao.get_user of the file src/backend/bisheng/open_endpoints/domain/utils.py of the component API Router. Performing a manipulation of the argument user_id results in missing authentication. Remote exploitation of the attack is possible. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.</description>
+</item>
+<item>
+<title>（CVE-2026-161207）Net::Config 在 set-gid 进程中执行用户 .libnetrc 导致本地权限提升</title>
+<link>https://vip.tophant.com/detail/2138668042433990656</link>
+<guid isPermaLink="false">121e1f24d4aeb7fb0750cd5d207446cc</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:06 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 未知
+（CVE-2026-161207）Net::Config 在 set-gid 进程中执行用户 .libnetrc 导致本地权限提升
+高权限进行执行操作</description>
+</item>
+<item>
+<title>CVE-2026-140091 · Net::FTP versions before 3.18 for Perl accept an active mode data connection from any peer.</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-140091</link>
+<guid isPermaLink="false">f4e60a4f74316073ff89bca3c05c4215</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:05 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 未知
+Net::FTP versions before 3.18 for Perl accept an active mode data connection from any peer.
+
+In active mode the client listens on a port and uses the first connection that arrives for the transfer. It does not check that the connection comes from the FTP server.
+
+A local user, or a remote host that can reach the port, can connect before the server does. They can then supply the contents of a downloaded file or receive an uploaded one.
+
+Passive mode, the default since libnet 1.21, is not affected.</description>
+</item>
+<item>
+<title>（CVE-2026-160810）Net::SMTP 通过包含 &gt; 的信封地址导致 ESMTP 参数注入漏洞</title>
+<link>https://vip.tophant.com/detail/2138668036918480896</link>
+<guid isPermaLink="false">b7ee8b634e0a987244c55cbbc882ef64</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:05 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 未知
+（CVE-2026-160810）Net::SMTP 通过包含 &gt; 的信封地址导致 ESMTP 参数注入漏洞
+参数注入</description>
+</item>
+<item>
+<title>CVE-2026-160809 · Net::NNTP versions from 3.03 before 3.19 for Perl continue in plaintext after a failed TLS handshake in new.</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160809</link>
+<guid isPermaLink="false">8f0a3fd2f0549be6b99c9d99a1d23b7d</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:05 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 未知
+Net::NNTP versions from 3.03 before 3.19 for Perl continue in plaintext after a failed TLS handshake in new.
+
+With the SSL option, new connects to the server and then starts TLS. If the handshake fails on the last host tried, new keeps the open socket and returns an unencrypted connection instead of an error. authinfo then sends the user name and password in plaintext.
+
+A network attacker can make the handshake fail and answer in place of the server to obtain the credentials and to read or modify articles.</description>
+</item>
+<item>
+<title>CVE-2026-160808 · Net::FTP versions from 1.28 before 3.19 for Perl accept plaintext replies sent before the TLS handshake as TLS replies in starttls.</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160808</link>
+<guid isPermaLink="false">7fa814bf9623ae241ef486214e482c1b</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:05 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 未知
+Net::FTP versions from 1.28 before 3.19 for Perl accept plaintext replies sent before the TLS handshake as TLS replies in starttls.
+
+starttls does not discard replies received before the handshake, so later commands take them as their own. It also ignores a failure to turn on encryption for data connections.
+
+A network attacker can append an error line to the server's plaintext reply to AUTH TLS. starttls then returns true but leaves data connections unencrypted, and login can return true without sending the password.</description>
+</item>
+<item>
+<title>CVE-2026-160810 · Net::SMTP versions before 3.19 for Perl allow ESMTP parameter injection via an envelope address containing &gt;.</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160810</link>
+<guid isPermaLink="false">5fcbf5733e8845ff595cc1c7c19e822c</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:05 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 未知
+Net::SMTP versions before 3.19 for Perl allow ESMTP parameter injection via an envelope address containing &gt;.
+
+Methods such as mail and recipient put the address in angle brackets without checking it for &gt;. The server reads whatever follows that character as ESMTP parameters. No line break is needed.
+
+Example:
+
+  $smtp-&gt;mail('user@example.org&gt; AUTH=&lt;admin@example.org');
+  # MAIL FROM:&lt;user@example.org&gt; AUTH=&lt;admin@example.org&gt;
+
+An attacker who supplies a sender or recipient address can set parameters that the application did not, such as AUTH to name another submitter or NOTIFY to suppress bounce messages.</description>
+</item>
+<item>
+<title>（CVE-2026-160808）Net::FTP starttls 未丢弃握手前明文响应导致 TLS 握手绕过及数据连接未加密</title>
+<link>https://vip.tophant.com/detail/2138668041788067840</link>
+<guid isPermaLink="false">5bee7b05c021171e417a4fa4ae2f68fc</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:05 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 未知
+（CVE-2026-160808）Net::FTP starttls 未丢弃握手前明文响应导致 TLS 握手绕过及数据连接未加密
+接受与可信数据混合的外部不可信数据</description>
+</item>
+<item>
+<title>（CVE-2026-160809）Net::NNTP TLS握手失败后继续使用明文连接导致凭据泄露</title>
+<link>https://vip.tophant.com/detail/2138668036599713792</link>
+<guid isPermaLink="false">160dab83688f8ec82d7f7c795a7c152f</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:05 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 未知
+（CVE-2026-160809）Net::NNTP TLS握手失败后继续使用明文连接导致凭据泄露
+敏感信息明文传输</description>
+</item>
+<item>
+<title>（CVE-2026-140091）Perl Net::FTP 活动模式未校验对端来源导致数据连接劫持</title>
+<link>https://vip.tophant.com/detail/2138668036884926464</link>
+<guid isPermaLink="false">0026f6229fb3b4a06e66124b7b6e81ff</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:05 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 未知
+（CVE-2026-140091）Perl Net::FTP 活动模式未校验对端来源导致数据连接劫持
+通信通道来源验证不当</description>
+</item>
+<item>
+<title>CVE-2021-46745 · Insufficient input validation in the AMD Secure Processor (ASP) may allow an attacker to send malformed structures causing memory corruption, potentially leadin</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2021-46745</link>
+<guid isPermaLink="false">7e67d802f5ef97a9aa52d5ec8b055a31</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:03 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
 <description>NVD · 漏洞库 · 低危
-A security vulnerability has been detected in vgmstream r2117. This affects the function init_vgmstream_ghs of the file src/meta/ghs.c of the component GHS GTD Parser. The manipulation leads to resource consumption. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used. The reported GitHub issue was closed with the reason "completed". However, it was not possible to determine the PR or commit which could have fixed this issue.</description>
+Insufficient input validation in the AMD Secure Processor (ASP) may allow an attacker to send malformed structures causing memory corruption, potentially leading to loss of memory integrity.</description>
 </item>
 <item>
-<title>CVE-2026-162624 · A vulnerability was detected in vgmstream r2117/r2168. This impacts the function init_vgmstream_dic1 of the file src/meta/dic1.c. The manipulation results in re</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162624</link>
-<guid isPermaLink="false">b0ed921cf51f4065d3820d7df58e7f4b</guid>
-<pubDate>Thu, 31 Dec 2026 04:18:03 GMT</pubDate>
+<title>（CVE-2021-46745）AMD安全处理器输入验证不足可能导致内存损坏和内存完整性丧失</title>
+<link>https://vip.tophant.com/detail/2138668036771680256</link>
+<guid isPermaLink="false">289b1cc4a37207800053ff5aff0889fb</guid>
+<pubDate>Thu, 31 Dec 2026 15:18:03 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 低危
+（CVE-2021-46745）AMD安全处理器输入验证不足可能导致内存损坏和内存完整性丧失
+不受信任的指针解引用</description>
+</item>
+<item>
+<title>Princess Cruises customers hit in phishing campaign using real reservation information and company emails to steal credit card data</title>
+<link>https://www.techradar.com/pro/security/princess-cruises-customers-hit-in-phishing-campaign-using-real-reservation-information-and-company-emails-to-steal-credit-card-data</link>
+<guid isPermaLink="false">ae70365e936a1b0f5846c0db52493eb3</guid>
+<pubDate>Thu, 31 Dec 2026 15:05:22 GMT</pubDate>
+<category>安全资讯</category>
+<category>TechRadar 安全</category>
+<description>TechRadar 安全 · 安全资讯 · 未知
+Customers were getting phishing emails from official domains, asking them to update payment information.</description>
+</item>
+<item>
+<title>CVE-2026-162764 · A vulnerability was determined in Dataelement Bisheng 2.6.0/2.6.0-fix/2.6.0-fix2/2.6.0-fix3. The affected element is an unknown function of the file docker/bish</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162764</link>
+<guid isPermaLink="false">f4a1d229cb71618581c3c19120dbc7be</guid>
+<pubDate>Thu, 31 Dec 2026 14:19:18 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A vulnerability was determined in Dataelement Bisheng 2.6.0/2.6.0-fix/2.6.0-fix2/2.6.0-fix3. The affected element is an unknown function of the file docker/bisheng/config/config.yaml of the component SSO Sync Gateway Callbacks. This manipulation of the argument gateway_hmac_secret causes hard-coded credentials. The attack may be initiated remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 3.0.0 is sufficient to fix this issue. Patch name: 520313cde94a24626d58173ab508efc117f914b9. Upgrading the affected component is advised.</description>
+</item>
+<item>
+<title>（CVE-2026-162765）Dataelement BiSheng Linsight Workbench file-parsing-status 接口反序列化漏洞</title>
+<link>https://vip.tophant.com/detail/2138668041620295680</link>
+<guid isPermaLink="false">a4f153a584aa0e271572225898550397</guid>
+<pubDate>Thu, 31 Dec 2026 14:19:18 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162765）Dataelement BiSheng Linsight Workbench file-parsing-status 接口反序列化漏洞
+未正确校验输入</description>
+</item>
+<item>
+<title>CVE-2026-162765 · A vulnerability was identified in Dataelement BiSheng 2.6.0-fix2/2.6.0-fix3/3.0.0/3.0.1/3.0.2. The impacted element is the function amget of the file src/backen</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162765</link>
+<guid isPermaLink="false">7e6dd7ffecb63590410549147e83e5e8</guid>
+<pubDate>Thu, 31 Dec 2026 14:19:18 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
 <description>NVD · 漏洞库 · 低危
-A vulnerability was detected in vgmstream r2117/r2168. This impacts the function init_vgmstream_dic1 of the file src/meta/dic1.c. The manipulation results in resource consumption. The attack may be performed from remote. The exploit is now public and may be used. The reported GitHub issue was closed with the reason "completed". However, it was not possible to determine the PR or commit which could have fixed this issue.</description>
+A vulnerability was identified in Dataelement BiSheng 2.6.0-fix2/2.6.0-fix3/3.0.0/3.0.1/3.0.2. The impacted element is the function amget of the file src/backend/bisheng/core/cache/redis_conn.py of the component Linsight Workbench file-parsing-status Endpoint. Such manipulation of the argument file_ids leads to deserialization. The attack may be launched remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.</description>
 </item>
 <item>
-<title>CVE-2026-162625 · A flaw has been found in vgmstream r2117/r2168. Affected is the function setup_adx_keytest of the file src/meta/adx.c of the component adx Handler. This manipul</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162625</link>
-<guid isPermaLink="false">328c11a0a735672e8f74d41630a9f524</guid>
-<pubDate>Thu, 31 Dec 2026 04:18:03 GMT</pubDate>
+<title>（CVE-2026-162764）Dataelement Bisheng SSO同步网关回调硬编码凭据漏洞</title>
+<link>https://vip.tophant.com/detail/2138668036851372032</link>
+<guid isPermaLink="false">20619269ca1263a7dda7a61e7059378b</guid>
+<pubDate>Thu, 31 Dec 2026 14:19:18 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-162764）Dataelement Bisheng SSO同步网关回调硬编码凭据漏洞
+硬编码凭据</description>
+</item>
+<item>
+<title>CVE-2026-162426 · Data::Dig versions before 1.001 for Perl allow a step that names a package to call any loaded function or CORE builtin in dig and dig_m.</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162426</link>
+<guid isPermaLink="false">ffe81192f4fbb13efb440dc206ec4819</guid>
+<pubDate>Thu, 31 Dec 2026 14:19:17 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-A flaw has been found in vgmstream r2117/r2168. Affected is the function setup_adx_keytest of the file src/meta/adx.c of the component adx Handler. This manipulation causes resource consumption. It is possible to initiate the attack remotely. The exploit has been published and may be used. The reported GitHub issue was closed with the reason "completed". However, it was not possible to determine the PR or commit which could have fixed this issue.</description>
+<description>NVD · 漏洞库 · 未知
+Data::Dig versions before 1.001 for Perl allow a step that names a package to call any loaded function or CORE builtin in dig and dig_m.
+
+Data::Dig walks a chain of methods, hash keys and array indexes, stopping at the first undef.
+
+A step taken on an object or a string is called as a method, and nothing refuses a name that contains "::". Perl resolves such a name in the named package, so a step such as File::Path::remove_tree or CORE::readpipe calls that function with the walked value as its argument. dig takes every string it reaches as a class name, so no object is needed and the strings in decoded JSON are enough.
+
+An attacker who chooses the steps, such as through a dotted field selector, can call any function loaded in the process with a value from the data. If a string in the data is also theirs, they can run it as a shell command or as Perl code.</description>
 </item>
 <item>
-<title>CVE-2026-162910 · MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SIP extension credentials to inject scripts</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162910</link>
-<guid isPermaLink="false">1b29176dde6ef8dea6f5bed147eec6c4</guid>
-<pubDate>Thu, 31 Dec 2026 04:18:03 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SIP extension credentials to inject scripts via the device User-Agent header. When administrators view the employee page, unescaped User-Agent values from getStatus and getHistory run in their session, enabling REST API calls including system:executeBashCommand as root.</description>
-</item>
-<item>
-<title>CVE-2026-162904 · Univer before 0.25.0 contains a prototype pollution vulnerability in Tools.deepMerge() that allows attackers to modify Object.prototype by supplying __proto__ k</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162904</link>
-<guid isPermaLink="false">9d9aa0f568193218c47f9846db5d9cbb</guid>
-<pubDate>Thu, 31 Dec 2026 03:18:14 GMT</pubDate>
+<title>CVE-2026-162762 · A vulnerability has been found in astro node-oembed up to 0.1.2. This issue affects the function fetch/discover/httpGet of the file lib/oembed.js. The manipulat</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162762</link>
+<guid isPermaLink="false">e5158afcffee5768668804e88b07d823</guid>
+<pubDate>Thu, 31 Dec 2026 14:19:17 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
 <description>NVD · 漏洞库 · 中危
-Univer before 0.25.0 contains a prototype pollution vulnerability in Tools.deepMerge() that allows attackers to modify Object.prototype by supplying __proto__ keys in paragraph objects. Collaborators on a shared document can send crafted document mutations merged by composeBody() during TextX.compose() to alter application behavior or break document rendering in victims' clients.</description>
+A vulnerability has been found in astro node-oembed up to 0.1.2. This issue affects the function fetch/discover/httpGet of the file lib/oembed.js. The manipulation of the argument url leads to server-side request forgery. The attack can be initiated remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</description>
 </item>
 <item>
-<title>CVE-2026-162908 · Weaviate before 1.39.3 does not validate the apiEndpoint setting of the text2vec-google, multi2vec-google, and generative-google modules. The value is used dire</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162908</link>
-<guid isPermaLink="false">3ae724c011a0ac073a8d7305487a81f9</guid>
-<pubDate>Thu, 31 Dec 2026 03:18:14 GMT</pubDate>
+<title>（CVE-2026-162762）astro node-oembed 服务端请求伪造漏洞</title>
+<link>https://vip.tophant.com/detail/2138668040873709568</link>
+<guid isPermaLink="false">d392002aefcd46c154abbbc7cf097c97</guid>
+<pubDate>Thu, 31 Dec 2026 14:19:17 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162762）astro node-oembed 服务端请求伪造漏洞
+服务器端请求伪造</description>
+</item>
+<item>
+<title>（CVE-2026-162488）Perl Time::Local 年份缓存键冲突导致日期纪元时间计算错误</title>
+<link>https://vip.tophant.com/detail/2138668036805234688</link>
+<guid isPermaLink="false">965bd1699a5de2c62632a2691da75c77</guid>
+<pubDate>Thu, 31 Dec 2026 14:19:17 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 未知
+（CVE-2026-162488）Perl Time::Local 年份缓存键冲突导致日期纪元时间计算错误
+数值截断错误</description>
+</item>
+<item>
+<title>（CVE-2026-160970）OATH Toolkit libpskc 签名PSKC文件中的值可在不破坏签名的情况下被修改</title>
+<link>https://vip.tophant.com/detail/2138668079339671552</link>
+<guid isPermaLink="false">7fc99aefa41a44f4ac2f22beee4e663b</guid>
+<pubDate>Thu, 31 Dec 2026 14:19:17 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-160970）OATH Toolkit libpskc 签名PSKC文件中的值可在不破坏签名的情况下被修改
+解释冲突</description>
+</item>
+<item>
+<title>（CVE-2026-162426）Data::Dig 方法步骤包名解析导致任意函数调用与代码执行漏洞</title>
+<link>https://vip.tophant.com/detail/2138668036591325184</link>
+<guid isPermaLink="false">7f56990c6a9562b9e5d3483e9cf2babb</guid>
+<pubDate>Thu, 31 Dec 2026 14:19:17 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 未知
+（CVE-2026-162426）Data::Dig 方法步骤包名解析导致任意函数调用与代码执行漏洞
+使用外部控制输入选择类或代码（'不安全的反射'）</description>
+</item>
+<item>
+<title>CVE-2026-162763 · A vulnerability was found in gabceb node-metainspector up to 2.0.0. Impacted is the function fetch of the file index.js. The manipulation of the argument url re</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162763</link>
+<guid isPermaLink="false">5672dd2f6c2cd2fb4fca1e0f33dd26cb</guid>
+<pubDate>Thu, 31 Dec 2026 14:19:17 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A vulnerability was found in gabceb node-metainspector up to 2.0.0. Impacted is the function fetch of the file index.js. The manipulation of the argument url results in server-side request forgery. The attack can be launched remotely. The exploit has been made public and could be used. Vendor stated that node-metainspector is unmaintained, that he does not plan to release a fix, and that he is archiving the repository, in his 2026-12-23. This vulnerability only affects products that are no longer supported by the maintainer.</description>
+</item>
+<item>
+<title>（CVE-2026-162763）gabceb node-metainspector 服务端请求伪造漏洞</title>
+<link>https://vip.tophant.com/detail/2138668036591325185</link>
+<guid isPermaLink="false">4b5f65b74a0b06367edb3ba2b90f5303</guid>
+<pubDate>Thu, 31 Dec 2026 14:19:17 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162763）gabceb node-metainspector 服务端请求伪造漏洞
+服务器端请求伪造</description>
+</item>
+<item>
+<title>CVE-2026-162488 · Time::Local versions before 1.37 for Perl return a wrong epoch for a valid date after a call with an out-of-range or fractional year poisons the day count cache</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162488</link>
+<guid isPermaLink="false">0da27c31c75f5687015d9a022f4c8cde</guid>
+<pubDate>Thu, 31 Dec 2026 14:19:17 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 未知
+Time::Local versions before 1.37 for Perl return a wrong epoch for a valid date after a call with an out-of-range or fractional year poisons the day count cache.
+
+Time::Local computes epoch times from local and GMT time.
+
+The number of days before each month is cached under a key that keeps only 16 bits of the month and year and drops any fraction, and the year is not range checked. A year such as 67560 or 2024.5 shares a key with 2024. If it is seen first, its day count is returned for that month of 2024 for the life of the process.
+
+Example:
+
+  timegm( 0, 0, 0, 1, 0, 67560 );
+  timegm( 0, 0, 0, 1, 0, 2024 );  # 2069820432000, not 1704067200
+
+An attacker who supplies the year of a date that an application converts can make later conversions of valid dates return a wrong epoch.</description>
+</item>
+<item>
+<title>CVE-2026-160970 · OATH Toolkit libpskc: values in a signed PSKC file can be changed without breaking the signature in 2.0.1-2.6.15</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160970</link>
+<guid isPermaLink="false">062eecbcc80a0b63f00b936f9cc63259</guid>
+<pubDate>Thu, 31 Dec 2026 14:19:17 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+OATH Toolkit libpskc: values in a signed PSKC file can be changed without breaking the signature in 2.0.1-2.6.15</description>
+</item>
+<item>
+<title>CVE-2026-132120 · Missing Authorization vulnerability in Logo Yazılım Sanayi ve Ticaret A.Ş. Logo Pera allows Accessing Functionality Not Properly Constrained by ACLs.</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-132120</link>
+<guid isPermaLink="false">fc6d0a11d342176d10b92371e62ed6b8</guid>
+<pubDate>Thu, 31 Dec 2026 14:19:16 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
 <description>NVD · 漏洞库 · 高危
-Weaviate before 1.39.3 does not validate the apiEndpoint setting of the text2vec-google, multi2vec-google, and generative-google modules. The value is used directly as the host of outbound Vertex AI / Gemini requests, and the operator's Google credential is attached unconditionally as a bearer token. A user with schema-write access can set apiEndpoint in a class's moduleConfig, and a user with only query access can supply it as an inline parameter in a generative-google GraphQL request, causing the server to send the Google API key, or, when USE_GOOGLE_AUTH is enabled, a cloud-platform-scoped GCP OAuth2 access token, to an attacker-controlled host (SSRF). The existing baseURL validation added for other providers did not cover this field.</description>
+Missing Authorization vulnerability in Logo Yazılım Sanayi ve Ticaret A.Ş. Logo Pera allows Accessing Functionality Not Properly Constrained by ACLs.
+
+This issue affects Logo Pera: before 4.83.10.01.</description>
 </item>
 <item>
-<title>CVE-2026-162909 · Weaviate before 1.39.3 does not enforce RBAC on the target of a GraphQL nearObject search. The resolver authorizes read_data only for the collection being searc</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162909</link>
-<guid isPermaLink="false">2e612477b7e1e02ed0d05d4c974df1bd</guid>
-<pubDate>Thu, 31 Dec 2026 03:18:14 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Weaviate before 1.39.3 does not enforce RBAC on the target of a GraphQL nearObject search. The resolver authorizes read_data only for the collection being searched, whereas the beacon in nearObject may name an object in a different collection; the shared vector lookup then loads that object's vector through an internal repository call with no principal and no second authorization check. An authenticated user with read_collections plus create_data and read_data on one collection, who knows the collection name and UUID of an object in a collection they cannot read, can insert chosen probe vectors into their own collection and issue a nearObject search whose beacon names the protected object. The returned distances allow the protected object's stored (normalized) vector to be reconstructed, even though a direct read of the same object is denied with 403.</description>
-</item>
-<item>
-<title>CVE-2026-162901 · Dolibarr ERP CRM 18.0.0 through 24.0.4 contains an authentication bypass vulnerability in google_oauthcallback.php that reads the id_token email claim without c</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162901</link>
-<guid isPermaLink="false">aa3447b7f44deecdc118c8f41926a79d</guid>
-<pubDate>Thu, 31 Dec 2026 03:18:13 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-Dolibarr ERP CRM 18.0.0 through 24.0.4 contains an authentication bypass vulnerability in google_oauthcallback.php that reads the id_token email claim without checking it exists. Unauthenticated attackers with any accepted Google account can supply a state parameter omitting the email scope, causing User::fetch() with an empty email to log them in as the single user, normally the administrator.</description>
-</item>
-<item>
-<title>CVE-2026-162903 · Univer before 0.25.0 contains a cross-site scripting vulnerability that allows attackers to store javascript: hyperlinks by abusing the HtmlToUSMService paste h</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162903</link>
-<guid isPermaLink="false">37e3f9ceb658015430112cf041f3451a</guid>
-<pubDate>Thu, 31 Dec 2026 03:18:13 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Univer before 0.25.0 contains a cross-site scripting vulnerability that allows attackers to store javascript: hyperlinks by abusing the HtmlToUSMService paste handler's missing URL scheme check. When a victim pastes attacker-supplied HTML and a user clicks the link, navigateToOtherWebsite() passes it to window.open(), executing script in the embedding application's origin.</description>
-</item>
-<item>
-<title>CVE-2026-162900 · Gately 0.3.0 before 0.8.3 contains an authentication bypass vulnerability in GitHub sign-in that allows attackers to spoof allowed identities by matching numeri</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162900</link>
-<guid isPermaLink="false">13a043fa45adbe21fe363fa6eba5b78e</guid>
-<pubDate>Thu, 31 Dec 2026 03:18:13 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-Gately 0.3.0 before 0.8.3 contains an authentication bypass vulnerability in GitHub sign-in that allows attackers to spoof allowed identities by matching numeric IDs. Attackers can register a GitHub account whose login name equals an allow-listed numeric account ID, which allowed() in internal/thirdauth/allow.go accepts, to obtain an administrator console session.</description>
-</item>
-<item>
-<title>CVE-2026-162895 · m3u-editor 0.12.46 before 0.14.16 contains a missing authorization vulnerability in the guest panel actor filmography page that lets unpermitted playlist logins</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162895</link>
-<guid isPermaLink="false">feaa602ff1e82629a1de9df49ffd1617</guid>
-<pubDate>Thu, 31 Dec 2026 03:18:12 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-m3u-editor 0.12.46 before 0.14.16 contains a missing authorization vulnerability in the guest panel actor filmography page that lets unpermitted playlist logins submit content requests. Attackers holding any login for a playlist with content requests enabled can use the embedded ArrSearch tool, lacking a playlistAuthId, to forward unapproved requests directly to Radarr or Sonarr.</description>
-</item>
-<item>
-<title>CVE-2026-162899 · Streama 1.6.0 before 1.11.5 contains an authorization bypass vulnerability in ProfileController that allows authenticated users to modify other users' profiles</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162899</link>
-<guid isPermaLink="false">efa83c2a10e3be97a7fbf6bf3585950b</guid>
-<pubDate>Thu, 31 Dec 2026 03:18:12 GMT</pubDate>
+<title>CVE-2026-130643 · Missing Authorization vulnerability in Logo Yazılım Sanayi ve Ticaret A.Ş. Logo Pera allows Accessing Functionality Not Properly Constrained by ACLs.</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-130643</link>
+<guid isPermaLink="false">f8b3f3bae34fbba75861e8e13ed0e34a</guid>
+<pubDate>Thu, 31 Dec 2026 14:19:16 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
 <description>NVD · 漏洞库 · 高危
-Streama 1.6.0 before 1.11.5 contains an authorization bypass vulnerability in ProfileController that allows authenticated users to modify other users' profiles by supplying arbitrary profile ids. Attackers can send PUT /profile/update.json with another user's profile id and a nested user object containing a new password to take over any account, including administrators.</description>
+Missing Authorization vulnerability in Logo Yazılım Sanayi ve Ticaret A.Ş. Logo Pera allows Accessing Functionality Not Properly Constrained by ACLs.
+
+This issue affects Logo Pera: before 4.83.10.01.</description>
 </item>
 <item>
-<title>CVE-2026-162898 · LibreChat before 0.9.0 contains a server-side request forgery vulnerability in initializeOpenAI() that allows authenticated users to redirect requests by supply</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162898</link>
-<guid isPermaLink="false">555f36ae95874939bc2d3d7fa358f5b5</guid>
-<pubDate>Thu, 31 Dec 2026 03:18:12 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-LibreChat before 0.9.0 contains a server-side request forgery vulnerability in initializeOpenAI() that allows authenticated users to redirect requests by supplying an arbitrary azureOpenAIBasePath in a user-provided Azure key. Attackers can bypass validateEndpointURL and SSRF-safe agents to send chat completion requests to internal hosts, leaking administrator endpoints.all.headers secrets and response bodies.</description>
+<title>（CVE-2026-130643）Logo Pera 缺失授权导致可访问未受ACL正确约束的功能</title>
+<link>https://vip.tophant.com/detail/2138668078706331648</link>
+<guid isPermaLink="false">ceac5953dd00dd5d77bc763ba5fd1ff9</guid>
+<pubDate>Thu, 31 Dec 2026 14:19:16 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-130643）Logo Pera 缺失授权导致可访问未受ACL正确约束的功能
+缺少授权</description>
 </item>
 </channel>
 </rss>
