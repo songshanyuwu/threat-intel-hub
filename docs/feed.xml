@@ -5,8 +5,1001 @@
 <link>https://songshanyuwu.github.io/threat-intel-hub/</link>
 <description>公开漏洞情报聚合：漏洞库、厂商通告、AI 发现与安全资讯，每 3 小时自动更新。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 30 Dec 2026 19:29:51 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 01:43:47 GMT</lastBuildDate>
 <atom:link href="https://songshanyuwu.github.io/threat-intel-hub/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Ransomware Group BrainCipher Hits: arnamarketing.com</title>
+<link>https://www.hookphish.com/blog/ransomware-group-braincipher-hits-arnamarketing-com/</link>
+<guid isPermaLink="false">2f1ff05de19607d54d561f8057010c2f</guid>
+<pubDate>Thu, 31 Dec 2026 01:10:36 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, arnamarketing.com — an organization based in BR — has fallen victim to a ransomware attack conducted by the…
+The post Ransomware Group BrainCipher Hits: arnamarketing.com appeared first on HookPhish</description>
+</item>
+<item>
+<title>Ransomware Group rhysida Hits: US Conec</title>
+<link>https://www.hookphish.com/blog/ransomware-group-rhysida-hits-us-conec/</link>
+<guid isPermaLink="false">a5d13fde0585045520f7eb37713b6029</guid>
+<pubDate>Thu, 31 Dec 2026 00:50:07 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, US Conec — an organization based in US — has fallen victim to a ransomware attack conducted by…
+The post Ransomware Group rhysida Hits: US Conec appeared first on HookPhish.</description>
+</item>
+<item>
+<title>CVE-2026-162802 · A flaw was found in Keycloak's Declarative User Profile component. Under specific realm configurations where unmanaged attributes are permitted, administrator-r</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162802</link>
+<guid isPermaLink="false">bdf194274eabd5fa2fc1e42db8d20f73</guid>
+<pubDate>Thu, 31 Dec 2026 00:21:57 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A flaw was found in Keycloak's Declarative User Profile component. Under specific realm configurations where unmanaged attributes are permitted, administrator-restricted user profile attributes with scope constraints are improperly treated as unmanaged and user-writable when evaluated outside their assigned scope. An authenticated user can exploit this flaw to modify protected user profile attributes without administrative permissions. The altered attribute values may then propagate into security tokens and affect downstream applications.</description>
+</item>
+<item>
+<title>CVE-2026-162541 · A security flaw has been discovered in vgmstream r2117. This affects the function init_vgmstream_str_snds of the file src/meta/str_snds.c of the component 3DO S</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162541</link>
+<guid isPermaLink="false">f43304175589ff74019554cebe13f643</guid>
+<pubDate>Thu, 31 Dec 2026 00:21:56 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A security flaw has been discovered in vgmstream r2117. This affects the function init_vgmstream_str_snds of the file src/meta/str_snds.c of the component 3DO STR SNDS Format Parser. The manipulation results in infinite loop. The attack may be launched remotely. The exploit has been released to the public and may be used for attacks. The reported GitHub issue was closed with the reason "completed". However, it was not possible to determine the PR or commit which could have fixed this issue.</description>
+</item>
+<item>
+<title>CVE-2026-162542 · A weakness has been identified in vgmstream up to r2168. This vulnerability affects the function init_vgmstream_xssb of the file src/meta/xssb.c. This manipulat</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162542</link>
+<guid isPermaLink="false">1ef5aeef031685c3400a5f3e15b0cc69</guid>
+<pubDate>Thu, 31 Dec 2026 00:21:56 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A weakness has been identified in vgmstream up to r2168. This vulnerability affects the function init_vgmstream_xssb of the file src/meta/xssb.c. This manipulation causes infinite loop. Remote exploitation of the attack is possible. The exploit has been made available to the public and could be used for attacks. The reported GitHub issue was closed with the reason "completed". However, it was not possible to determine the PR or commit which could have fixed this issue.</description>
+</item>
+<item>
+<title>CVE-2026-162540 · A vulnerability was identified in vgmstream up to r2168. Affected by this issue is the function init_vgmstream_nus3audio of the file src/meta/nus3audio.c of the</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162540</link>
+<guid isPermaLink="false">18060473c7e9861c70db89e5a3b48be1</guid>
+<pubDate>Thu, 31 Dec 2026 00:21:56 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A vulnerability was identified in vgmstream up to r2168. Affected by this issue is the function init_vgmstream_nus3audio of the file src/meta/nus3audio.c of the component NUS3AUDIO Parser. The manipulation leads to infinite loop. The attack may be initiated remotely. The exploit is publicly available and might be used. The reported GitHub issue was closed with the reason "completed". However, it was not possible to determine the PR or commit which could have fixed this issue.</description>
+</item>
+<item>
+<title>（CVE-2026-162792）Puma SSL 加密套件过滤器加号被错误解码导致加密套件过滤绕过</title>
+<link>https://vip.tophant.com/detail/2138426448208334848</link>
+<guid isPermaLink="false">ffd7b226b4cb80b712f3b667917a224e</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:07 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162792）Puma SSL 加密套件过滤器加号被错误解码导致加密套件过滤绕过
+不正确的编码或输出转义</description>
+</item>
+<item>
+<title>CVE-2026-162793 · Faveo Helpdesk is an open source ticketing system. Prior to version 2.0.4.B.1, the `close` handler in the agent `TicketController` (`POST /ticket/close/{id}`) d</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162793</link>
+<guid isPermaLink="false">cb0edca965d10dd182548264ae8f4615</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:07 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Faveo Helpdesk is an open source ticketing system. Prior to version 2.0.4.B.1, the `close` handler in the agent `TicketController` (`POST /ticket/close/{id}`) does not apply the department and assignment check (`authorizeTicketAccess`) that sibling handlers such as `delete` and `thread` enforce. An authenticated agent can close a ticket that belongs to another department and is not assigned to them; the action also records an internal thread entry and sends a status-change notification to the ticket owner. This issue has been fixed in version 2.0.4.B.1.</description>
+</item>
+<item>
+<title>CVE-2026-162792 · Puma is a Ruby/Rack web server built for parallelism. From 3.12.0 until 7.2.2 and 8.0.3, Puma decodes SSL bind query values as HTML form data, converting a lite</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162792</link>
+<guid isPermaLink="false">b8fc5aa8bb4a37c7b8eee09b5ed07cb8</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:07 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Puma is a Ruby/Rack web server built for parallelism. From 3.12.0 until 7.2.2 and 8.0.3, Puma decodes SSL bind query values as HTML form data, converting a literal + in ssl_cipher_filter into a space before passing the expression to OpenSSL. Because plus means intersection and space means union in an OpenSSL cipher string, a configured filter such as AES+SHA can accept many more cipher suites than intended, including suites without forward secrecy, without a warning or visible startup change; filters without plus signs, TLS 1.3 ssl_ciphersuites, and JRuby ssl_cipher_list are not affected. This issue is fixed in versions 7.2.2 and 8.0.3.</description>
+</item>
+<item>
+<title>CVE-2026-162791 · Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.2 and 8.0.3, Puma immediately retries accept after EMFILE leaves a connection in the listen b</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162791</link>
+<guid isPermaLink="false">9a6d2d0ed77740903bfd3fe24373584d</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:07 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.2 and 8.0.3, Puma immediately retries accept after EMFILE leaves a connection in the listen backlog, causing the still-readable listener to enter a tight loop that logs every failure. An unauthenticated client that can connect directly can hold enough idle connections to exhaust the process file descriptors, produce log data as fast as Puma can write it, potentially fill the disk, and cause a logging error to terminate the thread that accepts new connections; a proxy or load balancer that limits direct connections prevents the trigger. This issue is fixed in versions 7.2.2 and 8.0.3.</description>
+</item>
+<item>
+<title>（CVE-2026-162793）Faveo Helpdesk 工单关闭接口缺少部门与分配校验导致越权关闭工单</title>
+<link>https://vip.tophant.com/detail/2138426449009446912</link>
+<guid isPermaLink="false">96aa9b3862b4990882052e1faf6d76d2</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:07 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-162793）Faveo Helpdesk 工单关闭接口缺少部门与分配校验导致越权关闭工单
+权限绕过</description>
+</item>
+<item>
+<title>（CVE-2026-162794）Puma 反应堆线程阻塞写入导致拒绝服务漏洞</title>
+<link>https://vip.tophant.com/detail/2138426449324019712</link>
+<guid isPermaLink="false">959f51a2332901cc8c997680eb9f2b57</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:07 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-162794）Puma 反应堆线程阻塞写入导致拒绝服务漏洞
+资源管理不当导致资源耗尽</description>
+</item>
+<item>
+<title>CVE-2026-162795 · Puma is a Ruby/Rack web server built for parallelism. From 5.0.3 until 7.2.2 and 8.0.3, Puma sorts the reactor’s waiting-connection queue only when new connecti</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162795</link>
+<guid isPermaLink="false">7c9424a1a9ae6ce03c24c5db592366ff</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:07 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Puma is a Ruby/Rack web server built for parallelism. From 5.0.3 until 7.2.2 and 8.0.3, Puma sorts the reactor’s waiting-connection queue only when new connections arrive but extends an existing connection’s first_data_timeout or persistent_timeout deadline whenever it sends data. An unauthenticated client that sends roughly one byte per timeout interval without completing a request can remain at the queue front with a future deadline, preventing expired connections behind it from being closed and causing them to retain file descriptors and memory until the attacker stops or new traffic re-sorts the queue; the default configuration is affected. This issue is fixed in versions 7.2.2 and 8.0.3.</description>
+</item>
+<item>
+<title>CVE-2026-162797 · Puma is a Ruby/Rack web server built for parallelism. From 5.0.0 until 7.2.2 and 8.0.3, single-mode Puma with the default force_shutdown_after :forever hands in</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162797</link>
+<guid isPermaLink="false">40f90cd38f96293278bca9622e397b18</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:07 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Puma is a Ruby/Rack web server built for parallelism. From 5.0.0 until 7.2.2 and 8.0.3, single-mode Puma with the default force_shutdown_after :forever hands incomplete requests to the thread pool during graceful shutdown and applies only a per-read timeout that restarts whenever another byte arrives. An unauthenticated client can trickle headers, a large Content-Length body, or a chunked body to keep a request in progress indefinitely, preventing the process from exiting and delaying deploys, restarts, or recovery; cluster mode, a finite force_shutdown_after, and request-buffering proxies bound or prevent the behavior. This issue is fixed in versions 7.2.2 and 8.0.3.</description>
+</item>
+<item>
+<title>（CVE-2026-162795）Puma 反应器等待连接队列排序缺陷导致过期连接滞留与资源耗尽</title>
+<link>https://vip.tophant.com/detail/2138426449839919104</link>
+<guid isPermaLink="false">2e6a6634c22f4157438a9fa1c64db640</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:07 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162795）Puma 反应器等待连接队列排序缺陷导致过期连接滞留与资源耗尽
+资源管理不当导致资源耗尽</description>
+</item>
+<item>
+<title>（CVE-2026-162791）Puma 在文件描述符耗尽后立即重试 accept 导致日志洪泛与拒绝服务漏洞</title>
+<link>https://vip.tophant.com/detail/2138426445045829632</link>
+<guid isPermaLink="false">2d7c35f850b0b83581f2643e5329c4d7</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:07 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-162791）Puma 在文件描述符耗尽后立即重试 accept 导致日志洪泛与拒绝服务漏洞
+资源管理不当导致资源耗尽</description>
+</item>
+<item>
+<title>（CVE-2026-162797）Puma 优雅关闭期间不完整请求可被慢速发送无限期拖延导致进程无法退出</title>
+<link>https://vip.tophant.com/detail/2138426450112548864</link>
+<guid isPermaLink="false">22e9b6a576735e42046eb4036fb35d3b</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:07 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162797）Puma 优雅关闭期间不完整请求可被慢速发送无限期拖延导致进程无法退出
+资源分配未做限制</description>
+</item>
+<item>
+<title>CVE-2026-162794 · Puma is a Ruby/Rack web server built for parallelism. From 3.8.0 until 7.2.2 and 8.0.3, Puma can perform blocking, timeout-free writes from its single reactor t</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162794</link>
+<guid isPermaLink="false">07d0a64a3201449fac32a3d358b4369a</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:07 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Puma is a Ruby/Rack web server built for parallelism. From 3.8.0 until 7.2.2 and 8.0.3, Puma can perform blocking, timeout-free writes from its single reactor thread when sending HTTP/1.1 100 Continue, 408 Request Timeout, or parse-error responses. An unauthenticated client can pipeline a request that fills the connection send buffer, stop reading, and then cause a reactor-path response write to block, preventing that worker from reading or timing out keep-alive, partially received, and TLS-handshake connections; complete one-read requests may still be served, and a response-buffering reverse proxy prevents the demonstrated trigger. This issue is fixed in versions 7.2.2 and 8.0.3.</description>
+</item>
+<item>
+<title>（CVE-2026-162785）Puma JRuby HTTP解析器请求头覆盖导致路径与查询篡改漏洞</title>
+<link>https://vip.tophant.com/detail/2138426444924194816</link>
+<guid isPermaLink="false">c1845482727b37eb5cbfa93d83dc2b25</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:06 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162785）Puma JRuby HTTP解析器请求头覆盖导致路径与查询篡改漏洞
+解释冲突</description>
+</item>
+<item>
+<title>CVE-2026-162785 · Puma is a Ruby/Rack web server built for parallelism. From 8.0.0 until 8.0.4 and 8.1.2, Puma's JRuby HTTP parser matches incoming header names against request-l</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162785</link>
+<guid isPermaLink="false">9988b065ec6976425765e150269ece56</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:06 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Puma is a Ruby/Rack web server built for parallelism. From 8.0.0 until 8.0.4 and 8.1.2, Puma's JRuby HTTP parser matches incoming header names against request-line environment keys, allowing unauthenticated headers such as Query-String and Request-Path to overwrite QUERY_STRING and PATH_INFO. An application behind a proxy, WAF, or firewall that makes decisions from the original request line can therefore receive a different path or query from the value evaluated by the intermediary; MRI and Puma 7.x on JRuby are not affected. This issue is fixed in versions 8.0.4 and 8.1.2.</description>
+</item>
+<item>
+<title>（CVE-2026-162783）Puma MRI MiniSSL扩展TLS致命记录错误处理不当导致未认证客户端内存耗尽拒绝服务</title>
+<link>https://vip.tophant.com/detail/2138426444861280256</link>
+<guid isPermaLink="false">92ea9d1cf865a9f2a4369e528a7bccea</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:06 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162783）Puma MRI MiniSSL扩展TLS致命记录错误处理不当导致未认证客户端内存耗尽拒绝服务
+资源分配未做限制</description>
+</item>
+<item>
+<title>CVE-2026-162783 · Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.3, 8.0.4, and 8.1.2, Puma's MRI MiniSSL extension checks SSL_want_read() before SSL_get_error</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162783</link>
+<guid isPermaLink="false">2d9795d6f29a65f1052aa8ee432854ea</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:06 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.3, 8.0.4, and 8.1.2, Puma's MRI MiniSSL extension checks SSL_want_read() before SSL_get_error() after a fatal TLS record error, misclassifying the failure as a request for more data and retaining all subsequent client input in an OpenSSL buffer that is never read again. An unauthenticated client can therefore cause excessive memory consumption on an ssl:// or ssl_bind listener until first_data_timeout closes the connection; plain TCP and Unix binds and JRuby's separate TLS implementation are not affected. This issue is fixed in versions 7.2.3, 8.0.4, and 8.1.2.</description>
+</item>
+<item>
+<title>CVE-2026-162416 · A vulnerability was identified in TOTOLINK EX200 5.2.3c.7200_B20190524. This affects the function setWiFiRepeaterConfig in the library lib/cste_modules/wireless</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162416</link>
+<guid isPermaLink="false">de8abbd06069e4a5e8192a987d9dc9f3</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:05 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+A vulnerability was identified in TOTOLINK EX200 5.2.3c.7200_B20190524. This affects the function setWiFiRepeaterConfig in the library lib/cste_modules/wireless.so. Such manipulation of the argument apcliKey leads to stack-based buffer overflow. The attack can be launched remotely. The exploit is publicly available and might be used.</description>
+</item>
+<item>
+<title>（CVE-2026-162416）TOTOLINK EX200 setWiFiRepeaterConfig 函数 apcliKey 参数栈缓冲区溢出漏洞</title>
+<link>https://vip.tophant.com/detail/2138426444802560000</link>
+<guid isPermaLink="false">bbebca9f7b346c40385d6249ba5f93c1</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:05 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-162416）TOTOLINK EX200 setWiFiRepeaterConfig 函数 apcliKey 参数栈缓冲区溢出漏洞
+内存损坏</description>
+</item>
+<item>
+<title>CVE-2026-162415 · A security flaw has been discovered in Tenda AC18 15.03.05.19(6318). This impacts the function formGetDhcpServer of the component httpd. Performing a manipulati</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162415</link>
+<guid isPermaLink="false">ab461dfe29328a23c5de164ff7dbcdbb</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:05 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+A security flaw has been discovered in Tenda AC18 15.03.05.19(6318). This impacts the function formGetDhcpServer of the component httpd. Performing a manipulation of the argument dhcps.start results in stack-based buffer overflow. The attack may be initiated remotely. The exploit has been released to the public and may be used for attacks.</description>
+</item>
+<item>
+<title>（CVE-2026-162413）SourceCodester Comment System Using PHP 1.0 删除回复接口缺少授权漏洞</title>
+<link>https://vip.tophant.com/detail/2138426444697702400</link>
+<guid isPermaLink="false">7b584ba61f7b58e0d8c609138de01c7f</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:05 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162413）SourceCodester Comment System Using PHP 1.0 删除回复接口缺少授权漏洞
+缺少授权</description>
+</item>
+<item>
+<title>（CVE-2026-162415）Tenda AC18 httpd formGetDhcpServer 栈缓冲区溢出漏洞</title>
+<link>https://vip.tophant.com/detail/2138426444764811264</link>
+<guid isPermaLink="false">6ed625a9efcbb9019d61c2e4d742556f</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:05 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-162415）Tenda AC18 httpd formGetDhcpServer 栈缓冲区溢出漏洞
+内存损坏</description>
+</item>
+<item>
+<title>CVE-2026-162413 · A vulnerability was found in SourceCodester Comment System Using PHP 1.0. The affected element is an unknown function of the file endpoint/delete-reply.php. The</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162413</link>
+<guid isPermaLink="false">4e5fd5ca1816a6adceafc4435e377b85</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:05 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A vulnerability was found in SourceCodester Comment System Using PHP 1.0. The affected element is an unknown function of the file endpoint/delete-reply.php. The manipulation of the argument reply results in missing authorization. It is possible to launch the attack remotely. The exploit has been made public and could be used.</description>
+</item>
+<item>
+<title>CVE-2026-162414 · A vulnerability was determined in b4rtaz distributed-llama up to 0.17.1. The impacted element is the function NnNetwork::serve of the file src/nn/nn-network.cpp</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162414</link>
+<guid isPermaLink="false">2a53f02d995e1dd2711bb669efb643c2</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:05 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A vulnerability was determined in b4rtaz distributed-llama up to 0.17.1. The impacted element is the function NnNetwork::serve of the file src/nn/nn-network.cpp. This manipulation causes null pointer dereference. The attack can be initiated remotely. Upgrading to version 0.17.2 is sufficient to resolve this issue. Patch name: 88e1cf3435a97c66472089afb5a2ba88f8144ea9. Upgrading the affected component is advised.</description>
+</item>
+<item>
+<title>（CVE-2026-162414）distributed-llama NnNetwork::serve 空指针解引用漏洞</title>
+<link>https://vip.tophant.com/detail/2138426444714479616</link>
+<guid isPermaLink="false">123e569a1f7f7129a182ecaa1f8be2a0</guid>
+<pubDate>Wed, 30 Dec 2026 23:21:05 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162414）distributed-llama NnNetwork::serve 空指针解引用漏洞
+拒绝服务</description>
+</item>
+<item>
+<title>Ransomware Group qilin Hits: National Beverage</title>
+<link>https://www.hookphish.com/blog/ransomware-group-qilin-hits-national-beverage/</link>
+<guid isPermaLink="false">581cf19fc14371c84af48d6c6077066e</guid>
+<pubDate>Wed, 30 Dec 2026 22:41:01 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, National Beverage — an organization based in US — has fallen victim to a ransomware attack conducted by…
+The post Ransomware Group qilin Hits: National Beverage appeared first on HookPhish.</description>
+</item>
+<item>
+<title>Ransomware Group qilin Hits: Amerilodge Group</title>
+<link>https://www.hookphish.com/blog/ransomware-group-qilin-hits-amerilodge-group/</link>
+<guid isPermaLink="false">f8e772e8934fcd3756e88e858c39f55e</guid>
+<pubDate>Wed, 30 Dec 2026 22:40:58 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, Amerilodge Group — an organization based in US — has fallen victim to a ransomware attack conducted by…
+The post Ransomware Group qilin Hits: Amerilodge Group appeared first on HookPhish.</description>
+</item>
+<item>
+<title>Ransomware Group qilin Hits: Berger Logistik</title>
+<link>https://www.hookphish.com/blog/ransomware-group-qilin-hits-berger-logistik/</link>
+<guid isPermaLink="false">7853a81c248e25263d364ef8b33b8f0f</guid>
+<pubDate>Wed, 30 Dec 2026 22:40:54 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, Berger Logistik — an organization based in DE — has fallen victim to a ransomware attack conducted by…
+The post Ransomware Group qilin Hits: Berger Logistik appeared first on HookPhish.</description>
+</item>
+<item>
+<title>Ransomware Group Red John Hits: Exodus</title>
+<link>https://www.hookphish.com/blog/ransomware-group-red-john-hits-exodus/</link>
+<guid isPermaLink="false">2d1ee920da73c949589b1abdd4e107e6</guid>
+<pubDate>Wed, 30 Dec 2026 22:20:39 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, Exodus — an organization based in US — has fallen victim to a ransomware attack conducted by the…
+The post Ransomware Group Red John Hits: Exodus appeared first on HookPhish.</description>
+</item>
+<item>
+<title>CVE-2026-162781 · Puma is a Ruby/Rack web server built for parallelism. From 5.6.0 until 7.2.4, 8.0.5, and 8.1.3, an MRI Puma ssl:// or ssl_bind listener with no cert and key, a</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162781</link>
+<guid isPermaLink="false">fdc82db9d359a04672fe7a7b3c78abe0</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:17 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Puma is a Ruby/Rack web server built for parallelism. From 5.6.0 until 7.2.4, 8.0.5, and 8.1.3, an MRI Puma ssl:// or ssl_bind listener with no cert and key, a loaded localhost gem, and verify_mode=peer or verify_mode=force_peer builds its TLS context from the gem's certificate without applying the bind's remaining TLS options. A remote client can therefore connect without an acceptable client certificate, or with a certificate not signed by the configured ca; binds with their own certificate and key, JRuby, and the default non-SSL configuration are not affected. This issue is fixed in versions 7.2.4, 8.0.5, and 8.1.3.</description>
+</item>
+<item>
+<title>CVE-2026-162778 · Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.4, 8.0.5, and 8.1.3, Puma starts an optional TCP or TLS control server without passing the co</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162778</link>
+<guid isPermaLink="false">d69b3fa561e6c3e4f9bb5bfa09527508</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:17 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.4, 8.0.5, and 8.1.3, Puma starts an optional TCP or TLS control server without passing the configured environment, causing malformed requests that fail during parsing before the control application checks its token to receive error bodies containing Ruby stack traces in every environment, including production. An unauthenticated client that can reach the control listener can learn absolute Puma and Ruby installation paths, Puma version information, and internal file names and line numbers; Unix-socket control servers are outside the advisory's remote-attacker model. This issue is fixed in versions 7.2.4, 8.0.5, and 8.1.3.</description>
+</item>
+<item>
+<title>（CVE-2026-162779）Puma 绝对形式请求目标解析不当导致路径混淆与访问控制绕过</title>
+<link>https://vip.tophant.com/detail/2138426444441849859</link>
+<guid isPermaLink="false">b478fcebd8d53217c3fba3783eb6c4b5</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:17 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162779）Puma 绝对形式请求目标解析不当导致路径混淆与访问控制绕过
+解释冲突</description>
+</item>
+<item>
+<title>（CVE-2026-162778）Puma 控制服务器错误响应泄露堆栈跟踪信息漏洞</title>
+<link>https://vip.tophant.com/detail/2138426444446044160</link>
+<guid isPermaLink="false">accce7802656d2f4e021b47342613a82</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:17 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162778）Puma 控制服务器错误响应泄露堆栈跟踪信息漏洞
+错误信息导致信息泄露</description>
+</item>
+<item>
+<title>（CVE-2026-162729）Puma 正则表达式二次复杂度导致拒绝服务漏洞</title>
+<link>https://vip.tophant.com/detail/2138426444441849856</link>
+<guid isPermaLink="false">997f0da6c504771061cca10f0eed8a14</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:17 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-162729）Puma 正则表达式二次复杂度导致拒绝服务漏洞
+低效正则表达式复杂度</description>
+</item>
+<item>
+<title>CVE-2026-162779 · Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.4, 8.0.5, and 8.1.3, Puma parses an absolute-form request target with Ruby URI.parse, and URI</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162779</link>
+<guid isPermaLink="false">898a80d6ccfe9aba698c5b61d48803ef</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:17 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.4, 8.0.5, and 8.1.3, Puma parses an absolute-form request target with Ruby URI.parse, and URI::FTP#path removes a leading slash and decodes a leading %2F before Puma populates REQUEST_PATH and PATH_INFO. When a forwarding proxy or WAF applies a path-based rule to the target as written but passes an FTP-scheme absolute URI to Puma, an unauthenticated client can cause the application to receive a protected path different from the path evaluated by the intermediary; deployments without such a rule or with a proxy that rewrites the target to origin form are not affected. This issue is fixed in versions 7.2.4, 8.0.5, and 8.1.3.</description>
+</item>
+<item>
+<title>（CVE-2026-162781）Puma SSL监听器未应用TLS选项导致客户端证书校验绕过</title>
+<link>https://vip.tophant.com/detail/2138426444550901760</link>
+<guid isPermaLink="false">75fb830fbb6b49b51e2e1fc48b3751ff</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:17 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162781）Puma SSL监听器未应用TLS选项导致客户端证书校验绕过
+不正确的证书校验</description>
+</item>
+<item>
+<title>CVE-2026-162729 · Puma is a Ruby/Rack web server built for parallelism. From 6.6.1 until 7.2.5, 8.0.6, 8.1.5, and 8.2.1, Puma running on JRuby, Ruby 3.0, or Ruby 3.1 uses an end-</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162729</link>
+<guid isPermaLink="false">6f5a3bb8d360f10191c5c07336368ee3</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:17 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Puma is a Ruby/Rack web server built for parallelism. From 6.6.1 until 7.2.5, 8.0.6, 8.1.5, and 8.2.1, Puma running on JRuby, Ruby 3.0, or Ruby 3.1 uses an end-anchored regular expression with quadratic failed-match behavior when formatting the error for a malformed request-line protocol. The same mechanism affects Transfer-Encoding list-element trimming from 7.0.0 and the chunk size before a chunk extension in 8.2.0. An unauthenticated client that reaches Puma directly or through a layer-4 load balancer can supply a long blank run followed by another character, consuming a worker or reactor thread for many seconds and delaying other connections; a header value may be up to about 80 KB, while the request-line and chunk-size forms must arrive in one read of at most 64 KB. Ruby 3.2 and later and TruffleRuby are not affected, and an HTTP reverse proxy that rejects oversized lines prevents the demonstrated requests from reaching Puma. This issue is fixed in versions 7.2.5, 8.0.6, 8.1.5, and 8.2.1.</description>
+</item>
+<item>
+<title>CVE-2026-162730 · Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.5, 8.0.6, 8.1.5, and 8.2.1, Puma reads and decodes Transfer-Encoding: chunked request bodies</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162730</link>
+<guid isPermaLink="false">633de2bb6567fe5ea0a0f2619b74e899</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:17 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.5, 8.0.6, 8.1.5, and 8.2.1, Puma reads and decodes Transfer-Encoding: chunked request bodies in Client#read_chunked_body and Client#eagerly_finish until the socket becomes empty. An unauthenticated client that continuously sends 1-byte chunks at least as fast as one server CPU core can decode them can keep the reactor thread inside the read loop, delaying connections held by that reactor while complete requests arriving in one read on a new plain TCP connection may still be served. Sending more concurrent streams than the configured number of threads can instead occupy every thread-pool worker. Directly reachable deployments and deployments behind a layer-4 load balancer are affected, whereas an HTTP reverse proxy that buffers or re-chunks request bodies removes the demonstrated trigger. This issue is fixed in versions 7.2.5, 8.0.6, 8.1.5, and 8.2.1.</description>
+</item>
+<item>
+<title>（CVE-2026-162782）Puma 错误日志未转义控制字符导致日志注入与终端转义序列注入漏洞</title>
+<link>https://vip.tophant.com/detail/2138426444609622016</link>
+<guid isPermaLink="false">631fdd66568bab2150ac755dbf31a536</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:17 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162782）Puma 错误日志未转义控制字符导致日志注入与终端转义序列注入漏洞
+不正确的日志输出</description>
+</item>
+<item>
+<title>CVE-2026-162782 · Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.4, 8.0.5, and 8.1.3, ErrorLogger#title in lib/puma/error_logger.rb writes the request target,</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162782</link>
+<guid isPermaLink="false">059ee68b6c3e981ad982342173e5d881</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:17 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.4, 8.0.5, and 8.1.3, ErrorLogger#title in lib/puma/error_logger.rb writes the request target, protocol version, and exception message of an HTTP parse error entry to the error log, which is stderr by default, without escaping control characters. An unauthenticated client can send a request target containing terminal escape sequences, which are written to the log on every Ruby version. On Ruby 3.0, Ruby 3.1, and JRuby 9.4, where Exception#inspect does not escape line breaks, each line of a request with a malformed header is also written as a separate log line, allowing the client to add entries that appear to come from Puma or the application. Existing log entries are not modified or removed. This issue is fixed in versions 7.2.4, 8.0.5, and 8.1.3.</description>
+</item>
+<item>
+<title>（CVE-2026-162730）Puma 分块传输请求体读取循环导致拒绝服务漏洞</title>
+<link>https://vip.tophant.com/detail/2138426444441849860</link>
+<guid isPermaLink="false">02efe78fda4f05b1a182f12ffb3d251e</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:17 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-162730）Puma 分块传输请求体读取循环导致拒绝服务漏洞
+资源管理不当导致资源耗尽</description>
+</item>
+<item>
+<title>（CVE-2026-162412）SourceCodester Comment System 1.0 endpoint/update-reply.php 缺失授权漏洞</title>
+<link>https://vip.tophant.com/detail/2138426444441849857</link>
+<guid isPermaLink="false">fa8b851c6de91c9f1002b119d4de9208</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:16 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162412）SourceCodester Comment System 1.0 endpoint/update-reply.php 缺失授权漏洞
+缺少授权</description>
+</item>
+<item>
+<title>CVE-2026-162412 · A vulnerability has been found in SourceCodester Comment System 1.0. Impacted is an unknown function of the file endpoint/update-reply.php. The manipulation lea</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162412</link>
+<guid isPermaLink="false">4dfdb2b55ddc8ee00140e7cd8f743188</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:16 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A vulnerability has been found in SourceCodester Comment System 1.0. Impacted is an unknown function of the file endpoint/update-reply.php. The manipulation leads to missing authorization. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used.</description>
+</item>
+<item>
+<title>CVE-2026-162410 · A vulnerability was detected in SourceCodester Comment System 1.0. This vulnerability affects unknown code of the file endpoint/delete-comment.php of the compon</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162410</link>
+<guid isPermaLink="false">fb24859c90953fdf49ed7437164302ec</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:15 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A vulnerability was detected in SourceCodester Comment System 1.0. This vulnerability affects unknown code of the file endpoint/delete-comment.php of the component Comment Deletion Endpoint. Performing a manipulation of the argument Comment results in missing authorization. The attack is possible to be carried out remotely. The exploit is now public and may be used.</description>
+</item>
+<item>
+<title>CVE-2026-162411 · A flaw has been found in SourceCodester Comment System 1.0. This issue affects some unknown processing of the file endpoint/add-reply.php of the component Reply</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162411</link>
+<guid isPermaLink="false">9fce303f22f8e23f176ccdea193ff343</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:15 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A flaw has been found in SourceCodester Comment System 1.0. This issue affects some unknown processing of the file endpoint/add-reply.php of the component Reply Creation Endpoint. Executing a manipulation of the argument replier/reply can lead to cross site scripting. The attack may be performed from remote. The exploit has been published and may be used.</description>
+</item>
+<item>
+<title>（CVE-2026-162411）SourceCodester Comment System 1.0 add-reply.php 跨站脚本漏洞</title>
+<link>https://vip.tophant.com/detail/2138426444437655553</link>
+<guid isPermaLink="false">99f1eb85b84698f2c66a6543e8593974</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:15 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162411）SourceCodester Comment System 1.0 add-reply.php 跨站脚本漏洞
+跨站脚本攻击</description>
+</item>
+<item>
+<title>CVE-2026-162409 · A security vulnerability has been detected in SourceCodester Comment System 1.0. This affects an unknown part of the file endpoint/update-comment.php. Such mani</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162409</link>
+<guid isPermaLink="false">81779b989a4b982ad7bc70307fc163cb</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:15 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A security vulnerability has been detected in SourceCodester Comment System 1.0. This affects an unknown part of the file endpoint/update-comment.php. Such manipulation of the argument tbl_comment_id leads to missing authorization. The attack can be executed remotely. The exploit has been disclosed publicly and may be used.</description>
+</item>
+<item>
+<title>（CVE-2026-162410）SourceCodester Comment System 1.0 评论删除端点缺少授权漏洞</title>
+<link>https://vip.tophant.com/detail/2138426444437655552</link>
+<guid isPermaLink="false">5abb044c35b9be36e9310783a831243c</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:15 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162410）SourceCodester Comment System 1.0 评论删除端点缺少授权漏洞
+缺少授权</description>
+</item>
+<item>
+<title>（CVE-2026-162409）SourceCodester Comment System 1.0 update-comment.php 参数 tbl_comment_id 缺少授权漏洞</title>
+<link>https://vip.tophant.com/detail/2138426444441849858</link>
+<guid isPermaLink="false">48a8d5b0115ea5c42336d4430e6e9504</guid>
+<pubDate>Wed, 30 Dec 2026 22:19:15 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162409）SourceCodester Comment System 1.0 update-comment.php 参数 tbl_comment_id 缺少授权漏洞
+缺少授权</description>
+</item>
+<item>
+<title>CVE-2026-85112 · A vulnerability has been identified in RUGGEDCOM i800 (All versions &gt;= V4.3), RUGGEDCOM i801 (All versions &gt;= V4.3), RUGGEDCOM i802 (All versions &gt;= V4.3), RUGG</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-85112</link>
+<guid isPermaLink="false">27830c31b87141e8cb242d08bd402e00</guid>
+<pubDate>Wed, 30 Dec 2026 21:19:11 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A vulnerability has been identified in RUGGEDCOM i800 (All versions &gt;= V4.3), RUGGEDCOM i801 (All versions &gt;= V4.3), RUGGEDCOM i802 (All versions &gt;= V4.3), RUGGEDCOM i803 (All versions &gt;= V4.3), RUGGEDCOM M2100 (All versions &gt;= V4.3), RUGGEDCOM M2200 (All versions &gt;= V4.3), RUGGEDCOM M969 (All versions &gt;= V4.3), RUGGEDCOM RMC30 (All versions &gt;= V4.3), RUGGEDCOM RMC8388 V4.X (All versions &gt;= V4.3), RUGGEDCOM RMC8388 V5.X (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RP110 (All versions &gt;= V4.3), RUGGEDCOM RS1600 (All versions &gt;= V4.3), RUGGEDCOM RS1600F (All versions &gt;= V4.3), RUGGEDCOM RS1600T (All versions &gt;= V4.3), RUGGEDCOM RS400 (All versions &gt;= V4.3), RUGGEDCOM RS401 (All versions &gt;= V4.3), RUGGEDCOM RS416 (All versions &gt;= V4.3), RUGGEDCOM RS416P (All versions &gt;= V4.3), RUGGEDCOM RS416Pv2 V4.X (All versions &gt;= V4.3), RUGGEDCOM RS416Pv2 V5.X (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RS416v2 V4.X (All versions &gt;= V4.3), RUGGEDCOM RS416v2 V5.X (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RS8000 (All versions &gt;= V4.3), RUGGEDCOM RS8000A (All versions &gt;= V4.3), RUGGEDCOM RS8000H (All versions &gt;= V4.3), RUGGEDCOM RS8000T (All versions &gt;= V4.3), RUGGEDCOM RS900 (All versions &gt;= V4.3), RUGGEDCOM RS900 (32M) V4.X (All versions &gt;= V4.3), RUGGEDCOM RS900 (32M) V5.X (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RS900G (All versions &gt;= V4.3), RUGGEDCOM RS900G (32M) V4.X (All versions &gt;= V4.3), RUGGEDCOM RS900G (32M) V5.X (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RS900GP (All versions &gt;= V4.3), RUGGEDCOM RS900L (All versions &gt;= V4.3), RUGGEDCOM RS900M-GETS-C01 (All versions &gt;= V4.3), RUGGEDCOM RS900M-GETS-XX (All versions &gt;= V4.3), RUGGEDCOM RS900M-STND-C01 (All versions &gt;= V4.3), RUGGEDCOM RS900M-STND-XX (All versions &gt;= V4.3), RUGGEDCOM RS900W (All versions &gt;= V4.3), RUGGEDCOM RS910 (All versions &gt;= V4.3), RUGGEDCOM RS910L (All versions &gt;= V4.3), RUGGEDCOM RS910W (All versions &gt;= V4.3), RUGGEDCOM RS920L (All versions &gt;= V4.3), RUGGEDCOM RS920W (All versions &gt;= V4.3), RUGGEDCOM RS930L (All versions &gt;= V4.3), RUGGEDCOM RS930W (All versions &gt;= V4.3), RUGGEDCOM RS940G (All versions &gt;= V4.3), RUGGEDCOM RS969 (All versions &gt;= V4.3), RUGGEDCOM RSG2100 (All versions &gt;= V4.3), RUGGEDCOM RSG2100 (32M) V4.X (All versions &gt;= V4.3), RUGGEDCOM RSG2100 (32M) V5.X (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RSG2100P (All versions &gt;= V4.3), RUGGEDCOM RSG2100P (32M) V4.X (All versions &gt;= V4.3), RUGGEDCOM RSG2100P (32M) V5.X (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RSG2200 (All versions &gt;= V4.3), RUGGEDCOM RSG2288 V4.X (All versions &gt;= V4.3), RUGGEDCOM RSG2288 V5.X (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RSG2300 V4.X (All versions &gt;= V4.3), RUGGEDCOM RSG2300 V5.X (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RSG2300P V4.X (All versions &gt;= V4.3), RUGGEDCOM RSG2300P V5.X (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RSG2488 V4.X (All versions &gt;= V4.3), RUGGEDCOM RSG2488 V5.X (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RSG907R (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RSG908C (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RSG909R (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RSG910C (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RSG920P V4.X (All versions &gt;= V4.3), RUGGEDCOM RSG920P V5.X (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RSL910 (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RST2228 (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RST2228P (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RST916C (All versions &gt;= V5.10.0 &lt; V5.11.0), RUGGEDCOM RST916P (All versions &gt;= V5.10.0 &lt; V5.11.0). Affected devices do not properly validate the signature algorithm of uploaded TLS server certificates and process certificates signed using disallowed algorithms, including MD5 with RSA, SHA-1 with RSA, and SHA-224 with RSA. 
+
+This could allow an authenticated remote attacker with administrative privileges to cause a denial-of-service condition by uploading a crafted certificate.</description>
+</item>
+<item>
+<title>（CVE-2026-85112）RUGGEDCOM设备TLS服务器证书签名算法验证不当导致拒绝服务漏洞</title>
+<link>https://vip.tophant.com/detail/2138396294304108544</link>
+<guid isPermaLink="false">18480d515032b760136988bcfbe4311f</guid>
+<pubDate>Wed, 30 Dec 2026 21:19:11 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-85112）RUGGEDCOM设备TLS服务器证书签名算法验证不当导致拒绝服务漏洞
+不正确的证书校验</description>
+</item>
+<item>
+<title>（CVE-2026-68774）RUGGEDCOM设备TLS证书签名算法验证不当导致中间人攻击漏洞</title>
+<link>https://vip.tophant.com/detail/2138396294060838912</link>
+<guid isPermaLink="false">31297eb5fe84db0150f435c479aee090</guid>
+<pubDate>Wed, 30 Dec 2026 21:19:09 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-68774）RUGGEDCOM设备TLS证书签名算法验证不当导致中间人攻击漏洞
+不正确的证书校验</description>
+</item>
+<item>
+<title>CVE-2026-68774 · A vulnerability has been identified in RUGGEDCOM RMC8388 V5.X (All versions &lt; V5.10.0), RUGGEDCOM RS416Pv2 V5.X (All versions &lt; V5.10.0), RUGGEDCOM RS416v2 V5.X</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-68774</link>
+<guid isPermaLink="false">2b9fc87bbe0034f0759cdefc85091643</guid>
+<pubDate>Wed, 30 Dec 2026 21:19:09 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 严重
+A vulnerability has been identified in RUGGEDCOM RMC8388 V5.X (All versions &lt; V5.10.0), RUGGEDCOM RS416Pv2 V5.X (All versions &lt; V5.10.0), RUGGEDCOM RS416v2 V5.X (All versions &lt; V5.10.0), RUGGEDCOM RS900 (32M) V5.X (All versions &lt; V5.10.0), RUGGEDCOM RS900G (32M) V5.X (All versions &lt; V5.10.0), RUGGEDCOM RSG2100 (32M) V5.X (All versions &lt; V5.10.0), RUGGEDCOM RSG2100P (32M) V5.X (All versions &lt; V5.10.0), RUGGEDCOM RSG2288 V5.X (All versions &lt; V5.10.0), RUGGEDCOM RSG2300 V5.X (All versions &lt; V5.10.0), RUGGEDCOM RSG2300P V5.X (All versions &lt; V5.10.0), RUGGEDCOM RSG2488 V5.X (All versions &lt; V5.10.0), RUGGEDCOM RSG907R (All versions &lt; V5.10.0), RUGGEDCOM RSG908C (All versions &lt; V5.10.0), RUGGEDCOM RSG909R (All versions &lt; V5.10.0), RUGGEDCOM RSG910C (All versions &lt; V5.10.0), RUGGEDCOM RSG920P V5.X (All versions &lt; V5.10.0), RUGGEDCOM RSL910 (All versions &lt; V5.10.0), RUGGEDCOM RST2228 (All versions &lt; V5.10.0), RUGGEDCOM RST2228P (All versions &lt; V5.10.0), RUGGEDCOM RST916C (All versions &lt; V5.10.0), RUGGEDCOM RST916P (All versions &lt; V5.10.0). Affected devices do not properly validate the signature algorithm of TLS certificates, accepting certificates signed with cryptographically weak algorithms (MD5, SHA1_RSA, SHA224_RSA) during TLS handshake processing.
+
+This could allow an unauthenticated remote attacker to perform a man-in-the-middle attack against the TLS server of the affected device, compromising the confidentiality and integrity of communications.</description>
+</item>
+<item>
+<title>（CVE-2026-162737）Cryostat 插件回调注册授权检查失败导致敏感凭据泄露</title>
+<link>https://vip.tophant.com/detail/2138396251694174208</link>
+<guid isPermaLink="false">9fd60c4b919c79b897bf573712a36e59</guid>
+<pubDate>Wed, 30 Dec 2026 21:19:08 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162737）Cryostat 插件回调注册授权检查失败导致敏感凭据泄露
+权限绕过</description>
+</item>
+<item>
+<title>CVE-2026-162737 · A flaw was found in Cryostat. An authenticated remote attacker with discovery plugin registration permissions can exploit an authorization check failure when re</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162737</link>
+<guid isPermaLink="false">3b3d350bd0e602388f5ee63f9c97d027</guid>
+<pubDate>Wed, 30 Dec 2026 21:19:08 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A flaw was found in Cryostat. An authenticated remote attacker with discovery plugin registration permissions can exploit an authorization check failure when registering a new plugin callback. By supplying a callback request referencing stored credentials, the attacker can force Cryostat to transmit those credentials to an external endpoint under their control. This leads to information disclosure of sensitive credentials used to secure monitored Java Virtual Machine (JVM) environments.</description>
+</item>
+<item>
+<title>CVE-2026-162408 · A weakness has been identified in SourceCodester Comment System 1.0. Affected by this issue is some unknown functionality of the file endpoint/add-comment.php.</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162408</link>
+<guid isPermaLink="false">a7b9a9ace6145b99fbd45d10308a0ca2</guid>
+<pubDate>Wed, 30 Dec 2026 21:18:45 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A weakness has been identified in SourceCodester Comment System 1.0. Affected by this issue is some unknown functionality of the file endpoint/add-comment.php. This manipulation of the argument commentator/comment causes cross site scripting. Remote exploitation of the attack is possible. The exploit has been made available to the public and could be used for attacks.</description>
+</item>
+<item>
+<title>（CVE-2026-162408）SourceCodester Comment System 1.0 endpoint/add-comment.php 的 commentator/comment 参数跨站脚本漏洞</title>
+<link>https://vip.tophant.com/detail/2138396248493920256</link>
+<guid isPermaLink="false">a0f847a55a84e18fbf20e4f3dbe15256</guid>
+<pubDate>Wed, 30 Dec 2026 21:18:45 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162408）SourceCodester Comment System 1.0 endpoint/add-comment.php 的 commentator/comment 参数跨站脚本漏洞
+跨站脚本攻击</description>
+</item>
+<item>
+<title>CVE-2026-162407 · A security flaw has been discovered in xupingmao xnote up to d455f9e9c4c6ffd969823fcfca8bbc1adb1297a7. Affected by this vulnerability is the function PreviewHan</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162407</link>
+<guid isPermaLink="false">9c25983e4b4f9ca72fe8a40e813ca1cc</guid>
+<pubDate>Wed, 30 Dec 2026 21:18:45 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A security flaw has been discovered in xupingmao xnote up to d455f9e9c4c6ffd969823fcfca8bbc1adb1297a7. Affected by this vulnerability is the function PreviewHandler.GET of the file xnote_handlers/code/preview.py of the component Code Browsing Handlers. The manipulation of the argument path results in missing authentication. The attack may be launched remotely. This product operates on a rolling release basis, ensuring continuous delivery. Consequently, there are no version details for either affected or updated releases. The patch is identified as e005ce405d0ae4db98e0b165d243f96c98afb76b. Applying a patch is advised to resolve this issue.</description>
+</item>
+<item>
+<title>（CVE-2026-162407）xnote PreviewHandler.GET 接口缺少身份验证漏洞</title>
+<link>https://vip.tophant.com/detail/2138396248628137985</link>
+<guid isPermaLink="false">6e20d7f3aa382f893066fc5481cae4aa</guid>
+<pubDate>Wed, 30 Dec 2026 21:18:45 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162407）xnote PreviewHandler.GET 接口缺少身份验证漏洞
+失效的身份认证</description>
+</item>
+<item>
+<title>CVE-2026-162406 · A vulnerability was identified in Supernova3339 changerawr 1.0.7.4. Affected is the function basicSanitize of the component Changelog Entry Link Rendering. The</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162406</link>
+<guid isPermaLink="false">9389a2d2e82ea2f4c0343218ebf48f9d</guid>
+<pubDate>Wed, 30 Dec 2026 21:18:44 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A vulnerability was identified in Supernova3339 changerawr 1.0.7.4. Affected is the function basicSanitize of the component Changelog Entry Link Rendering. The manipulation leads to cross site scripting. The attack may be initiated remotely. The identifier of the patch is ac4b37e8388575a4359c9effa2abf3b290b9df24. It is recommended to apply a patch to fix this issue.</description>
+</item>
+<item>
+<title>（CVE-2026-162406）Supernova3339 changerawr 1.0.7.4 Changelog Entry Link Rendering 组件跨站脚本漏洞</title>
+<link>https://vip.tophant.com/detail/2138396248628137984</link>
+<guid isPermaLink="false">825867d2e0496e24148e9937d8237630</guid>
+<pubDate>Wed, 30 Dec 2026 21:18:44 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 低危
+（CVE-2026-162406）Supernova3339 changerawr 1.0.7.4 Changelog Entry Link Rendering 组件跨站脚本漏洞
+跨站脚本攻击</description>
+</item>
+<item>
+<title>（CVE-2026-162405）hezhizheng go-gin-chat 私有聊天历史功能 SQL 注入漏洞</title>
+<link>https://vip.tophant.com/detail/2138396248280010752</link>
+<guid isPermaLink="false">70a5cf81010821c1fb7d58af3fdbfe3f</guid>
+<pubDate>Wed, 30 Dec 2026 21:18:43 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162405）hezhizheng go-gin-chat 私有聊天历史功能 SQL 注入漏洞
+注入</description>
+</item>
+<item>
+<title>CVE-2026-162405 · A vulnerability was determined in hezhizheng go-gin-chat up to 1.1.0. This impacts the function GetLimitPrivateMsg of the file models/message.go of the componen</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162405</link>
+<guid isPermaLink="false">54b999265f2d700bbd01f5be1d920e91</guid>
+<pubDate>Wed, 30 Dec 2026 21:18:43 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A vulnerability was determined in hezhizheng go-gin-chat up to 1.1.0. This impacts the function GetLimitPrivateMsg of the file models/message.go of the component Private Chat History. Executing a manipulation of the argument uid can lead to sql injection. The attack can be launched remotely. Upgrading to version 1.1.1 will fix this issue. This patch is called 00a3d19d474296dca0e4b3e97cfe6a79466078af. Upgrading the affected component is recommended.</description>
+</item>
+<item>
+<title>（CVE-2026-156607）OpenSearch 安全插件文档级安全授权不当导致受限文档内容泄露</title>
+<link>https://vip.tophant.com/detail/2138396248376479744</link>
+<guid isPermaLink="false">35529c65b78b02d05298a6d9c58a6a17</guid>
+<pubDate>Wed, 30 Dec 2026 21:18:24 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-156607）OpenSearch 安全插件文档级安全授权不当导致受限文档内容泄露
+敏感信息索引的授权不当</description>
+</item>
+<item>
+<title>CVE-2026-156607 · Improper authorization in the Document-Level Security enforcement in the OpenSearch Security Plugin before 2.19.8.0 and 3.x before 3.10.0.0, and in Amazon OpenS</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-156607</link>
+<guid isPermaLink="false">2ad92f1fac8bac6d2f5db0baca5ae1a7</guid>
+<pubDate>Wed, 30 Dec 2026 21:18:24 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Improper authorization in the Document-Level Security enforcement in the OpenSearch Security Plugin before 2.19.8.0 and 3.x before 3.10.0.0, and in Amazon OpenSearch Service before service software release R20260720-P1, might allow an authenticated remote user whose role is restricted by a Document-Level Security rule to read field values and full document contents of restricted documents in the same index via crafted search aggregation requests.
+
+
+
+To remediate this issue, self-managed users should upgrade to OpenSearch 3.10.0 (Security Plugin 3.10.0.0) or later, or to OpenSearch 2.19.8 (Security Plugin 2.19.8.0) on the 2.19 line. Amazon OpenSearch Service customers should apply the latest service software update to their domains.</description>
+</item>
+<item>
+<title>（CVE-2026-137675）RUGGEDCOM设备未认证管理连接资源限制不当导致拒绝服务</title>
+<link>https://vip.tophant.com/detail/2138396290403405824</link>
+<guid isPermaLink="false">610c3552f66b22c41c8219f9443ecd62</guid>
+<pubDate>Wed, 30 Dec 2026 21:18:20 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-137675）RUGGEDCOM设备未认证管理连接资源限制不当导致拒绝服务
+资源分配未做限制</description>
+</item>
+<item>
+<title>CVE-2026-137675 · A vulnerability has been identified in RUGGEDCOM RMC8388 V5.X (All versions &lt; V5.11.0), RUGGEDCOM RS416Pv2 V5.X (All versions &lt; V5.11.0), RUGGEDCOM RS416v2 V5.X</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-137675</link>
+<guid isPermaLink="false">56072e02c2f5a6ce822d0b32ff86dd37</guid>
+<pubDate>Wed, 30 Dec 2026 21:18:20 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+A vulnerability has been identified in RUGGEDCOM RMC8388 V5.X (All versions &lt; V5.11.0), RUGGEDCOM RS416Pv2 V5.X (All versions &lt; V5.11.0), RUGGEDCOM RS416v2 V5.X (All versions &lt; V5.11.0), RUGGEDCOM RS900 (32M) V5.X (All versions &lt; V5.11.0), RUGGEDCOM RS900G (32M) V5.X (All versions &lt; V5.11.0), RUGGEDCOM RSG2100 (32M) V5.X (All versions &lt; V5.11.0), RUGGEDCOM RSG2100P (32M) V5.X (All versions &lt; V5.11.0), RUGGEDCOM RSG2288 V5.X (All versions &lt; V5.11.0), RUGGEDCOM RSG2300 V5.X (All versions &lt; V5.11.0), RUGGEDCOM RSG2300P V5.X (All versions &lt; V5.11.0), RUGGEDCOM RSG2488 V5.X (All versions &lt; V5.11.0), RUGGEDCOM RSG907R (All versions &lt; V5.11.0), RUGGEDCOM RSG908C (All versions &lt; V5.11.0), RUGGEDCOM RSG909R (All versions &lt; V5.11.0), RUGGEDCOM RSG910C (All versions &lt; V5.11.0), RUGGEDCOM RSG920P V5.X (All versions &lt; V5.11.0), RUGGEDCOM RSL910 (All versions &lt; V5.11.0), RUGGEDCOM RST2228 (All versions &lt; V5.11.0), RUGGEDCOM RST2228P (All versions &lt; V5.11.0), RUGGEDCOM RST916C (All versions &lt; V5.11.0), RUGGEDCOM RST916P (All versions &lt; V5.11.0). Affected devices do not properly limit resources allocated to unauthenticated management connections, allowing connections to remain open indefinitely without timing out.
+
+This could allow an unauthenticated remote attacker to deny access to the device's network management interfaces for as long as the attacker keeps the connection open.</description>
+</item>
+<item>
+<title>cryostat: cryostat: stored credential disclosure via discovery plugin callback URI</title>
+<link>https://access.redhat.com/security/cve/CVE-2026-162737</link>
+<guid isPermaLink="false">3ede1d09f19d3eb3f8a7041c4ef5fa26</guid>
+<pubDate>Wed, 30 Dec 2026 20:46:51 GMT</pubDate>
+<category>厂商通告</category>
+<category>Red Hat</category>
+<description>Red Hat · 厂商通告 · 中危
+A flaw was found in Cryostat. An authenticated remote attacker with discovery plugin registration permissions can exploit an authorization check failure when registering a new plugin callback. By supplying a callback request referencing stored credentials, the attacker can force Cryostat to transmit those credentials to an external endpoint under their control. This leads to information disclosure of sensitive credentials used to secure monitored Java Virtual Machine (JVM) environments.</description>
+</item>
+<item>
+<title>（CVE-2026-71978）该CVE编号已被其CVE编号管理机构拒绝或撤回</title>
+<link>https://vip.tophant.com/detail/2138396248078684160</link>
+<guid isPermaLink="false">d239dc8b7c554803c0812518192ac639</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:55 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 未知
+（CVE-2026-71978）该CVE编号已被其CVE编号管理机构拒绝或撤回</description>
+</item>
+<item>
+<title>CVE-2026-162738 · A flaw was found in Quay. An authenticated user capable of managing robot identity federation bindings can supply a malicious OpenID Connect (OIDC) issuer URL.</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162738</link>
+<guid isPermaLink="false">cc4e6be0014cc0c06c55a49cc163b133</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:55 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A flaw was found in Quay. An authenticated user capable of managing robot identity federation bindings can supply a malicious OpenID Connect (OIDC) issuer URL. When validating a federated token, Quay fetches configuration data from the issuer without performing host verification checks, leading to a Server-Side Request Forgery (SSRF) vulnerability. An attacker can exploit this issue to force Quay to send unauthorized HTTP requests to internal network services or cloud metadata endpoints.</description>
+</item>
+<item>
+<title>（CVE-2026-162738）Quay OIDC 颁发者 URL 未执行主机验证导致服务器端请求伪造漏洞</title>
+<link>https://vip.tophant.com/detail/2138396247839608832</link>
+<guid isPermaLink="false">9f3e71f54d17fa5c3320c0f7b07f11df</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:55 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162738）Quay OIDC 颁发者 URL 未执行主机验证导致服务器端请求伪造漏洞
+服务器端请求伪造</description>
+</item>
+<item>
+<title>（CVE-2026-73109）该CVE已被拒绝或撤回</title>
+<link>https://vip.tophant.com/detail/2138396248145793024</link>
+<guid isPermaLink="false">46bc8fb11a81131c23ed3406c8a0714f</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:55 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 未知
+（CVE-2026-73109）该CVE已被拒绝或撤回</description>
+</item>
+<item>
+<title>（CVE-2026-71515）该CVE已被CVE编号机构拒绝或撤回</title>
+<link>https://vip.tophant.com/detail/2138396248057712640</link>
+<guid isPermaLink="false">1d47beaf4cf33d12ba57212125b5c4e0</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:55 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 未知
+（CVE-2026-71515）该CVE已被CVE编号机构拒绝或撤回</description>
+</item>
+<item>
+<title>CVE-2026-162202 · A security flaw has been discovered in vgmstream r2117/r2168. Impacted is the function init_vgmstream_caf of the file src/meta/caf.c of the component Caf Metada</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162202</link>
+<guid isPermaLink="false">a89bc80c9e4964f261e8f6fa8415b94d</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:54 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A security flaw has been discovered in vgmstream r2117/r2168. Impacted is the function init_vgmstream_caf of the file src/meta/caf.c of the component Caf Metadata Parser. The manipulation results in infinite loop. The attack may be launched remotely. The exploit has been released to the public and may be used for attacks. The reported GitHub issue was closed with the reason "completed". However, it was not possible to determine the PR or commit which could have fixed this issue.</description>
+</item>
+<item>
+<title>（CVE-2026-162202）vgmstream CAF元数据解析器init_vgmstream_caf函数无限循环漏洞</title>
+<link>https://vip.tophant.com/detail/2138396247847997441</link>
+<guid isPermaLink="false">48d21933c51a59d62ca024ea82185ffe</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:54 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162202）vgmstream CAF元数据解析器init_vgmstream_caf函数无限循环漏洞
+拒绝服务</description>
+</item>
+<item>
+<title>（CVE-2026-162203）vgmstream CRID元数据解析器get_sfa_header_offset函数无限循环漏洞</title>
+<link>https://vip.tophant.com/detail/2138396247843803136</link>
+<guid isPermaLink="false">3c83a97c6c0160eff87432d8889a32cf</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:54 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162203）vgmstream CRID元数据解析器get_sfa_header_offset函数无限循环漏洞
+拒绝服务</description>
+</item>
+<item>
+<title>CVE-2026-162203 · A weakness has been identified in vgmstream r2117/r2168. The affected element is the function get_sfa_header_offset of the file src/meta/crid.c of the component</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162203</link>
+<guid isPermaLink="false">146168ed38989136f213768e08629658</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:54 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A weakness has been identified in vgmstream r2117/r2168. The affected element is the function get_sfa_header_offset of the file src/meta/crid.c of the component CRID Metadata Parser. This manipulation causes infinite loop. Remote exploitation of the attack is possible. The exploit has been made available to the public and could be used for attacks. The reported GitHub issue was closed with the reason "completed". However, it was not possible to determine the PR or commit which could have fixed this issue.</description>
+</item>
+<item>
+<title>（CVE-2026-162201）vgmstream Wwise Vorbis解析器ww2ogg_generate_vorbis_setup函数无限循环漏洞</title>
+<link>https://vip.tophant.com/detail/2138396247847997442</link>
+<guid isPermaLink="false">fbcf72248cdf4099606a649f37fb1b63</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:53 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162201）vgmstream Wwise Vorbis解析器ww2ogg_generate_vorbis_setup函数无限循环漏洞
+拒绝服务</description>
+</item>
+<item>
+<title>CVE-2026-162200 · A vulnerability was determined in vgmstream r2117/r2168. This vulnerability affects the function ww2ogg_codebook_library_rebuild of the file src/coding/vorbis_c</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162200</link>
+<guid isPermaLink="false">d5bbdd39da8d5be6d5ec29ec46393943</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:53 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A vulnerability was determined in vgmstream r2117/r2168. This vulnerability affects the function ww2ogg_codebook_library_rebuild of the file src/coding/vorbis_custom_utils_wwise.c of the component Wwise Vorbis Decoder. Executing a manipulation can lead to infinite loop. The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized. The reported GitHub issue was closed with the reason "completed". However, it was not possible to determine the PR or commit which could have fixed this issue.</description>
+</item>
+<item>
+<title>（CVE-2026-162200）vgmstream Wwise Vorbis解码器ww2ogg_codebook_library_rebuild函数无限循环漏洞</title>
+<link>https://vip.tophant.com/detail/2138396247847997443</link>
+<guid isPermaLink="false">d3f1b65bcfcf384a41dc6720778d1b79</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:53 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162200）vgmstream Wwise Vorbis解码器ww2ogg_codebook_library_rebuild函数无限循环漏洞
+拒绝服务</description>
+</item>
+<item>
+<title>CVE-2026-162201 · A vulnerability was identified in vgmstream r2117/r2168. This issue affects the function ww2ogg_generate_vorbis_setup of the file src/coding/vorbis_custom_utils</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162201</link>
+<guid isPermaLink="false">732788589e26de9ff5a1b1c9491c19df</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:53 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A vulnerability was identified in vgmstream r2117/r2168. This issue affects the function ww2ogg_generate_vorbis_setup of the file src/coding/vorbis_custom_utils_wwise.c of the component Wwise Vorbis Parser. The manipulation leads to infinite loop. The attack may be initiated remotely. The exploit is publicly available and might be used. The reported GitHub issue was closed with the reason "completed". However, it was not possible to determine the PR or commit which could have fixed this issue.</description>
+</item>
+<item>
+<title>（CVE-2026-162113）Red Hat Quay 镜像安全扫描功能中的服务器端请求伪造漏洞</title>
+<link>https://vip.tophant.com/detail/2138396247847997440</link>
+<guid isPermaLink="false">5e0da0249b9b412da5753f11e339d3d7</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:53 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162113）Red Hat Quay 镜像安全扫描功能中的服务器端请求伪造漏洞
+服务器端请求伪造</description>
+</item>
+<item>
+<title>CVE-2026-162113 · A flaw was found in Red Hat Quay when image security scanning is enabled. An authenticated attacker with image push privileges can supply malicious remote layer</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162113</link>
+<guid isPermaLink="false">5237eafcfa1b244d8205e6a7eb893dad</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:53 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A flaw was found in Red Hat Quay when image security scanning is enabled. An authenticated attacker with image push privileges can supply malicious remote layer references to trigger Server-Side Request Forgery (SSRF). This issue allows the backend scanner to issue unauthorized network requests to arbitrary destinations, potentially exposing internal systems and cloud environment metadata.</description>
+</item>
+<item>
+<title>（CVE-2026-156608）Amazon Q Business 浏览器扩展通信端点验证不当导致会话凭据泄露</title>
+<link>https://vip.tophant.com/detail/2138396290403405825</link>
+<guid isPermaLink="false">b9f4463ba04eb6d2df7894fbc890c96c</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:49 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-156608）Amazon Q Business 浏览器扩展通信端点验证不当导致会话凭据泄露
+通信通道来源验证不当</description>
+</item>
+<item>
+<title>CVE-2026-151871 · Missing authorization in the kernel-internal supervisor call handling in the Arm Cortex-R82 (Armv8-R AArch64) MPU port in FreeRTOS-Kernel V11.3.0 through V11.3.</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-151871</link>
+<guid isPermaLink="false">9d9f442645fe3b4f3c9b03f09bc37a1f</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:49 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Missing authorization in the kernel-internal supervisor call handling in the Arm Cortex-R82 (Armv8-R AArch64) MPU port in FreeRTOS-Kernel V11.3.0 through V11.3.3 might allow an unprivileged task on MPU-enabled builds to overwrite privileged kernel memory outside its assigned regions via a supervisor call reserved for kernel use.
+
+
+
+To remediate this issue, users should upgrade to FreeRTOS-Kernel V11.3.4 or later.</description>
+</item>
+<item>
+<title>CVE-2026-156608 · Improper verification of a communication endpoint in the web experience auto-discovery feature in the Amazon Q Business browser extension for Chrome and Firefox</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-156608</link>
+<guid isPermaLink="false">0c2a61ae5bd9f7b3ac87aeec3c1f5a1f</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:49 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Improper verification of a communication endpoint in the web experience auto-discovery feature in the Amazon Q Business browser extension for Chrome and Firefox before 1.0.2003.0 might allow a remote unauthenticated actor to obtain the credentials issued for a user's Amazon Q Business session and access the data that user is entitled to via a crafted web page that the extension presents as a trusted web experience.
+
+
+
+To remediate this issue, users should upgrade to version 1.0.2003.0 or later. Users who signed in through a suggested web experience on an affected version should also reset the web experience URL stored in the extension, because upgrading does not clear a previously stored URL.</description>
+</item>
+<item>
+<title>（CVE-2026-151871）FreeRTOS-Kernel Arm Cortex-R82 MPU端口内核内部超级调用处理缺失授权导致非特权任务可覆盖特权内核内存漏洞</title>
+<link>https://vip.tophant.com/detail/2138396248376479745</link>
+<guid isPermaLink="false">0b01d7bbfadecdcd73d94a620e96002f</guid>
+<pubDate>Wed, 30 Dec 2026 20:19:49 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-151871）FreeRTOS-Kernel Arm Cortex-R82 MPU端口内核内部超级调用处理缺失授权导致非特权任务可覆盖特权内核内存漏洞
+越界写入</description>
+</item>
+<item>
+<title>Cybersecurity firms are turning away new clients as surge in AI-powered cyberattacks pushes them to capacity</title>
+<link>https://www.techradar.com/pro/security/cybersecurity-firms-are-turning-away-new-clients-as-surge-in-ai-powered-cyberattacks-pushes-them-to-capacity</link>
+<guid isPermaLink="false">06505b203eaa988bc0ae91446f280907</guid>
+<pubDate>Wed, 30 Dec 2026 20:05:00 GMT</pubDate>
+<category>安全资讯</category>
+<category>TechRadar 安全</category>
+<description>TechRadar 安全 · 安全资讯 · 未知
+Some clients who already pay for help may be waiting too, though providers say they are keeping their promises</description>
+</item>
 <item>
 <title>Ransomware Group rhysida Hits: Waller County Sheriff Office</title>
 <link>https://www.hookphish.com/blog/ransomware-group-rhysida-hits-waller-county-sheriff-office/</link>
@@ -19,1033 +1012,67 @@ Summary In the latest cybersecurity news, Waller County Sheriff Office — an or
 The post Ransomware Group rhysida Hits: Waller County Sheriff Office appeared first on HookPhis</description>
 </item>
 <item>
-<title>CVE-2026-82030 · Invoice Ninja through 5.14.3 contains a two-factor authentication bypass vulnerability in the OAuth login endpoint POST /api/v1/oauth_login. The password login</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-82030</link>
-<guid isPermaLink="false">a01a9e63ab570c9cf160f396f2391369</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:44 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-Invoice Ninja through 5.14.3 contains a two-factor authentication bypass vulnerability in the OAuth login endpoint POST /api/v1/oauth_login. The password login calls verifyTwoFactor() before returning an API token, but the Google, Microsoft, and Apple sign-in paths in existingOauthUser(), handleGoogleOauth(), and loginOrCreateFromSocialite() log the user in and return an API token without checking whether the account has two-factor authentication enabled. Attackers who obtain a valid sign-in token for the victim's linked Google, Microsoft, or Apple identity can log in without the one-time password and gain full access to the victim's Invoice Ninja account.</description>
-</item>
-<item>
-<title>CVE-2026-82031 · Froiden SocietyPro SaaS through 1.0.75 contains an insecure direct object reference (IDOR) vulnerability in the utility bill print endpoint /utilityBills/print/</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-82031</link>
-<guid isPermaLink="false">752927374a436930642bb7fd5455f081</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:44 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Froiden SocietyPro SaaS through 1.0.75 contains an insecure direct object reference (IDOR) vulnerability in the utility bill print endpoint /utilityBills/print/{id} that allows authenticated tenants to view utility bills belonging to other apartments. The endpoint looks up the bill by its sequential numeric identifier without checking that it belongs to an apartment assigned to the requesting user, so a tenant can change the identifier in the URL to read other residents' bills, including the bill amount and date.</description>
-</item>
-<item>
-<title>CVE-2026-162648 · eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6,</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162648</link>
-<guid isPermaLink="false">81b7cf92d76b31c6cba6a18ec94ac4e2</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:41 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, a remote unauthenticated client can open many idle connections to a plain TCP listener, consuming one thread and file descriptor per connection without a pending-connection cap or effective idle cleanup. The resources remain pinned and escalating connections can cause an unhandled thread-creation exception that terminates the participant. This issue is mitigated in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3 when TLS client certificate verification is enabled as documented.</description>
-</item>
-<item>
-<title>CVE-2026-162647 · eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6,</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162647</link>
-<guid isPermaLink="false">1a1d9f8c1adc30aaf5fc3f3896b3f375</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:41 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, a remote unauthenticated client connected to a plain Fast DDS TCP listener can submit an RTCP BIND request naming another peer's transport locator. The listener trusts the requested locator without comparing it to the actual TCP endpoint, so the attacker can claim the locator first and keep the legitimate peer rejected. This issue is mitigated in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3 when TLS client certificate verification is enabled as documented.</description>
-</item>
-<item>
-<title>CVE-2026-162646 · eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). From 3.6.0 until 3.6.3, the whol</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162646</link>
-<guid isPermaLink="false">b5f61c337efaa06666c73037563fd413</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:40 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). From 3.6.0 until 3.6.3, the whole-message SRTPS decode path deserializes SecureDataHeader.transform_identifier but selects the first stored participant key material without verifying that the received transformation_kind and transformation_key_id match that material. A remote sender can therefore cause protected user data with invalid or nonexistent transform metadata to be accepted and delivered, violating data authenticity. This issue is fixed in version 3.6.3.</description>
-</item>
-<item>
-<title>CVE-2026-162638 · eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6,</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162638</link>
-<guid isPermaLink="false">a16f710cefb3ed7148720c6eaebf8895</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:40 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, the AES-GCM-GMAC protected-submessage lookup path can iterate the participant Readers or Writers vector while the same process concurrently registers a secured local endpoint and reallocates that vector. The lookup path does not hold the participant mutex used by the registration path, so it can dereference invalidated shared-pointer slots and trigger heap use-after-free, memory corruption, or a process crash. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.</description>
-</item>
-<item>
-<title>CVE-2026-162644 · eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6,</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162644</link>
-<guid isPermaLink="false">a0ab4b438e5f0f217f3994404b4bbb6f</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:40 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, an unauthenticated sender can provide a one-to-three-byte DATA_FRAG single-fragment sample. CacheChange_t::calculate_required_fragmented_payload_size allocates only the payload length, while setFragmentSize unconditionally writes a four-byte fragment index into that buffer, causing an out-of-bounds heap write and possible process termination. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.</description>
-</item>
-<item>
-<title>CVE-2026-162645 · eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6,</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162645</link>
-<guid isPermaLink="false">629c3f707b7b9cd8d8519b287f3daf6d</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:40 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, a matched DDS-Security peer can supply a near-maximum SecureDataBody protected_len value. AESGCMGMAC_Transform::deserialize_SecureDataBody uses overflow-prone output-size arithmetic and does not validate the length against remaining input, allowing the check to be bypassed before pre-tag verification and causing EVP_DecryptUpdate to read and write beyond the buffers. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.</description>
-</item>
-<item>
-<title>CVE-2026-162629 · eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6,</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162629</link>
-<guid isPermaLink="false">97978e537d07dce28ae02e49d0bc6f81</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:39 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, a remote sender can deliver RTPS DATA to a StatelessReader using EXCLUSIVE_OWNERSHIP_QOS with an unmatched writer GUID that is absent from matched_writers_. StatelessReader::change_received continues into the exclusive-ownership path and asserts that the writer iterator is valid, causing the participant to abort. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.</description>
-</item>
-<item>
-<title>CVE-2026-162631 · eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6,</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162631</link>
-<guid isPermaLink="false">14f6e3b0a9ffbec1c6ee0adc61bd6a54</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:39 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, a remote unauthenticated sender can include a malformed EDS_* static endpoint property in an SPDP DATA(p) participant announcement when Static Endpoint Discovery is enabled. EDPStaticProperty::fromProperty parses an unbounded number of dot-separated integer segments into a four-byte entity ID, and an unsigned index underflow permits attacker-controlled writes beyond that stack buffer, causing a crash and potentially code execution. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.</description>
-</item>
-<item>
-<title>CVE-2026-162630 · eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6,</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162630</link>
-<guid isPermaLink="false">1328d5bb9aa33f86dde16111259fc202</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:39 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, an unauthenticated sender can use consecutive DATA_FRAG messages to make StatelessReader reuse a pending change buffer that is large enough for the sample but too small for the new fragmentation bookkeeping. The reuse path bypasses the validation added for CVE-2025-62799, and setFragmentSize can write beyond the reused heap buffer, causing memory corruption and process termination. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.</description>
-</item>
-<item>
-<title>CVE-2026-162621 · CubeCart is an ecommerce software solution. Prior to 6.8.5, admin/sources/orders.index.inc.php allows an authenticated administrator with only CC_PERM_READ for</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162621</link>
-<guid isPermaLink="false">d55ab3febc093c3d756026663527cd19</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:38 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-CubeCart is an ecommerce software solution. Prior to 6.8.5, admin/sources/orders.index.inc.php allows an authenticated administrator with only CC_PERM_READ for orders to reach the bulk multi-action delete and month_purge paths without the CC_PERM_DELETE check enforced by single-order deletion. Both paths invoke Order::deleteOrder(), allowing the account to permanently remove order summary, inventory, download, tax, note, and history records despite lacking delete permission. This issue is fixed in version 6.8.5.</description>
-</item>
-<item>
-<title>CVE-2026-162622 · eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6,</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162622</link>
-<guid isPermaLink="false">05d8ccae54206afe9648b4d399a0eba4</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:38 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, a remote unauthenticated peer can send a DATA_FRAG submessage with fragmentSize set to zero, causing the reader to mark a recycled TopicPayloadPool entry as fully assembled without copying payload bytes. The reader can then deliver stale data left in that pool entry as a valid application sample, resulting in limited disclosure and modification of delivered data. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.</description>
-</item>
-<item>
-<title>CVE-2026-162296 · Kamal Proxy is a lightweight proxy server for Kamal. From 0.9.0 until 0.10.1, hosts configured with --path-prefix or Kamal proxy.path_prefix route requests usin</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162296</link>
-<guid isPermaLink="false">1c2e5910f43f1b93d2383f4eddfc0e4c</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:25 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Kamal Proxy is a lightweight proxy server for Kamal. From 0.9.0 until 0.10.1, hosts configured with --path-prefix or Kamal proxy.path_prefix route requests using the client-supplied path without first applying the normalization that an upstream server may apply. Empty or dot segments can therefore select a broader service than the normalized path belongs to, bypassing service segmentation, virtual patching, rate limiting, WAF rules, or audit controls when that broader service still exposes the carved-out path. When the default --strip-path-prefix behavior is enabled, encoded separators after the prefix can also be decoded before forwarding and become traversal segments for an upstream that does not reject or normalize them. Hosts routed only by host name are not affected. This issue is fixed in version 0.10.1.</description>
-</item>
-<item>
-<title>CVE-2026-162192 · A weakness has been identified in Tenda AC6 15.03.05.19/15.03.05.20. This affects the function GetUrlValue in the library /lib/libCfm.so. Executing a manipulati</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162192</link>
-<guid isPermaLink="false">f41a4d4c2e443f809ea0ed800080535c</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:24 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-A weakness has been identified in Tenda AC6 15.03.05.19/15.03.05.20. This affects the function GetUrlValue in the library /lib/libCfm.so. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been made available to the public and could be used for attacks.</description>
-</item>
-<item>
-<title>CVE-2026-162194 · A security vulnerability has been detected in furier websync up to 1.0.4. This impacts the function _sshCopyId in the library lib/ssh-copy-id.js of the componen</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162194</link>
-<guid isPermaLink="false">efa35838c2b5328d09c80a7c3593ebb0</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:24 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-A security vulnerability has been detected in furier websync up to 1.0.4. This impacts the function _sshCopyId in the library lib/ssh-copy-id.js of the component Socket.IO Sshcopyid Event Handler. The manipulation of the argument password/port/username/host leads to os command injection. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the maintainer.</description>
-</item>
-<item>
-<title>CVE-2026-162191 · A security flaw has been discovered in Angular2Guy AngularAndSpring up to 07a140bf350820164e117b3302763dd771eeb311. The impacted element is an unknown function</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162191</link>
-<guid isPermaLink="false">80d4a27be68d38445815df92c707aa3b</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:24 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-A security flaw has been discovered in Angular2Guy AngularAndSpring up to 07a140bf350820164e117b3302763dd771eeb311. The impacted element is an unknown function of the file backend/src/main/resources/application.properties of the component JWT Authentication. Performing a manipulation results in use of hard-coded cryptographic key . Remote exploitation of the attack is possible. The exploit has been released to the public and may be used for attacks. This product follows a rolling release approach for continuous delivery, so version details for affected or updated releases are not provided. The vendor explains: "This is an example application that should be cloned and be ready to run. If anybody deploys it without changing the secrets on the internet. It is not secure."</description>
-</item>
-<item>
-<title>CVE-2026-160799 · Krayin CRM before 2.2.9 contains a password reset poisoning vulnerability in the admin forgot-password flow that allows unauthenticated attackers to take over a</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160799</link>
-<guid isPermaLink="false">925c58668a8a90924c389e32842c060d</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:23 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Krayin CRM before 2.2.9 contains a password reset poisoning vulnerability in the admin forgot-password flow that allows unauthenticated attackers to take over administrator accounts. The password reset email builds its reset link with route(), which takes the host from the client-supplied Host header of the POST /admin/forget-password request, and the application does not pin or validate the host. An attacker can request a reset for a known admin email address with a forged Host header so the victim receives a genuine reset email whose link points to an attacker-controlled host and carries a valid reset token; when the victim opens the link, the attacker obtains the token and can use it on the real site to set a new password.</description>
-</item>
-<item>
-<title>CVE-2026-162190 · A vulnerability was detected in letta-ai letta-code up to 0.34.129. Affected by this issue is the function validateMemoryFileFrontmatter of the file src/memory-</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162190</link>
-<guid isPermaLink="false">12f1cfcd2726f1539e1a3fd19d2bb813</guid>
-<pubDate>Wed, 30 Dec 2026 18:19:23 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-A vulnerability was detected in letta-ai letta-code up to 0.34.129. Affected by this issue is the function validateMemoryFileFrontmatter of the file src/memory-frontmatter.ts of the component Memory Subsystem. Performing a manipulation results in improper input validation. It is possible to initiate the attack remotely. The exploit is now public and may be used. The existence of this vulnerability is still disputed at present. The project explains: "Letta Code is a local agent harness that runs shell commands and edits files with the host user's privileges. Permission modes, tool approval prompts, shell/memory-directory allowlists, and memory pre-commit/frontmatter hooks are explicitly documented as best-effort user conveniences to reduce accidental actions, not security boundaries; operators who require hard isolation are directed to run Letta Code inside an external VM or container."</description>
-</item>
-<item>
-<title>（CVE-2026-72000）Robustel M1200 固件 5.3.7 之前版本 /ajax/unblock_one_login 处理器存在 OS 命令注入漏洞，可导致以 root 权限创建或截断任意文件</title>
-<link>https://vip.tophant.com/detail/2138335982683033600</link>
-<guid isPermaLink="false">8448aefa0611526eb29149e2ddb22aad</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:21 GMT</pubDate>
+<title>（CVE-2026-162676）hostapd 快速BSS切换启用时 send_assoc_resp 堆缓冲区溢出漏洞</title>
+<link>https://vip.tophant.com/detail/2138366157525225472</link>
+<guid isPermaLink="false">8892f0fc2fa8ae674900b5083db89023</guid>
+<pubDate>Wed, 30 Dec 2026 19:18:58 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
 <description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-72000）Robustel M1200 固件 5.3.7 之前版本 /ajax/unblock_one_login 处理器存在 OS 命令注入漏洞，可导致以 root 权限创建或截断任意文件
-操作系统命令注入</description>
+（CVE-2026-162676）hostapd 快速BSS切换启用时 send_assoc_resp 堆缓冲区溢出漏洞
+堆溢出</description>
 </item>
 <item>
-<title>CVE-2026-72000 · Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /ajax/unblock_one_login handler that allows authenticated administrat</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-72000</link>
-<guid isPermaLink="false">7586487b52d3e212440787d676adf5c7</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:21 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /ajax/unblock_one_login handler that allows authenticated administrators to create or truncate arbitrary files as root. The c_webs_unblock_one_login function in roscgi.so inserts the file_name parameter into an unquoted iptables command executed through system(), and its shell metacharacter blacklist omits the &lt; and &gt; characters. Attackers can supply a file_name value containing output redirection to create or truncate any root-writable file on the device.</description>
-</item>
-<item>
-<title>CVE-2026-71997 · Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in custom firewall rule handling that allows authenticated administrators to</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-71997</link>
-<guid isPermaLink="false">fcd2a1a2d6687122b1e0c1882feb29a1</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:20 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in custom firewall rule handling that allows authenticated administrators to create or truncate arbitrary files as root. Custom IPv4 and IPv6 firewall rules saved through /ajax/webs_uci_set/ are checked against shell metacharacter blacklists that omit the &lt; and &gt; characters, and are later inserted into an iptables or ip6tables command executed through system() when the firewall configuration is applied. Attackers can store a rule containing output redirection to create or truncate any root-writable file on the device.</description>
-</item>
-<item>
-<title>CVE-2026-71999 · Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /weblogin endpoint that allows unauthenticated remote attackers to ex</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-71999</link>
-<guid isPermaLink="false">d07f086beb5c9934937f40ad298213c1</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:20 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /weblogin endpoint that allows unauthenticated remote attackers to execute arbitrary commands as root. When username validation or authentication fails, weblogin.lua concatenates the original, unvalidated username parameter into a double-quoted argument of a /usr/bin/black_box command run through os.execute, where shell command substitution remains active. Attackers can send a login request with a username containing $(...) command substitution to execute commands in the root nginx process.</description>
-</item>
-<item>
-<title>（CVE-2026-71999）Robustel M1200 固件 5.3.7 之前版本 weblogin 端点未认证操作系统命令注入漏洞</title>
-<link>https://vip.tophant.com/detail/2138335989351976960</link>
-<guid isPermaLink="false">c557d79e538bc87aa4059f38e5dde208</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:20 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-（CVE-2026-71999）Robustel M1200 固件 5.3.7 之前版本 weblogin 端点未认证操作系统命令注入漏洞
-操作系统命令注入</description>
-</item>
-<item>
-<title>（CVE-2026-71998）Robustel M1200 固件 /ajax/get_call_records 处理器栈缓冲区溢出导致拒绝服务漏洞</title>
-<link>https://vip.tophant.com/detail/2138335987393236992</link>
-<guid isPermaLink="false">7aa2ab2d49b9ff4da7949cd10d72643f</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:20 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-71998）Robustel M1200 固件 /ajax/get_call_records 处理器栈缓冲区溢出导致拒绝服务漏洞
-栈溢出</description>
-</item>
-<item>
-<title>CVE-2026-71998 · Robustel M1200 firmware before 5.3.7 contains a stack-based buffer overflow vulnerability in the /ajax/get_call_records handler that allows authenticated attack</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-71998</link>
-<guid isPermaLink="false">1fae5a8aab25224712494057b720149b</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:20 GMT</pubDate>
+<title>CVE-2026-162676 · hostapd through 2.12.2 with Fast BSS Transition enabled contains a heap-based buffer overflow in send_assoc_resp() that allows authenticated stations to write p</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162676</link>
+<guid isPermaLink="false">6156956bb69df2d67da4ac72fa4196b4</guid>
+<pubDate>Wed, 30 Dec 2026 19:18:58 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
 <description>NVD · 漏洞库 · 中危
-Robustel M1200 firmware before 5.3.7 contains a stack-based buffer overflow vulnerability in the /ajax/get_call_records handler that allows authenticated attackers to cause a denial of service. The c_web_get_call_records function in roscgi.so copies the filter_msg parameter into a 680-byte stack buffer with unbounded strcat calls, and its length check rejects long values only when they also match a shell injection blacklist. Attackers can send a long alphanumeric filter_msg value to overflow the buffer, corrupt the stack, and crash the nginx worker, and can repeat the request to keep the web interface unavailable.</description>
+hostapd through 2.12.2 with Fast BSS Transition enabled contains a heap-based buffer overflow in send_assoc_resp() that allows authenticated stations to write past the (Re)Association Response buffer. Stations holding a valid FT key can send a Reassociation Request with many RIC resource requests, causing unchecked HT, VHT, HE, WMM and other elements to corrupt heap memory and crash hostapd.</description>
 </item>
 <item>
-<title>（CVE-2026-71997）Robustel M1200固件自定义防火墙规则处理中的操作系统命令注入漏洞</title>
-<link>https://vip.tophant.com/detail/2138335987414208512</link>
-<guid isPermaLink="false">095144089c8a3206872d7803a2606ca1</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:20 GMT</pubDate>
+<title>（CVE-2026-162728）eProsima Fast DDS PKI-DH握手未正确处理空Subject证书导致未捕获异常和参与者终止漏洞</title>
+<link>https://vip.tophant.com/detail/2138366073874026496</link>
+<guid isPermaLink="false">5de996c627e6d5c404007c766f4305d2</guid>
+<pubDate>Wed, 30 Dec 2026 19:18:58 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-162728）eProsima Fast DDS PKI-DH握手未正确处理空Subject证书导致未捕获异常和参与者终止漏洞
+未捕获异常</description>
+</item>
+<item>
+<title>CVE-2026-162728 · eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6,</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162728</link>
+<guid isPermaLink="false">3bd0c1147dc66215558be9444939a249</guid>
+<pubDate>Wed, 30 Dec 2026 19:18:58 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, an unauthenticated peer can present a certificate with an empty Subject during the first DDS:Auth:PKI-DH handshake message. PKIDH::begin_handshake_reply does not check the BIO_read error return from reading the certificate Subject before using the returned length to construct a string, which raises an uncaught exception and terminates the participant. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.</description>
+</item>
+<item>
+<title>（CVE-2026-162675）wpa_supplicant P2P2 配对支持类型混淆漏洞可致拒绝服务</title>
+<link>https://vip.tophant.com/detail/2138366240756994048</link>
+<guid isPermaLink="false">b15dbf347d692f4b641143eed57f1d58</guid>
+<pubDate>Wed, 30 Dec 2026 19:18:56 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
 <description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-71997）Robustel M1200固件自定义防火墙规则处理中的操作系统命令注入漏洞
-操作系统命令注入</description>
+（CVE-2026-162675）wpa_supplicant P2P2 配对支持类型混淆漏洞可致拒绝服务
+类型混乱</description>
 </item>
 <item>
-<title>（CVE-2026-162594）All-in-One Video Gallery 基础跨站脚本（XSS）代码注入漏洞</title>
-<link>https://vip.tophant.com/detail/2138335896615915520</link>
-<guid isPermaLink="false">b7655b1f6d801bb08c587561aa4d3ba8</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:18 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-162594）All-in-One Video Gallery 基础跨站脚本（XSS）代码注入漏洞
-基础跨站脚本</description>
-</item>
-<item>
-<title>CVE-2026-162594 · Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Plugins360 Labs All-in-One Video Gallery all-in-one-video-gallery</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162594</link>
-<guid isPermaLink="false">92bea6060f1dc6da107a55decafbf4b2</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:18 GMT</pubDate>
+<title>CVE-2026-162675 · wpa_supplicant 2.12 through 2.12.2 built with P2P2 pairing support contains a type confusion vulnerability in p2p_pasn_handle_action_wrapper() and p2p_handle_pa</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162675</link>
+<guid isPermaLink="false">6a851f1bf1f420b5ef644df94962b737</guid>
+<pubDate>Wed, 30 Dec 2026 19:18:56 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
 <description>NVD · 漏洞库 · 中危
-Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Plugins360 Labs All-in-One Video Gallery all-in-one-video-gallery allows Code Injection.This issue affects All-in-One Video Gallery: from n/a before 5.5.0.</description>
-</item>
-<item>
-<title>（CVE-2026-162596）Plugins360 Labs All-in-One Video Gallery 基础跨站脚本（XSS）漏洞</title>
-<link>https://vip.tophant.com/detail/2138335906518667264</link>
-<guid isPermaLink="false">8d571f399d9e47f93e0b8135eb0fa3f0</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:18 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-162596）Plugins360 Labs All-in-One Video Gallery 基础跨站脚本（XSS）漏洞
-基础跨站脚本</description>
-</item>
-<item>
-<title>CVE-2026-162596 · Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Plugins360 Labs All-in-One Video Gallery all-in-one-video-gallery</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162596</link>
-<guid isPermaLink="false">4a91e371963b5549ffc45478efb9b555</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:18 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Plugins360 Labs All-in-One Video Gallery all-in-one-video-gallery allows Code Injection.This issue affects All-in-One Video Gallery: from n/a before 5.5.0.</description>
-</item>
-<item>
-<title>CVE-2026-162345 · A flaw was found in rsyslog modules that share a rate limiter across threads without adequate locking (imhttp input; omhttp and omelasticsearch outputs when fai</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162345</link>
-<guid isPermaLink="false">e67e692bdcd4ce43f5d890bd6dc9c703</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:15 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-A flaw was found in rsyslog modules that share a rate limiter across threads without adequate locking (imhttp input; omhttp and omelasticsearch outputs when failing messages into a retry ruleset). With RepeatedMsgReduction enabled, concurrent use can race on freed memory and crash rsyslogd (denial of service). All three modules are optional and not loaded by default.</description>
-</item>
-<item>
-<title>CVE-2026-162295 · Kamal Proxy is a lightweight proxy server for Kamal. Prior to 0.10.2, the public HTTP listener, HTTPS listener, and optional metrics listener do not set client</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162295</link>
-<guid isPermaLink="false">bce21a9230b08ac2e66192c5ef787a57</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:15 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Kamal Proxy is a lightweight proxy server for Kamal. Prior to 0.10.2, the public HTTP listener, HTTPS listener, and optional metrics listener do not set client connection timeouts. An unauthenticated remote client can indefinitely retain connections by stalling request headers, a TLS handshake, or a request body, or by leaving keep-alive connections idle. Accumulated stalled connections can exhaust memory and file descriptors, making the proxy and every application behind it unavailable. This issue is fixed in version 0.10.2.</description>
-</item>
-<item>
-<title>（CVE-2026-162345）rsyslog多个可选模块速率限制器缺乏充分锁保护导致并发释放后使用和拒绝服务漏洞</title>
-<link>https://vip.tophant.com/detail/2138335899887472640</link>
-<guid isPermaLink="false">b13c82b596fa2d5e22a2591075756277</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:15 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-162345）rsyslog多个可选模块速率限制器缺乏充分锁保护导致并发释放后使用和拒绝服务漏洞
-条件竞争</description>
-</item>
-<item>
-<title>（CVE-2026-162346）rsyslog限速路径解析失败导致内存泄漏拒绝服务漏洞</title>
-<link>https://vip.tophant.com/detail/2138335902953508864</link>
-<guid isPermaLink="false">a2dd99e82ee693497595c8485b4a6467</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:15 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-162346）rsyslog限速路径解析失败导致内存泄漏拒绝服务漏洞
-内存泄漏</description>
-</item>
-<item>
-<title>CVE-2026-162346 · A flaw was found in rsyslog’s rate-limiting path. If a message failed to parse before the rate-limit decision, rsyslog could drop the message without freeing it</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162346</link>
-<guid isPermaLink="false">65265875312927f00dfd681c0d955a6b</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:15 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-A flaw was found in rsyslog’s rate-limiting path. If a message failed to parse before the rate-limit decision, rsyslog could drop the message without freeing its memory. Repeated unparsable input can grow rsyslogd memory until the process is killed or the host is memory-stressed. Network exposure typically requires a reachable input (imudp/imtcp/imptcp/imrelp) with rate limiting together with RepeatedMsgReduction (or a severity-threshold rate limit). Upstream also notes a default local imuxsock exposure starting in 8.2612.0.</description>
-</item>
-<item>
-<title>（CVE-2026-162295）Kamal Proxy 未设置客户端连接超时导致拒绝服务漏洞</title>
-<link>https://vip.tophant.com/detail/2138335899774226432</link>
-<guid isPermaLink="false">62ae8156b643dd082eefdbe61a446cf7</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:15 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-162295）Kamal Proxy 未设置客户端连接超时导致拒绝服务漏洞
-资源管理不当导致资源耗尽</description>
-</item>
-<item>
-<title>（CVE-2026-162187）letta-code 权限检查组件 normalizeScopePath 函数文件包含漏洞</title>
-<link>https://vip.tophant.com/detail/2138335895894495232</link>
-<guid isPermaLink="false">c83277e1760d671e1df1badb3cece5e6</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:14 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-162187）letta-code 权限检查组件 normalizeScopePath 函数文件包含漏洞
-文件包含</description>
-</item>
-<item>
-<title>CVE-2026-162189 · A security vulnerability has been detected in letta-ai letta-code up to 0.34.129. Affected by this vulnerability is the function isOwnMemoryWrite of the file sr</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162189</link>
-<guid isPermaLink="false">ae40a08c94e065ae69a293c946735734</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:14 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-A security vulnerability has been detected in letta-ai letta-code up to 0.34.129. Affected by this vulnerability is the function isOwnMemoryWrite of the file src/permissions/memory-write-allowance.ts of the component Memory Subsystem. Such manipulation leads to protection mechanism failure. The attack may be performed from remote. The exploit has been disclosed publicly and may be used. The actual existence of this vulnerability is currently in question. The project explains: "Letta Code is a local agent harness that runs shell commands and edits files with the host user's privileges. Permission modes, tool approval prompts, shell/memory-directory allowlists, and memory pre-commit/frontmatter hooks are explicitly documented as best-effort user conveniences to reduce accidental actions, not security boundaries; operators who require hard isolation are directed to run Letta Code inside an external VM or container."</description>
-</item>
-<item>
-<title>（CVE-2026-162189）Letta Code 内存写入权限校验不当导致保护机制失效</title>
-<link>https://vip.tophant.com/detail/2138335906040516608</link>
-<guid isPermaLink="false">70e17b2f0299a19f2e3c76a3627a6134</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:14 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-162189）Letta Code 内存写入权限校验不当导致保护机制失效
-保护机制故障</description>
-</item>
-<item>
-<title>CVE-2026-162187 · A weakness has been identified in letta-ai letta-code up to 0.34.124. Affected is the function normalizeScopePath of the file src/permissions/read-only-shell.ts</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162187</link>
-<guid isPermaLink="false">40f4aff2e5071aaa5a25d80ea059faeb</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:14 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-A weakness has been identified in letta-ai letta-code up to 0.34.124. Affected is the function normalizeScopePath of the file src/permissions/read-only-shell.ts of the component Permission Checker. This manipulation causes file inclusion. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for attacks. It is still unclear if this vulnerability genuinely exists. The project explains: "Letta Code is a local agent harness that runs shell commands and edits files with the host user's privileges. Permission modes, tool approval prompts, shell/memory-directory allowlists, and memory pre-commit/frontmatter hooks are explicitly documented as best-effort user conveniences to reduce accidental actions, not security boundaries; operators who require hard isolation are directed to run Letta Code inside an external VM or container."</description>
-</item>
-<item>
-<title>CVE-2026-162184 · A vulnerability was identified in Tencent WeKnora up to 0.9.1. This affects the function ValidateAndSecureSQL of the file internal/utils/inject.go of the compon</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162184</link>
-<guid isPermaLink="false">d68c6687aa90dc1e4c63c39aaf826642</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:13 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-A vulnerability was identified in Tencent WeKnora up to 0.9.1. This affects the function ValidateAndSecureSQL of the file internal/utils/inject.go of the component Database Query Agent Tool. The manipulation leads to sql injection. Remote exploitation of the attack is possible. Upgrading to version 0.9.3 mitigates this issue. The identifier of the patch is 601d1d150efa4b0a440333d6be8299b9f57390f8. Upgrading the affected component is recommended. The vendor confirms: "The corresponding fixes were already merged into the main branch on December 5, 2026".</description>
-</item>
-<item>
-<title>CVE-2026-162185 · A security flaw has been discovered in Tencent WeKnora up to 0.9.1. This impacts the function ValidateAndSecureSQL of the file internal/utils/inject.go of the c</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162185</link>
-<guid isPermaLink="false">c2b7db6859b313ba7c69b8cbd7298cc9</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:13 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-A security flaw has been discovered in Tencent WeKnora up to 0.9.1. This impacts the function ValidateAndSecureSQL of the file internal/utils/inject.go of the component Database Query Tool Sql Validation Guard. The manipulation results in sql injection. The attack can be executed remotely. Upgrading to version 0.9.3 will fix this issue. The patch is identified as 601d1d150efa4b0a440333d6be8299b9f57390f8. It is recommended to upgrade the affected component. The vendor confirms: "The corresponding fixes were already merged into the main branch on December 5, 2026".</description>
-</item>
-<item>
-<title>（CVE-2026-162184）腾讯WeKnora数据库查询代理工具SQL注入漏洞</title>
-<link>https://vip.tophant.com/detail/2138335898511740928</link>
-<guid isPermaLink="false">75a53096e51ec88e8828f44438be33bc</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:13 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-162184）腾讯WeKnora数据库查询代理工具SQL注入漏洞
-注入</description>
-</item>
-<item>
-<title>（CVE-2026-162185）腾讯 WeKnora ValidateAndSecureSQL SQL注入漏洞</title>
-<link>https://vip.tophant.com/detail/2138335902534078464</link>
-<guid isPermaLink="false">13539749fff77f219691a4a626df8f85</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:13 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-162185）腾讯 WeKnora ValidateAndSecureSQL SQL注入漏洞
-注入</description>
-</item>
-<item>
-<title>（CVE-2026-160798）DStarRepeater Split模式CSplitController::processAMBE()越界读取导致拒绝服务漏洞</title>
-<link>https://vip.tophant.com/detail/2138335898880839680</link>
-<guid isPermaLink="false">ab284db7e0b0bb139cf5d0769597197f</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:12 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-160798）DStarRepeater Split模式CSplitController::processAMBE()越界读取导致拒绝服务漏洞
-数组索引验证不当</description>
-</item>
-<item>
-<title>CVE-2026-160798 · DStarRepeater prior to commit d845b49 contains an out-of-bounds read vulnerability in CSplitController::processAMBE(), used when the repeater runs in the opt-in</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160798</link>
-<guid isPermaLink="false">8c362be589ead1e2eddb8bfbfa27231d</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:12 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-DStarRepeater prior to commit d845b49 contains an out-of-bounds read vulnerability in CSplitController::processAMBE(), used when the repeater runs in the opt-in Split modem mode, where the voice frame sequence number received from a Split receiver is masked with 0x3F instead of 0x1F and used as an index into the 21-entry array of slot pointers. Unauthenticated remote attackers who can reach the Split port, which listens on all interfaces by default, can register as a receiver and send a voice frame with a sequence number such as 0x22 to read a slot pointer past the end of the array and write through it, crashing the repeater and causing a denial of service.</description>
-</item>
-<item>
-<title>（CVE-2026-160460）Langfuse 数据集编辑权限用户可通过特制字段映射和数据集模式在共享 Worker 进程执行任意代码</title>
-<link>https://vip.tophant.com/detail/2138335905327484928</link>
-<guid isPermaLink="false">b73e7ade523a4c9d2160e02e5a24f928</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:11 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-160460）Langfuse 数据集编辑权限用户可通过特制字段映射和数据集模式在共享 Worker 进程执行任意代码
-对象原型属性修改不当控制（'原型污染'）</description>
-</item>
-<item>
-<title>CVE-2026-160460 · An issue has been discovered in Langfuse that, under certain conditions, could allow an authenticated user with dataset-editing permissions to execute arbitrary</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160460</link>
-<guid isPermaLink="false">0c792c6303fbe77f1a2ee70cd73940df</guid>
-<pubDate>Wed, 30 Dec 2026 17:18:11 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-An issue has been discovered in Langfuse that, under certain conditions, could allow an authenticated user with dataset-editing permissions to execute arbitrary code on the Langfuse worker. A user can provide a specially crafted field mapping and dataset schema that lead to arbitrary code execution within the shared worker process, exposing data belonging to other projects and organizations in the same deployment.</description>
-</item>
-<item>
-<title>Тысячи iPhone заражены трояном, прячущим серверы в логотипах брендов</title>
-<link>https://www.anti-malware.ru/news/2026-12-30-111332/52630</link>
-<guid isPermaLink="false">d2a925d7bf940069740d3f09663a972a</guid>
-<pubDate>Wed, 30 Dec 2026 16:42:18 GMT</pubDate>
-<category>安全资讯</category>
-<category>Anti-Malware.ru</category>
-<description>Anti-Malware.ru · 安全资讯 · 未知
-Специалисты iVerify обнаружили масштабную кампанию по заражению iPhone. В конце декабря тысячи смартфонов более чем в 90 странах и территориях отправляли данные на серверы злоумышленников. В новой версии инфостилера P7 адреса управляющих се</description>
-</item>
-<item>
-<title>Thousands of iPhones infected with devious new malware able to hide server addresses in logo images</title>
-<link>https://www.techradar.com/pro/security/thousands-of-iphones-infected-with-devious-new-malware-able-to-hide-server-addresses-in-logo-images</link>
-<guid isPermaLink="false">3c32198a8e02b717968282308903dc6b</guid>
-<pubDate>Wed, 30 Dec 2026 16:25:00 GMT</pubDate>
-<category>安全资讯</category>
-<category>TechRadar 安全</category>
-<description>TechRadar 安全 · 安全资讯 · 未知
-C2 information was hiding in plain sight, on public hosting service providers.</description>
-</item>
-<item>
-<title>CVE-2026-56598 · HCL BigFix Service Management is affected by a Vulnerable and Outdated Components vulnerability due to its use of outdated third-party libraries (DOMPurify 3.4.</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-56598</link>
-<guid isPermaLink="false">a97b47567e087a1981ed6e43b02fea1b</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:30 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-HCL BigFix Service Management is affected by a Vulnerable and Outdated Components vulnerability due to its use of outdated third-party libraries (DOMPurify 3.4.8, Quill 1.3.7, Axios 1.20.0, jQuery 3.7.1, Moment.js 2.30.1, and React-DOM 18.3.1), which could allow a remote attacker to submit crafted DOM clobbering payloads, unsanitized input, malicious redirect URLs, or specially crafted date strings, enabling Cross-Site Scripting (XSS), Server-Side Request Forgery (SSRF), credential leakage, or Regular Expression Denial of Service (ReDoS).</description>
-</item>
-<item>
-<title>（CVE-2026-56598）HCL BigFix Service Management 使用过时第三方组件漏洞</title>
-<link>https://vip.tophant.com/detail/2138335892673269760</link>
-<guid isPermaLink="false">4b96e235895f1a3441920b339e9e4e91</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:30 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 低危
-（CVE-2026-56598）HCL BigFix Service Management 使用过时第三方组件漏洞
-使用未经维护的第三方组件</description>
-</item>
-<item>
-<title>（CVE-2026-21819）HCL BigFix Service Management UI与API输入验证不当漏洞</title>
-<link>https://vip.tophant.com/detail/2138335902282420224</link>
-<guid isPermaLink="false">d5d4bb8c55ccaf0ec9202605d5d10163</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:28 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 低危
-（CVE-2026-21819）HCL BigFix Service Management UI与API输入验证不当漏洞
-输入中指定数量的验证不当</description>
-</item>
-<item>
-<title>CVE-2026-21819 · HCL BigFix Service Management is affected by an Improper Input Validation vulnerability across its UI and API, which could allow an attacker to submit unrestric</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-21819</link>
-<guid isPermaLink="false">b62c4fcda9ac130b3ab550f0180b7d89</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:28 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-HCL BigFix Service Management is affected by an Improper Input Validation vulnerability across its UI and API, which could allow an attacker to submit unrestricted special characters or excessively long inputs without defined character limits, enabling injection attacks, malformed input processing, or other security compromises.</description>
-</item>
-<item>
-<title>CVE-2026-21818 · HCL BigFix Service Management is affected by an Information Disclosure vulnerability via verbose error pages generated when the NGINX API server crashes under h</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-21818</link>
-<guid isPermaLink="false">9cdb7e201c6cdfa130e84b34d5577b09</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:28 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-HCL BigFix Service Management is affected by an Information Disclosure vulnerability via verbose error pages generated when the NGINX API server crashes under high-load conditions, which could allow an attacker to observe unhandled server responses, enabling the exposure of internal server details, technical configurations, or sensitive application information.</description>
-</item>
-<item>
-<title>（CVE-2026-21818）HCL BigFix Service Management 高负载下NGINX API服务器崩溃导致的信息泄露漏洞</title>
-<link>https://vip.tophant.com/detail/2138335893927366656</link>
-<guid isPermaLink="false">6d7cb7f3dbcee2d1017938447b184e65</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:28 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 低危
-（CVE-2026-21818）HCL BigFix Service Management 高负载下NGINX API服务器崩溃导致的信息泄露漏洞
-错误信息导致信息泄露</description>
-</item>
-<item>
-<title>（CVE-2026-21799）HCL BigFix Service Management 重复或不必要 HTTP 响应头安全配置错误漏洞</title>
-<link>https://vip.tophant.com/detail/2138335891406589952</link>
-<guid isPermaLink="false">f71a55993b5ce8d2cbc415a832121da8</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:27 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 低危
-（CVE-2026-21799）HCL BigFix Service Management 重复或不必要 HTTP 响应头安全配置错误漏洞
-信息泄露</description>
-</item>
-<item>
-<title>（CVE-2026-21798）HCL BigFix Service Management 信息泄露漏洞（暴露内部IP模式及可直接访问的未链接目录）</title>
-<link>https://vip.tophant.com/detail/2138335890232184832</link>
-<guid isPermaLink="false">b750923f2d0dadcaeecddacb3ba6040d</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:27 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 低危
-（CVE-2026-21798）HCL BigFix Service Management 信息泄露漏洞（暴露内部IP模式及可直接访问的未链接目录）
-信息泄露</description>
-</item>
-<item>
-<title>CVE-2026-21817 · HCL BigFix Service Management is affected by an Improper Input Validation vulnerability across its UI and API, which could allow an attacker to submit unrestric</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-21817</link>
-<guid isPermaLink="false">ae90266a4fa392db281b117f762a16a0</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:27 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-HCL BigFix Service Management is affected by an Improper Input Validation vulnerability across its UI and API, which could allow an attacker to submit unrestricted special characters or excessively long inputs without defined character limits, enabling injection attacks, malformed input processing, or other security compromises.</description>
-</item>
-<item>
-<title>（CVE-2026-162590）Portr 2.2.2 之前 SSH 转发处理器授权绕过导致隧道劫持漏洞</title>
-<link>https://vip.tophant.com/detail/2138335884829921280</link>
-<guid isPermaLink="false">a406630ba3f7c540a7a7f6e759b3ad13</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:27 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-162590）Portr 2.2.2 之前 SSH 转发处理器授权绕过导致隧道劫持漏洞
-权限绕过</description>
-</item>
-<item>
-<title>（CVE-2026-21817）HCL BigFix Service Management UI与API输入验证不当漏洞</title>
-<link>https://vip.tophant.com/detail/2138335891796660224</link>
-<guid isPermaLink="false">75afb76f7a19a8077b87f2135b841ca7</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:27 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 低危
-（CVE-2026-21817）HCL BigFix Service Management UI与API输入验证不当漏洞
-指定输入类型的验证不当</description>
-</item>
-<item>
-<title>（CVE-2026-21816）HCL BigFix Service Management 会话终止不当导致注销后会话语用漏洞</title>
-<link>https://vip.tophant.com/detail/2138335882728574976</link>
-<guid isPermaLink="false">6e52b08a536f2cda89a9de1b1da438a0</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:27 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 低危
-（CVE-2026-21816）HCL BigFix Service Management 会话终止不当导致注销后会话语用漏洞
-会话过期</description>
-</item>
-<item>
-<title>CVE-2026-162590 · Portr before 2.2.2 contains an authorization bypass vulnerability in the SSH server's forwardedTCPHandler that allows authenticated users to close other users'</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162590</link>
-<guid isPermaLink="false">5c58f87431545940186580185bf980bd</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:27 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Portr before 2.2.2 contains an authorization bypass vulnerability in the SSH server's forwardedTCPHandler that allows authenticated users to close other users' tunnels by sending cancel-tcpip-forward requests without connection ownership checks. Attackers can close any team's TCP or HTTP tunnel, then bind their own tunnel to the freed port or unreserved subdomain to intercept the victim's traffic.</description>
-</item>
-<item>
-<title>CVE-2026-21799 · HCL BigFix Service Management is affected by a Security Misconfiguration vulnerability involving duplicate or unnecessary HTTP response headers configured at bo</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-21799</link>
-<guid isPermaLink="false">5bfc97a7a6f76545054f524fdad979f5</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:27 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-HCL BigFix Service Management is affected by a Security Misconfiguration vulnerability involving duplicate or unnecessary HTTP response headers configured at both the NGINX and Keycloak layers, which could allow an attacker to inspect redundant header values in application responses, enabling inconsistent security policy enforcement or minor information disclosure.</description>
-</item>
-<item>
-<title>（CVE-2026-162591）python-textile noteRef()函数正则表达式拒绝服务漏洞</title>
-<link>https://vip.tophant.com/detail/2138335871605280768</link>
-<guid isPermaLink="false">5a327900496d7204d4bb1a3e070a50a3</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:27 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-162591）python-textile noteRef()函数正则表达式拒绝服务漏洞
-低效正则表达式复杂度</description>
-</item>
-<item>
-<title>CVE-2026-21798 · HCL BigFix Service Management is affected by an Information Disclosure vulnerability involving exposed internal IP patterns in parameter values and directly acc</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-21798</link>
-<guid isPermaLink="false">5582bf6202990353954f2d8a10cba6b1</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:27 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-HCL BigFix Service Management is affected by an Information Disclosure vulnerability involving exposed internal IP patterns in parameter values and directly accessible unlinked directories, which could allow an unauthorized attacker to enumerate internal network addresses and access unlinked paths, enabling the discovery of internal resources and further reconnaissance.</description>
-</item>
-<item>
-<title>CVE-2026-162591 · python-textile (textile) before version 4.0.7 contains a regular expression denial of service vulnerability in the noteRef() function where an unbounded languag</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162591</link>
-<guid isPermaLink="false">4b4779a3444f138adcc88015987693e8</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:27 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-python-textile (textile) before version 4.0.7 contains a regular expression denial of service vulnerability in the noteRef() function where an unbounded language attribute pattern causes catastrophic backtracking when processing unclosed bracket characters. An unauthenticated attacker can submit a small Textile markup input consisting only of repeated '[' characters through the default textile.textile() parsing pipeline to consume CPU resources for seconds to minutes per request, exhausting worker processes and denying service to other application users.</description>
-</item>
-<item>
-<title>CVE-2026-21816 · HCL BigFix Service Management is affected by an Improper Session Termination vulnerability, which could allow an attacker to reuse a user session that remains a</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-21816</link>
-<guid isPermaLink="false">12a69896c1352496cf0327c1e225972f</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:27 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-HCL BigFix Service Management is affected by an Improper Session Termination vulnerability, which could allow an attacker to reuse a user session that remains active after log out, enabling unauthorized access to the application under specific conditions.</description>
-</item>
-<item>
-<title>CVE-2026-162589 · SOGo before 5.12.15 contains a cross-site scripting vulnerability that allows unauthenticated remote attackers to execute script by bypassing the incomplete eve</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162589</link>
-<guid isPermaLink="false">fa6edad204a1a10d67d32b49cf1a469d</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:26 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-SOGo before 5.12.15 contains a cross-site scripting vulnerability that allows unauthenticated remote attackers to execute script by bypassing the incomplete event handler filter in stringWithoutHTMLInjection. Attackers can send HTML mail using handlers like onloadstart or ontoggle that run when the recipient replies or forwards, letting them read mail and send mail as the recipient.</description>
-</item>
-<item>
-<title>（CVE-2026-162589）SOGo 5.12.15 之前版本跨站脚本漏洞（stringWithoutHTMLInjection 事件处理程序过滤绕过）</title>
-<link>https://vip.tophant.com/detail/2138335881646444544</link>
-<guid isPermaLink="false">e10362d8e266a00159d71d433f607eb3</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:26 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-162589）SOGo 5.12.15 之前版本跨站脚本漏洞（stringWithoutHTMLInjection 事件处理程序过滤绕过）
-跨站脚本攻击</description>
-</item>
-<item>
-<title>CVE-2026-162585 · Ycode before 1.45.11 contains a missing authorization vulnerability that allows unauthenticated attackers to gain designer access because resolveRole() in lib/r</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162585</link>
-<guid isPermaLink="false">95f3ae4f312a00f99d45c4451dd313be</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:26 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-Ycode before 1.45.11 contains a missing authorization vulnerability that allows unauthenticated attackers to gain designer access because resolveRole() in lib/roles.ts assigns roleless Supabase accounts a default role. Attackers can self-register using the public Supabase anon key to read form submissions, modify and publish site custom code, and create API keys and MCP tokens.</description>
-</item>
-<item>
-<title>（CVE-2026-162585）Ycode 1.45.11之前版本缺失授权漏洞导致未认证攻击者获取设计者权限</title>
-<link>https://vip.tophant.com/detail/2138335884028809216</link>
-<guid isPermaLink="false">8a1b8908058be6d09290a173f6b24959</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:26 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-（CVE-2026-162585）Ycode 1.45.11之前版本缺失授权漏洞导致未认证攻击者获取设计者权限
-缺少授权</description>
-</item>
-<item>
-<title>（CVE-2026-162588）PDM 配置外部控制漏洞导致恶意仓库可注入参数并覆盖全局设置或安装任意包</title>
-<link>https://vip.tophant.com/detail/2138335869197750272</link>
-<guid isPermaLink="false">89a1a21c528a564cf71b01ccc0187ae5</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:26 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-162588）PDM 配置外部控制漏洞导致恶意仓库可注入参数并覆盖全局设置或安装任意包
-外部控制系统或配置设置</description>
-</item>
-<item>
-<title>CVE-2026-162588 · PDM 2.7.0 before 2.30.0 contains an external control of configuration vulnerability in Core._inject_cli_args() that injects pyproject.toml [tool.pdm.options] ar</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162588</link>
-<guid isPermaLink="false">805fa5cf81774baab84be01d17f32694</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:26 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-PDM 2.7.0 before 2.30.0 contains an external control of configuration vulnerability in Core._inject_cli_args() that injects pyproject.toml [tool.pdm.options] arguments into any subcommand. Attackers can lure users into running pdm config or pdm self in a malicious repository to overwrite global settings like pypi.url or install attacker-chosen packages.</description>
-</item>
-<item>
-<title>CVE-2026-162586 · Pika before 0.3.1 contains an OS command injection vulnerability in GetInstallScript() that allows unauthenticated attackers to inject shell commands through th</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162586</link>
-<guid isPermaLink="false">67e52aadcdebdedf55724258bc43b1f4</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:26 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Pika before 0.3.1 contains an OS command injection vulnerability in GetInstallScript() that allows unauthenticated attackers to inject shell commands through the unescaped token query parameter. Attackers can craft an install.sh link whose token closes the quoted string, executing commands as root when an administrator runs the documented sudo install command.</description>
-</item>
-<item>
-<title>（CVE-2026-162587）Magic Context 的 ctx_memory 工具 get 操作存在授权绕过漏洞，可读取其他项目的私有记忆</title>
-<link>https://vip.tophant.com/detail/2138335889221357568</link>
-<guid isPermaLink="false">562ff173c44304e661ee7e9a7d506aeb</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:26 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 低危
-（CVE-2026-162587）Magic Context 的 ctx_memory 工具 get 操作存在授权绕过漏洞，可读取其他项目的私有记忆
-权限绕过</description>
-</item>
-<item>
-<title>（CVE-2026-162586）Pika 0.3.1 之前版本 GetInstallScript 操作系统命令注入漏洞</title>
-<link>https://vip.tophant.com/detail/2138335871085187072</link>
-<guid isPermaLink="false">18d7c4b85c418f1d4f81d6d18a1ce5bf</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:26 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-162586）Pika 0.3.1 之前版本 GetInstallScript 操作系统命令注入漏洞
-操作系统命令注入</description>
-</item>
-<item>
-<title>CVE-2026-162587 · Magic Context 0.33.0 before 0.49.166 contains an authorization bypass vulnerability in the ctx_memory tool's get action. It allows agents to read private memori</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162587</link>
-<guid isPermaLink="false">08c885d0b7d49673950f12104298c50b</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:26 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Magic Context 0.33.0 before 0.49.166 contains an authorization bypass vulnerability in the ctx_memory tool's get action. It allows agents to read private memories from other projects because memoryVisibleToTool() ignores project-kept, archived, or expired status. Attackers operating an agent in one project can request memory ids belonging to another project in the same workspace. They can then read memories that the other project keeps private.</description>
-</item>
-<item>
-<title>（CVE-2026-162581）Bichon 2.1.0至2.5.0之前双因素认证绕过漏洞</title>
-<link>https://vip.tophant.com/detail/2138335870703505408</link>
-<guid isPermaLink="false">ef2f121a64f624264479101894edf159</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:25 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-162581）Bichon 2.1.0至2.5.0之前双因素认证绕过漏洞
-工作流程执行不当</description>
-</item>
-<item>
-<title>CVE-2026-162584 · Aralez before 0.96.2 contains an incorrect authorization vulnerability in forward authentication that allows unauthenticated attackers to reach protected upstre</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162584</link>
-<guid isPermaLink="false">cb6c98f943c529aabf19272ec294c76a</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:25 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Aralez before 0.96.2 contains an incorrect authorization vulnerability in forward authentication that allows unauthenticated attackers to reach protected upstreams when the auth service returns 301 or 302 redirects. Because ForwardAuth::validate() returns true after writing the redirect, request_filter() still proxies the original request and body, letting attackers send state-changing requests to protected applications.</description>
-</item>
-<item>
-<title>（CVE-2026-162584）Aralez 转发认证重定向处理不当导致未授权访问受保护上游服务</title>
-<link>https://vip.tophant.com/detail/2138335880300072960</link>
-<guid isPermaLink="false">c5c57460caba28717bbab2974b66a376</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:25 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-162584）Aralez 转发认证重定向处理不当导致未授权访问受保护上游服务
-授权不当</description>
-</item>
-<item>
-<title>（CVE-2026-162582）@feathersjs/knex 列别名绕过导致受保护字段信息泄露漏洞</title>
-<link>https://vip.tophant.com/detail/2138335889158443008</link>
-<guid isPermaLink="false">bb2814f87308aedef9826e7c1ffb7fe7</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:25 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-162582）@feathersjs/knex 列别名绕过导致受保护字段信息泄露漏洞
-数据查询逻辑中特殊元素未正确处理</description>
-</item>
-<item>
-<title>（CVE-2026-162580）dufs HttpLogger::data() 日志注入漏洞，未净化用户名可伪造访问日志条目</title>
-<link>https://vip.tophant.com/detail/2138335882158149632</link>
-<guid isPermaLink="false">6d5135d304b42a7c8965bde0ac7b9e25</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:25 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-162580）dufs HttpLogger::data() 日志注入漏洞，未净化用户名可伪造访问日志条目
-不正确的日志输出</description>
-</item>
-<item>
-<title>CVE-2026-162582 · Feathers @feathersjs/knex before 5.1.0 contains an information disclosure vulnerability that allows authenticated users to read protected fields by aliasing col</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162582</link>
-<guid isPermaLink="false">4b0d99b7ee8c924d3e82c42ea0da4f15</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:25 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Feathers @feathersjs/knex before 5.1.0 contains an information disclosure vulnerability that allows authenticated users to read protected fields by aliasing columns in the $select query filter. Attackers can supply entries like 'password as x' that knex parses as aliased columns, exposing password hashes or reset tokens hidden by resolveExternal or protect.</description>
-</item>
-<item>
-<title>CVE-2026-162583 · Feathers @feathersjs/mongodb before 5.1.0 contains an information disclosure vulnerability that allows authenticated users to read hidden fields by passing proj</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162583</link>
-<guid isPermaLink="false">36e2c8f45cebb3026491f4d625fe4265</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:25 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Feathers @feathersjs/mongodb before 5.1.0 contains an information disclosure vulnerability that allows authenticated users to read hidden fields by passing projection expressions in $select. Attackers can supply values like '$password' or '$$ROOT' under new keys to expose fields hidden by resolveExternal or protect, or the raw document.</description>
-</item>
-<item>
-<title>（CVE-2026-162583）Feathers @feathersjs/mongodb 5.1.0之前版本通过$select投影表达式读取隐藏字段的信息泄露漏洞</title>
-<link>https://vip.tophant.com/detail/2138335868644102144</link>
-<guid isPermaLink="false">2a022bc5703beb3a6eac1e62a54499db</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:25 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-162583）Feathers @feathersjs/mongodb 5.1.0之前版本通过$select投影表达式读取隐藏字段的信息泄露漏洞
-数据查询逻辑中特殊元素未正确处理</description>
-</item>
-<item>
-<title>CVE-2026-162580 · dufs before 0.48.0 contains a log injection vulnerability in HttpLogger::data() that allows unauthenticated attackers to forge access log entries via unsanitize</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162580</link>
-<guid isPermaLink="false">0c037f0bb65741d76bbe752373d4fa17</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:25 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-dufs before 0.48.0 contains a log injection vulnerability in HttpLogger::data() that allows unauthenticated attackers to forge access log entries via unsanitized usernames in $remote_user. Attackers can send Basic or Digest Authorization headers with newline, carriage return, or terminal escape characters to fabricate log entries attributed to any user and IP address.</description>
-</item>
-<item>
-<title>CVE-2026-162581 · Bichon 2.1.0 before 2.5.0 contains a two-factor authentication bypass vulnerability that allows attackers with a valid access token to disable TOTP by re-enroll</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162581</link>
-<guid isPermaLink="false">05381f7ebeed575125cd6d7511e046a4</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:25 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Bichon 2.1.0 before 2.5.0 contains a two-factor authentication bypass vulnerability that allows attackers with a valid access token to disable TOTP by re-enrolling without the current authenticator code. Attackers can send POST requests to /api/v1/mfa/enroll, which calls set_totp_secret() to replace the secret and disable TOTP, then log in with the account password alone.</description>
-</item>
-<item>
-<title>（CVE-2026-162575）BlueKitchen BTstack 蓝牙 Mesh 分段 PDU 重组越界写入漏洞</title>
-<link>https://vip.tophant.com/detail/2138335881092796416</link>
-<guid isPermaLink="false">e2daba8cc223c183a478cad69731a39f</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:24 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-162575）BlueKitchen BTstack 蓝牙 Mesh 分段 PDU 重组越界写入漏洞
-长度参数不一致的处理不当</description>
-</item>
-<item>
-<title>CVE-2026-162578 · Dograh before 1.56.0 contains an authorization bypass vulnerability that allows authenticated users to access other organizations' storage objects by supplying</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162578</link>
-<guid isPermaLink="false">d4d36d1a1b5f76945c7aef30dd3a79af</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:24 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Dograh before 1.56.0 contains an authorization bypass vulnerability that allows authenticated users to access other organizations' storage objects by supplying an arbitrary s3_key to process-document. Attackers can then use the document content GET and PUT routes to read and overwrite other organizations' .txt and .md objects, including transcripts.</description>
-</item>
-<item>
-<title>（CVE-2026-162576）BlueKitchen BTstack SDP服务器整数下溢导致缓冲区越界写入与信息泄露漏洞</title>
-<link>https://vip.tophant.com/detail/2138335870158245888</link>
-<guid isPermaLink="false">cdab785e6496256df9fa5132bdd5f79a</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:24 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-162576）BlueKitchen BTstack SDP服务器整数下溢导致缓冲区越界写入与信息泄露漏洞
-整数下溢</description>
-</item>
-<item>
-<title>CVE-2026-162579 · Dograh before 1.56.0 contains an incorrect permission assignment vulnerability in its MinIO storage backend that grants anonymous users write, delete and list a</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162579</link>
-<guid isPermaLink="false">c7fc708a16dee1191e179cd584b72fd1</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:24 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Dograh before 1.56.0 contains an incorrect permission assignment vulnerability in its MinIO storage backend that grants anonymous users write, delete and list access on the voice-audio bucket. Unauthenticated attackers can send requests to the proxied /voice-audio/ path to list, upload, overwrite and delete call recordings, transcripts and knowledge base files.</description>
-</item>
-<item>
-<title>（CVE-2026-162577）Youtube-dl-REST POST /y2b/subtitle 接口未认证 OS 命令注入漏洞</title>
-<link>https://vip.tophant.com/detail/2138335888890007552</link>
-<guid isPermaLink="false">c38706cafe69bacb5c4fd3d0f9e9795e</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:24 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-（CVE-2026-162577）Youtube-dl-REST POST /y2b/subtitle 接口未认证 OS 命令注入漏洞
-操作系统命令注入</description>
-</item>
-<item>
-<title>（CVE-2026-162578）Dograh 1.56.0之前版本授权绕过导致可读写其他组织存储对象漏洞</title>
-<link>https://vip.tophant.com/detail/2138335865318019073</link>
-<guid isPermaLink="false">9d7b1d0e850aa445bb27d5499e9a0ed4</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:24 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-162578）Dograh 1.56.0之前版本授权绕过导致可读写其他组织存储对象漏洞
-权限绕过</description>
-</item>
-<item>
-<title>（CVE-2026-162579）Dograh 1.56.0之前版本MinIO存储后端权限分配不当导致匿名用户可读写删除voice-audio存储桶</title>
-<link>https://vip.tophant.com/detail/2138335878479745024</link>
-<guid isPermaLink="false">88f457134eb51d8d6d450f2e8e1d7527</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:24 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-（CVE-2026-162579）Dograh 1.56.0之前版本MinIO存储后端权限分配不当导致匿名用户可读写删除voice-audio存储桶
-权限分配不正确</description>
-</item>
-<item>
-<title>CVE-2026-162575 · BlueKitchen BTstack before 1.8.3 contains an out-of-bounds write vulnerability in Bluetooth Mesh segmented PDU reassembly caused by inconsistent segment length</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162575</link>
-<guid isPermaLink="false">6a7f7fad86440d69d3ce213367516f0d</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:24 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-BlueKitchen BTstack before 1.8.3 contains an out-of-bounds write vulnerability in Bluetooth Mesh segmented PDU reassembly caused by inconsistent segment length handling. Attackers holding the subnet NetKey within Bluetooth range can send out-of-order short segments or inconsistent control flags to misalign mesh_segmented_pdu_flatten() and write controlled bytes past the buffer, crashing the node or executing code.</description>
-</item>
-<item>
-<title>CVE-2026-162576 · BlueKitchen BTstack before 1.8.3 contains an integer underflow in src/classic/sdp_server.c that allows unauthenticated attackers to write past sdp_response_buff</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162576</link>
-<guid isPermaLink="false">6a5fafe38477e89f204985d83b7ccc5c</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:24 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-BlueKitchen BTstack before 1.8.3 contains an integer underflow in src/classic/sdp_server.c that allows unauthenticated attackers to write past sdp_response_buffer via a small MaximumAttributeByteCount value. Attackers within Bluetooth Classic range can send a single unpaired ServiceAttributeRequest or ServiceSearchAttributeRequest to corrupt adjacent memory and disclose bytes beyond the buffer.</description>
-</item>
-<item>
-<title>CVE-2026-162577 · Youtube-dl-REST through commit 77078080f2f8cfdcc046f172b6c5e40329b6d773 contains an OS command injection vulnerability in the POST /y2b/subtitle handler because</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162577</link>
-<guid isPermaLink="false">4c6ffbc2e7ef4e904746dd2508a332c0</guid>
-<pubDate>Wed, 30 Dec 2026 16:19:24 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-Youtube-dl-REST through commit 77078080f2f8cfdcc046f172b6c5e40329b6d773 contains an OS command injection vulnerability in the POST /y2b/subtitle handler because locale validation is commented out. Unauthenticated remote attackers can submit a locale value with a single quote and shell metacharacters, interpolated into a yt-dlp command run via execSync, to execute commands as the service user.</description>
+wpa_supplicant 2.12 through 2.12.2 built with P2P2 pairing support contains a type confusion vulnerability in p2p_pasn_handle_action_wrapper() and p2p_handle_pasn_auth() in src/p2p/p2p.c. Unauthenticated attackers within radio range can send a PASN Authentication frame 1 lacking GO Negotiation or Invitation Requests, spoofing a peer address, to crash wpa_supplicant.</description>
 </item>
 </channel>
 </rss>
