@@ -5,1062 +5,1050 @@
 <link>https://songshanyuwu.github.io/threat-intel-hub/</link>
 <description>公开漏洞情报聚合：漏洞库、厂商通告、AI 发现与安全资讯，每 3 小时自动更新。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 01 Jan 2027 01:55:47 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 10:59:30 GMT</lastBuildDate>
 <atom:link href="https://songshanyuwu.github.io/threat-intel-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Ransomware Group iah6477 Hits: freshedgefood</title>
-<link>https://www.hookphish.com/blog/ransomware-group-iah6477-hits-freshedgefood/</link>
-<guid isPermaLink="false">403977c8f9d2c22e3ddb5381239f4d3d</guid>
-<pubDate>Fri, 01 Jan 2027 01:00:15 GMT</pubDate>
+<title>Ransomware Group osiris Hits: Carrington Colleges Group</title>
+<link>https://www.hookphish.com/blog/ransomware-group-osiris-hits-carrington-colleges-group/</link>
+<guid isPermaLink="false">dbc8bb9bfbfb37b9b52085de57c8fa17</guid>
+<pubDate>Fri, 01 Jan 2027 08:50:45 GMT</pubDate>
 <category>安全资讯</category>
 <category>HookPhish</category>
 <description>HookPhish · 安全资讯 · 未知
-Summary In the latest cybersecurity news, freshedgefood — an organization based in US — has fallen victim to a ransomware attack conducted by the…
-The post Ransomware Group iah6477 Hits: freshedgefood appeared first on HookPhish.</description>
+Summary In the latest cybersecurity news, Carrington Colleges Group — an organization based in US — has fallen victim to a ransomware attack conducted…
+The post Ransomware Group osiris Hits: Carrington Colleges Group appeared first on HookP</description>
 </item>
 <item>
-<title>CVE-2026-163734 · The webbrowser crate before 1.22 for Rust (i.e., on Unix platforms handled by src/unix.rs) substitutes the caller-supplied URL into the BROWSER environment-vari</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163734</link>
-<guid isPermaLink="false">759a47460e7ae883d9ded67e7ed704de</guid>
-<pubDate>Fri, 01 Jan 2027 00:19:45 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-The webbrowser crate before 1.22 for Rust (i.e., on Unix platforms handled by src/unix.rs) substitutes the caller-supplied URL into the BROWSER environment-variable template before tokenizing the resulting string with split_ascii_whitespace(). An application that passes an attacker-controlled non-HTTP(S) URL whose parsed form retains spaces, combined with a BROWSER template containing %s, causes text that should remain within one URL argument to become additional command-line arguments of the launched browser. An attacker can therefore inject arbitrary browser command-line options - demonstrated with Chromium by injecting --remote-debugging-port, which exposed a local DevTools endpoint, and --proxy-server, which redirected browser traffic through an attacker-controlled proxy. The available arguments and resulting impact depend on the browser launched by the affected application.</description>
-</item>
-<item>
-<title>CVE-2026-163731 · parseCommandList() in ftpCommandElaborate.c in uFTP before 4.2.0 frees and reallocates the per-client dynamic string listPath.text on the control thread without</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163731</link>
-<guid isPermaLink="false">967feffd2c4ad1ba1bbc73170bd2fd34</guid>
-<pubDate>Fri, 01 Jan 2027 00:19:44 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-parseCommandList() in ftpCommandElaborate.c in uFTP before 4.2.0 frees and reallocates the per-client dynamic string listPath.text on the control thread without stopping or synchronizing with an already running listing worker thread that received the raw listPath.text pointer in writeListDataInfoToSocket() (ftpData.c) and dereferences DirectoryInodeName for every entry in FILE_GetDirectoryInodeList() (library/fileManagement.c). Issuing a second LIST/STAT/NLST while a large directory listing is in flight triggers a heap use-after-free in the worker thread, crashing the daemon or reading reallocated heap contents.</description>
-</item>
-<item>
-<title>CVE-2026-163733 · The burn-ndarray crate before 0.22.0-pre.3 for Rust (of the Burn deep learning framework) constructs tensors from serialized weight data using the unsafe ArrayD</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163733</link>
-<guid isPermaLink="false">521da26aaf0278ef7b7b377e0b981eaa</guid>
-<pubDate>Fri, 01 Jan 2027 00:19:44 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-The burn-ndarray crate before 0.22.0-pre.3 for Rust (of the Burn deep learning framework) constructs tensors from serialized weight data using the unsafe ArrayD::from_shape_vec_unchecked(shape, vec), relying on the invariant bytes.len() == numel(shape) * dtype.size() documented on the TensorData type. Only the TensorData::new and TensorData::quantized constructors enforce that invariant: the derived serde Deserialize implementation - used by all file recorders (NamedMpkFileRecorder, PrettyJsonFileRecorder, BinFileRecorder) - and the public from_bytes/from_bytes_vec constructors do not validate it. A weight file whose shape field is enlarged without changing its bytes payload therefore deserializes into a tensor claiming more elements than its buffer holds, and any subsequent tensor operation reads and writes out of bounds with an out-of-bounds extent fully controlled by the file's shape field.</description>
-</item>
-<item>
-<title>CVE-2026-163732 · In uFTP before 4.3.0, parseCommandRest() and parseCommandRetr() in ftpCommandElaborate.c, together with processCommand() in controlChannel/controlChannel.c and</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163732</link>
-<guid isPermaLink="false">317aabe6b6b0b08ac1832794cef7d51b</guid>
-<pubDate>Fri, 01 Jan 2027 00:19:44 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-In uFTP before 4.3.0, parseCommandRest() and parseCommandRetr() in ftpCommandElaborate.c, together with processCommand() in controlChannel/controlChannel.c and processRetr() in dataChannel/dataChannel.c fail to clear workerData.retrRestartAtByte when a RETR command fails with '425 Use PORT or PASV first' or '550 Failed to open file'. Because isTransferCommand() exempts RETR from the generic non-transfer reset and processRetr() resets the offset only after writeRetrFile() succeeds, a failed RETR leaves the stale non-zero byte offset active (violating RFC 959 Section 4.1.3) and causes a subsequent, unrelated RETR in the same session to silently omit the leading bytes of the downloaded file without any protocol error.</description>
-</item>
-<item>
-<title>CVE-2026-163728 · processListNlst() in dataChannel/dataChannel.c, writeListDataInfoToSocket() in ftpData.c, and workerCleanup() / resetWorkerData() (ftpData.c) in uFTP before 4.2</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163728</link>
-<guid isPermaLink="false">ffcf14571d2c86ab51f1e7051653ca62</guid>
-<pubDate>Fri, 01 Jan 2027 00:19:43 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-processListNlst() in dataChannel/dataChannel.c, writeListDataInfoToSocket() in ftpData.c, and workerCleanup() / resetWorkerData() (ftpData.c) in uFTP before 4.2.0 allocate the entire directory entry list in workerData.memoryTable and free entries only upon normal transfer completion. If a client initiates LIST or NLST without reading the data socket (blocking the worker in write()) and cancels via ABOR, QUIT, or TCP disconnect, thread cancellation runs workerCleanup() / resetWorkerData() without freeing the directory-list allocations, permanently leaking heap memory across disconnects and enabling authenticated OOM denial of service.</description>
-</item>
-<item>
-<title>CVE-2026-163725 · FILE_GetDirectoryInodeList() in library/fileManagement.c (invoked via writeListDataInfoToSocket() in ftpData.c) in uFTP before 4.2.0 declares a fixed stack buff</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163725</link>
-<guid isPermaLink="false">e4255ff4eb0cbaf970f398bce3a7facb</guid>
-<pubDate>Fri, 01 Jan 2027 00:19:43 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-FILE_GetDirectoryInodeList() in library/fileManagement.c (invoked via writeListDataInfoToSocket() in ftpData.c) in uFTP before 4.2.0 declares a fixed stack buffer 'char thePathToCheck[PATH_MAX]' and performs unbounded strcpy(thePathToCheck, DirectoryInodeName), strcat(thePathToCheck, "/"), and strcat(thePathToCheck, d_name). Because getSafePath() permits directory paths up to PATH_MAX - 1 bytes, listing a directory near PATH_MAX (1016-1023 bytes) via STAT or LIST overflows thePathToCheck on the stack when appending '/' and entry names, causing an immediate __strcat_chk abort on FORTIFY builds or stack-frame corruption on non-FORTIFY builds.</description>
-</item>
-<item>
-<title>CVE-2026-163727 · loginFailsDataType in ftpData.h, parseCommandPass() in ftpCommandElaborate.c, and searchInLoginFailsVector() in ftpData.c in uFTP before 4.2.0 allocate only INE</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163727</link>
-<guid isPermaLink="false">ae81a2ff0cd6a3daf8b6870c5d84c2ce</guid>
-<pubDate>Fri, 01 Jan 2027 00:19:43 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-loginFailsDataType in ftpData.h, parseCommandPass() in ftpCommandElaborate.c, and searchInLoginFailsVector() in ftpData.c in uFTP before 4.2.0 allocate only INET_ADDRSTRLEN (16 bytes) for ipAddress. On default IPV6_ENABLED dual-stack builds, an IPv4 client address such as '::ffff:127.0.0.1' (or any IPv4-mapped IPv6 string of 16+ characters) fills all 16 bytes under strncpy(..., 16) with no NUL terminator, causing strcmp() in searchInLoginFailsVector() to read past ipAddress into the adjacent failTimeStamp field. Failed login attempts arriving in different wall-clock seconds never match prior records, completely bypassing MAX_CONNECTION_TRY_PER_IP brute-force lockout.</description>
-</item>
-<item>
-<title>CVE-2026-163726 · parseCommandCcc() in ftpCommandElaborate.c in uFTP before 4.2.0 allows a downgrade. It shuts down control-channel TLS via SSL_shutdown() and sets tlsIsEnabled =</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163726</link>
-<guid isPermaLink="false">4b961cafe0cc1bafc3da7b4da83d3e1e</guid>
-<pubDate>Fri, 01 Jan 2027 00:19:43 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-parseCommandCcc() in ftpCommandElaborate.c in uFTP before 4.2.0 allows a downgrade. It shuts down control-channel TLS via SSL_shutdown() and sets tlsIsEnabled = 0 without resetting or freezing pbszIsSet and dataChannelIsTls, while parseCommandProt() checks only pbszIsSet == 1 rather than requiring an encrypted control connection. After a client transitions the control channel to plaintext via CCC (RFC 4217 Section 5), an on-path attacker on the cleartext control stream can inject 'PROT C' (receiving '200 PROT set to C'), downgrading subsequent RETR/STOR data connections from TLS (PROT P) to cleartext.</description>
-</item>
-<item>
-<title>CVE-2026-163729 · parseCommandPort() and parseCommandEprt() in ftpCommandElaborate.c, together with active data-connection setup in dataChannel/dataChannel.c and library/connecti</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163729</link>
-<guid isPermaLink="false">27d14c61b0ef4ab520b402443a34f609</guid>
-<pubDate>Fri, 01 Jan 2027 00:19:43 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-parseCommandPort() and parseCommandEprt() in ftpCommandElaborate.c, together with active data-connection setup in dataChannel/dataChannel.c and library/connection.c in uFTP before 4.2.0 accept arbitrary IPv4/IPv6 target addresses and TCP ports without checking that the target matches the control-connection peer IP or rejecting privileged ports below 1024 (RFC 2577). An authenticated user can force the uFTP server to initiate outbound TCP connections to internal or third-party hosts, scan internal ports, inject stored file payloads into internal services via RETR, or exfiltrate responses via STOR.</description>
-</item>
-<item>
-<title>CVE-2026-163730 · In uFTP before 4.2.0, resetWorkerData() in ftpData.c initializes workerData.socketConnection and passiveListeningSocket to 0 rather than -1, while workerCleanup</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163730</link>
-<guid isPermaLink="false">24fa89cef02d785390222c0810c3453f</guid>
-<pubDate>Fri, 01 Jan 2027 00:19:43 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-In uFTP before 4.2.0, resetWorkerData() in ftpData.c initializes workerData.socketConnection and passiveListeningSocket to 0 rather than -1, while workerCleanup() in dataChannel/dataChannel.c unconditionally closes those descriptor fields on worker teardown. A failed active-mode PORT data connection leaves passiveListeningSocket == 0 and calls close(0), freeing descriptor 0 so the next accepted victim control connection receives fd 0. A second failed data-worker teardown closes fd 0 underneath the victim's active client slot while leaving the victim slot marked socketIsConnected = 1 with its authenticated login state intact; when an attacker subsequently connects and is assigned fd 0 on a higher slot index, the lower-index victim slot reads fd 0 first and executes the attacker's FTP commands under the victim's authenticated identity and home directory.</description>
-</item>
-<item>
-<title>CVE-2026-163722 · Dolibarr ERP CRM 24.0.4 and prior contain an exposure of private personal information vulnerability in the users REST API that does not restrict HR personal fie</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163722</link>
-<guid isPermaLink="false">f0652e023ffe4462998e338f71e7ba0e</guid>
-<pubDate>Fri, 01 Jan 2027 00:19:42 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Dolibarr ERP CRM 24.0.4 and prior contain an exposure of private personal information vulnerability in the users REST API that does not restrict HR personal fields of other users to holders of the HRM personal information rights. Authenticated API users with the basic user read permission can retrieve the birth date, birth place, personal email and personal mobile number of every user through GET /users/{id} when the HRM module is enabled, and can recover those values, the national registration number and the last login IP addresses through sqlfilters conditions on GET /users, using the number of returned rows as a boolean oracle.</description>
-</item>
-<item>
-<title>CVE-2026-163723 · my_realpath(), is_prefix(), and getSafePath() in ftpData.c in uFTP before 4.2.0 fail to confine FTP file operations to the user's home directory due to three co</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163723</link>
-<guid isPermaLink="false">e4b49fbe00b4d4ee9d7083890c0a722b</guid>
-<pubDate>Fri, 01 Jan 2027 00:19:42 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-my_realpath(), is_prefix(), and getSafePath() in ftpData.c in uFTP before 4.2.0 fail to confine FTP file operations to the user's home directory due to three combined defects: (1) is_prefix() performs a raw byte-prefix comparison without requiring a '/' boundary (so HOME '/srv/home' matches sibling '/srv/home2'), (2) my_realpath() is purely lexical and never resolves filesystem symbolic links, and (3) absolute-path concatenation omits a '/' separator when HOME lacks a trailing slash (turning 'CWD /2' into HOME + '2'). An authenticated user can read, overwrite, delete, or list files outside their home directory via RETR, STOR, CWD, DELE, RNFR/RNTO, SIZE, and LIST.</description>
-</item>
-<item>
-<title>CVE-2026-163720 · handleThreadReuse() in library/serverHelpers.c in uFTP before 4.2.0 has a race condition. It joins a prior data-channel worker thread only when workerData.threa</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163720</link>
-<guid isPermaLink="false">aa9741b374b42ee3891fda269b9647ec</guid>
-<pubDate>Fri, 01 Jan 2027 00:19:42 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-handleThreadReuse() in library/serverHelpers.c in uFTP before 4.2.0 has a race condition. It joins a prior data-channel worker thread only when workerData.threadHasBeenCreated == 1, but that flag is set asynchronously inside the spawned worker thread (connectionWorkerHandle() in dataChannel/dataChannel.c) after pthread_create() returns in parseCommandPasv/Epsv/Port/Eprt (ftpCommandElaborate.c). Pipelining back-to-back PASV/EPSV/PORT/EPRT commands in a single TCP segment spawns two concurrent workers for the same client slot sharing workerData.serverSsl and clientSsl; their concurrent workerCleanup(), resetWorkerData(), and SSL_free() paths (ftpData.c) double-free and use-after-free the same OpenSSL objects, crashing the daemon and corrupting the heap.</description>
-</item>
-<item>
-<title>CVE-2026-163721 · parseCommandSite() and setPermissions() in ftpCommandElaborate.c in uFTP through 4.2.0 allow traversal because they concatenate login.absolutePath.text and the</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163721</link>
-<guid isPermaLink="false">798a3024bcf53e736fbcace1da0b8695</guid>
-<pubDate>Fri, 01 Jan 2027 00:19:42 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-parseCommandSite() and setPermissions() in ftpCommandElaborate.c in uFTP through 4.2.0 allow traversal because they concatenate login.absolutePath.text and the raw user-supplied SITE CHMOD path via snprintf("%s/%s", ...) and invoke chmod() and chown() directly without calling getSafePath(), normalizing '..' segments, or verifying home-directory confinement (while checkUserFilePermissions() in library/fileManagement.c:662 immediately grants access when uid == 0 or gid == 0). An authenticated FTP user can traverse outside their home directory (e.g., 'SITE CHMOD 777 ../target') to modify permissions and ownership of arbitrary files accessible to the uFTP daemon.</description>
-</item>
-<item>
-<title>CVE-2026-163724 · socketPrintf() and socketWorkerPrintf() in library/connection.c in uFTP before 4.2.0 format '%s' string arguments into a 2049-byte stack buffer (char theBuffer[</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163724</link>
-<guid isPermaLink="false">13a4312400a5533ac5fa67c6afc2badc</guid>
-<pubDate>Fri, 01 Jan 2027 00:19:42 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-socketPrintf() and socketWorkerPrintf() in library/connection.c in uFTP before 4.2.0 format '%s' string arguments into a 2049-byte stack buffer (char theBuffer[SOCKET_PRINTF_BUFFER + 1], where SOCKET_PRINTF_BUFFER is 2048) via snprintf(theBuffer, SOCKET_PRINTF_BUFFER, "%s", theString), which returns the would-be untruncated string length. The subsequent byte-copy loop iterates up to that untruncated return value rather than clamping to 2047 bytes, reading adjacent server stack memory past theBuffer into commandBuffer and transmitting it over the socket. An authenticated user sending a 3000-byte argument to commands that echo paths on error (such as MKD, RMD, DELE, RNFR, or RNTO) receives 953 bytes of raw server stack memory (including code/stack pointers that defeat ASLR).</description>
-</item>
-<item>
-<title>CVE-2026-163718 · evaluateControlChannel() in controlChannel/controlChannel.c (lines 102-131) in uFTP before 4.2.0 has a long loop because it retries non-blocking SSL_accept() on</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163718</link>
-<guid isPermaLink="false">e0550fd6874cf9150123d9c06c5b8876</guid>
-<pubDate>Fri, 01 Jan 2027 00:19:41 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-evaluateControlChannel() in controlChannel/controlChannel.c (lines 102-131) in uFTP before 4.2.0 has a long loop because it retries non-blocking SSL_accept() on every main-loop iteration whenever a socket with tlsIsNegotiating == 1 is readable in select(), without distinguishing SSL_ERROR_WANT_READ/WRITE from peer TCP EOF (SSL_ERROR_ZERO_RETURN / 0-byte SSL_ERROR_SYSCALL). A remote unauthenticated attacker who sends AUTH TLS (receiving 234) and immediately closes the TCP socket makes select() report the EOF descriptor permanently readable, causing the single control thread to busy-spin at 95-100% CPU for TLS_NEGOTIATING_TIMEOUT (30 seconds, library/openSsl.h:31) per connection.</description>
-</item>
-<item>
-<title>CVE-2026-163719 · evaluateControlChannel() in controlChannel/controlChannel.c in uFTP before 4.2.0 allows slot exhaustion. It calls checkClientConnectionTimeout() only when selec</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163719</link>
-<guid isPermaLink="false">bad6da610d5a645b20eafc9fb6bed2b8</guid>
-<pubDate>Fri, 01 Jan 2027 00:19:41 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-evaluateControlChannel() in controlChannel/controlChannel.c in uFTP before 4.2.0 allows slot exhaustion. It calls checkClientConnectionTimeout() only when selectWait(ftpData) returns 0 (i.e., when the entire server experiences zero socket activity for a full select() timeout window). As long as any single client sends periodic traffic (such as 'USER keepalive' every few seconds), selectWait() never returns 0 and IDLE_MAX_TIMEOUT never fires for any client. A remote unauthenticated attacker can open maxClients - 1 idle connections plus one keep-alive connection to occupy all server connection slots indefinitely, causing new clients to be rejected with '10068 Server reached the maximum number of connection'.</description>
-</item>
-<item>
-<title>CVE-2026-163717 · parseCommandAuth() in ftpCommandElaborate.c in uFTP before 4.2.0 sometimes transmits cleartext data. It clears only login.userLoggedIn = 0 upon accepting AUTH T</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163717</link>
-<guid isPermaLink="false">3d890a299542d658f388949ee22a3b54</guid>
-<pubDate>Fri, 01 Jan 2027 00:19:41 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-parseCommandAuth() in ftpCommandElaborate.c in uFTP before 4.2.0 sometimes transmits cleartext data. It clears only login.userLoggedIn = 0 upon accepting AUTH TLS, without calling cleanLoginData() or resetting workerData, pbszIsSet, or dataChannelIsTls. Pre-TLS login fields (login.name, homePath, absolutePath, password, ownerShip) and pre-TLS data-channel endpoints established via PORT/EPRT or PASV/EPSV (ftpCommandElaborate.c; dataChannel/dataChannel.c accept() without peer-IP binding) survive the TLS upgrade and a full post-TLS USER/PASS re-authentication, violating RFC 2228 and RFC 4217 Section 4.2. An attacker who sets a pre-AUTH PORT target or connects to a pre-AUTH PASV listener receives post-TLS RETR file contents in cleartext.</description>
-</item>
-<item>
-<title>（CVE-2026-163732）uFTP 失败RETR后未清除重启偏移导致后续下载静默省略文件开头字节</title>
-<link>https://vip.tophant.com/detail/2138804851717574656</link>
-<guid isPermaLink="false">88064e830b40e60202742f823162e88e</guid>
-<pubDate>Thu, 31 Dec 2026 23:54:13 GMT</pubDate>
+<title>（CVE-2027-26668）DesignSetGo 网页脚本相关HTML标签未正确中和导致基础XSS代码注入漏洞</title>
+<link>https://vip.tophant.com/detail/2138939834184634368</link>
+<guid isPermaLink="false">b9f38f2453795b6397f75d7549293934</guid>
+<pubDate>Fri, 01 Jan 2027 08:18:02 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 低危
-（CVE-2026-163732）uFTP 失败RETR后未清除重启偏移导致后续下载静默省略文件开头字节
-数据清理不充分</description>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2027-26668）DesignSetGo 网页脚本相关HTML标签未正确中和导致基础XSS代码注入漏洞
+基础跨站脚本</description>
 </item>
 <item>
-<title>（CVE-2026-163731）uFTP 4.2.0 之前版本 FTP 目录列表处理中的堆释放后重用漏洞</title>
-<link>https://vip.tophant.com/detail/2138804851696603136</link>
-<guid isPermaLink="false">25bee28269d2c3e953df81a155a7520a</guid>
-<pubDate>Thu, 31 Dec 2026 23:51:34 GMT</pubDate>
+<title>（CVE-2027-26669）Creator LMS 缺少授权漏洞</title>
+<link>https://vip.tophant.com/detail/2138939834134302721</link>
+<guid isPermaLink="false">75f84c316d93c7a60100c265a1e9896b</guid>
+<pubDate>Fri, 01 Jan 2027 08:18:02 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2027-26669）Creator LMS 缺少授权漏洞
+缺少授权</description>
+</item>
+<item>
+<title>（CVE-2027-26667）wpWax Directorist 插件基本跨站脚本（XSS）漏洞导致代码注入</title>
+<link>https://vip.tophant.com/detail/2138939834172051457</link>
+<guid isPermaLink="false">5205ee532dcd8bdbff228298606a0ce6</guid>
+<pubDate>Fri, 01 Jan 2027 08:18:02 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2027-26667）wpWax Directorist 插件基本跨站脚本（XSS）漏洞导致代码注入
+基础跨站脚本</description>
+</item>
+<item>
+<title>（CVE-2027-26671）Sastra Essential Addons for Elementor 存储型跨站脚本漏洞</title>
+<link>https://vip.tophant.com/detail/2138939834205605888</link>
+<guid isPermaLink="false">274730a88b6ab75dd0e9afb37bc8ea45</guid>
+<pubDate>Fri, 01 Jan 2027 08:18:02 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2027-26671）Sastra Essential Addons for Elementor 存储型跨站脚本漏洞
+跨站脚本攻击</description>
+</item>
+<item>
+<title>（CVE-2027-26666）Sastra Essential Addons for Elementor 插件存在基本跨站脚本漏洞导致代码注入</title>
+<link>https://vip.tophant.com/detail/2138939834172051456</link>
+<guid isPermaLink="false">de88f9a295d4ff4433776535fbfd92ab</guid>
+<pubDate>Fri, 01 Jan 2027 08:18:01 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2027-26666）Sastra Essential Addons for Elementor 插件存在基本跨站脚本漏洞导致代码注入
+基础跨站脚本</description>
+</item>
+<item>
+<title>（CVE-2027-26665）bPlugins Stepped Content 插件存储型跨站脚本漏洞</title>
+<link>https://vip.tophant.com/detail/2138939834134302720</link>
+<guid isPermaLink="false">25be84e4e0de55a43230d87bb51bdc1c</guid>
+<pubDate>Fri, 01 Jan 2027 08:18:01 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2027-26665）bPlugins Stepped Content 插件存储型跨站脚本漏洞
+跨站脚本攻击</description>
+</item>
+<item>
+<title>WordPress BP Profile Search plugin &lt; 6.2 - Content Injection vulnerability</title>
+<link>https://vip.tophant.com/detail/2138939455535452160</link>
+<guid isPermaLink="false">85a91657918643d13c8a738a8258d8f8</guid>
+<pubDate>Fri, 01 Jan 2027 07:30:53 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+WordPress BP Profile Search plugin &lt; 6.2 - Content Injection vulnerability
+基础跨站脚本</description>
+</item>
+<item>
+<title>Ransomware Group osiris Hits: Yingli Green Energy Spain, S.L.U</title>
+<link>https://www.hookphish.com/blog/ransomware-group-osiris-hits-yingli-green-energy-spain-s-l-u/</link>
+<guid isPermaLink="false">9ca284df99ee2fc53a8ca2c523ea1f62</guid>
+<pubDate>Fri, 01 Jan 2027 07:20:32 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, Yingli Green Energy Spain, S.L.U — an organization based in ES — has fallen victim to a ransomware…
+The post Ransomware Group osiris Hits: Yingli Green Energy Spain, S.L.U appeared first on HookPhis</description>
+</item>
+<item>
+<title>（CVE-2026-158615）HAProxy HTTP/2零拷贝转发中RST_STREAM帧发送时机错误导致越界写和内存泄露</title>
+<link>https://vip.tophant.com/detail/2138908189247279104</link>
+<guid isPermaLink="false">34cab6620c6cf431703260ff80838535</guid>
+<pubDate>Fri, 01 Jan 2027 06:48:57 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
 <description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163731）uFTP 4.2.0 之前版本 FTP 目录列表处理中的堆释放后重用漏洞
-内存释放后再次引用</description>
+（CVE-2026-158615）HAProxy HTTP/2零拷贝转发中RST_STREAM帧发送时机错误导致越界写和内存泄露
+越界写入</description>
 </item>
 <item>
-<title>（CVE-2026-163730）uFTP 文件描述符0关闭导致的认证绕过与权限提升漏洞</title>
-<link>https://vip.tophant.com/detail/2138804851684020224</link>
-<guid isPermaLink="false">458e87f15e6472e18b0e75c2fa872683</guid>
-<pubDate>Thu, 31 Dec 2026 23:49:32 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163730）uFTP 文件描述符0关闭导致的认证绕过与权限提升漏洞
-数据元素暴露给错误会话</description>
-</item>
-<item>
-<title>（CVE-2026-163729）uFTP 4.2.0之前版本PORT/EPRT命令未校验目标地址与端口导致SSRF、内网端口扫描及数据注入漏洞</title>
-<link>https://vip.tophant.com/detail/2138804851654660096</link>
-<guid isPermaLink="false">529c028d0cc85d7dfa568714f6f16ef5</guid>
-<pubDate>Thu, 31 Dec 2026 23:48:06 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163729）uFTP 4.2.0之前版本PORT/EPRT命令未校验目标地址与端口导致SSRF、内网端口扫描及数据注入漏洞
-服务器端请求伪造</description>
-</item>
-<item>
-<title>（CVE-2026-163728）uFTP 4.2.0之前版本目录列表内存未释放导致认证用户OOM拒绝服务漏洞</title>
-<link>https://vip.tophant.com/detail/2138804851637882880</link>
-<guid isPermaLink="false">c07073c40fc3c5dfc60674fdb422f6b3</guid>
-<pubDate>Thu, 31 Dec 2026 23:46:21 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163728）uFTP 4.2.0之前版本目录列表内存未释放导致认证用户OOM拒绝服务漏洞
-内存泄漏</description>
-</item>
-<item>
-<title>（CVE-2026-163727）uFTP 4.2.0之前IP地址缓冲区未终止导致的暴力破解锁定绕过漏洞</title>
-<link>https://vip.tophant.com/detail/2138804851616911360</link>
-<guid isPermaLink="false">927cb898e731eb493742e9164efbfe49</guid>
-<pubDate>Thu, 31 Dec 2026 23:44:50 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163727）uFTP 4.2.0之前IP地址缓冲区未终止导致的暴力破解锁定绕过漏洞
-弱口令爆破</description>
-</item>
-<item>
-<title>Dolibarr ERP CRM 24.0.4 and prior Exposure of Personal Information via REST API Users Endpoints</title>
-<link>https://vip.tophant.com/detail/2138804851528830976</link>
-<guid isPermaLink="false">ffaa378f51cce282856e58dd753326ed</guid>
-<pubDate>Thu, 31 Dec 2026 23:44:05 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-Dolibarr ERP CRM 24.0.4 and prior Exposure of Personal Information via REST API Users Endpoints
-向未经授权的行为者暴露私人个人信息</description>
-</item>
-<item>
-<title>（CVE-2026-163726）uFTP 4.2.0 之前版本通过 CCC 命令降级控制通道后未重置 TLS 状态导致数据通道 TLS 降级漏洞</title>
-<link>https://vip.tophant.com/detail/2138804851600134144</link>
-<guid isPermaLink="false">c8e4682a108669bafe7bec129046cb98</guid>
-<pubDate>Thu, 31 Dec 2026 23:43:25 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163726）uFTP 4.2.0 之前版本通过 CCC 命令降级控制通道后未重置 TLS 状态导致数据通道 TLS 降级漏洞
-算法降级</description>
-</item>
-<item>
-<title>（CVE-2026-163725）uFTP 目录列表功能存在栈缓冲区溢出漏洞</title>
-<link>https://vip.tophant.com/detail/2138804851591745536</link>
-<guid isPermaLink="false">4e896c25126e66570afdf23746d45e30</guid>
-<pubDate>Thu, 31 Dec 2026 23:41:45 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163725）uFTP 目录列表功能存在栈缓冲区溢出漏洞
-栈溢出</description>
-</item>
-<item>
-<title>（CVE-2026-163724）uFTP 4.2.0之前版本 socketPrintf 栈缓冲区越界读取导致服务器栈内存信息泄露漏洞</title>
-<link>https://vip.tophant.com/detail/2138804851562385408</link>
-<guid isPermaLink="false">7b3540f7d8d04b13beb4ac3758996868</guid>
-<pubDate>Thu, 31 Dec 2026 23:40:23 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163724）uFTP 4.2.0之前版本 socketPrintf 栈缓冲区越界读取导致服务器栈内存信息泄露漏洞
-越界读取</description>
-</item>
-<item>
-<title>（CVE-2026-163723）uFTP 4.2.0之前路径限制不当导致认证用户越权访问家目录外文件漏洞</title>
-<link>https://vip.tophant.com/detail/2138804851545608192</link>
-<guid isPermaLink="false">c09efcf7a9ebdbce54cfe2b9ad61883d</guid>
-<pubDate>Thu, 31 Dec 2026 23:39:10 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163723）uFTP 4.2.0之前路径限制不当导致认证用户越权访问家目录外文件漏洞
-后置链接</description>
-</item>
-<item>
-<title>（CVE-2026-163721）uFTP SITE CHMOD 路径遍历导致任意文件权限与所有权修改漏洞</title>
-<link>https://vip.tophant.com/detail/2138804851512053760</link>
-<guid isPermaLink="false">7d1173954d64e28ed745891e917b6a62</guid>
-<pubDate>Thu, 31 Dec 2026 23:37:17 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163721）uFTP SITE CHMOD 路径遍历导致任意文件权限与所有权修改漏洞
-路径遍历</description>
-</item>
-<item>
-<title>（CVE-2026-163720）uFTP 4.2.0之前版本数据通道工作线程竞争条件导致SSL对象双重释放与释放后使用漏洞</title>
-<link>https://vip.tophant.com/detail/2138804851495276544</link>
-<guid isPermaLink="false">5fee313802bdff4652ce2f250e6a12b0</guid>
-<pubDate>Thu, 31 Dec 2026 23:35:25 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163720）uFTP 4.2.0之前版本数据通道工作线程竞争条件导致SSL对象双重释放与释放后使用漏洞
-条件竞争</description>
-</item>
-<item>
-<title>（CVE-2026-163719）uFTP 控制通道超时检查缺陷导致连接槽耗尽拒绝服务漏洞</title>
-<link>https://vip.tophant.com/detail/2138804851478499328</link>
-<guid isPermaLink="false">063a721972976c1579058f31cc41820e</guid>
-<pubDate>Thu, 31 Dec 2026 23:33:14 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163719）uFTP 控制通道超时检查缺陷导致连接槽耗尽拒绝服务漏洞
-资源分配未做限制</description>
-</item>
-<item>
-<title>（CVE-2026-163718）uFTP控制通道TLS协商中未区分对端关闭导致忙循环的拒绝服务漏洞</title>
-<link>https://vip.tophant.com/detail/2138804851461722112</link>
-<guid isPermaLink="false">401b00d700dc967fd3bbd7ef5ac17a36</guid>
-<pubDate>Thu, 31 Dec 2026 23:31:11 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163718）uFTP控制通道TLS协商中未区分对端关闭导致忙循环的拒绝服务漏洞
-无限循环</description>
-</item>
-<item>
-<title>（CVE-2026-163717）uFTP AUTH TLS 后未清理预认证状态导致数据通道明文传输漏洞</title>
-<link>https://vip.tophant.com/detail/2138804851453333504</link>
-<guid isPermaLink="false">417ecdd2ea9d25a4f35a3ed2d6e6d514</guid>
-<pubDate>Thu, 31 Dec 2026 23:28:36 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163717）uFTP AUTH TLS 后未清理预认证状态导致数据通道明文传输漏洞
-敏感信息明文传输</description>
-</item>
-<item>
-<title>（CVE-2026-163716）DroneBridge for ESP32 设置接口栈缓冲区溢出漏洞</title>
-<link>https://vip.tophant.com/detail/2138788863903141888</link>
-<guid isPermaLink="false">d0eac7d82db46b3bcf48ae4cda8901d9</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:18 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163716）DroneBridge for ESP32 设置接口栈缓冲区溢出漏洞
-栈溢出</description>
-</item>
-<item>
-<title>CVE-2026-163716 · DroneBridge for ESP32 versions 2.2.0RC1, 2.2.0, 2.2.1, and 2.3.0 before 2.4.0 contain a stack-based buffer overflow in db_param_print_values_to_buffer() in main</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163716</link>
-<guid isPermaLink="false">817334a9f4384be4be065ed889af7e3f</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:18 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-DroneBridge for ESP32 versions 2.2.0RC1, 2.2.0, 2.2.1, and 2.3.0 before 2.4.0 contain a stack-based buffer overflow in db_param_print_values_to_buffer() in main/db_parameters.c. An unauthenticated adjacent-network attacker can submit settings accepted by the existing validators to POST /api/settings that expand to 563 bytes including the terminating '\0' character. db_write_settings_to_nvs() supplies a fixed 512-byte stack buffer, and repeated strcat() calls write 51 bytes beyond its end. This can corrupt stack memory and cause the device to crash or restart. Code execution has not been demonstrated.</description>
-</item>
-<item>
-<title>CVE-2026-163715 · In agno before 2.6.21, when LocalFileSystemTools is included, write_file in libs/agno/agno/tools/local_file_system.py does not resolve the final path and check</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163715</link>
-<guid isPermaLink="false">44000e4941547bc465e8c8c587db844b</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:18 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-In agno before 2.6.21, when LocalFileSystemTools is included, write_file in libs/agno/agno/tools/local_file_system.py does not resolve the final path and check that it remains inside the configured target_directory before writing. The directory argument selects the output directory. A directory value that leaves target_directory can cause the write to occur outside that directory. NOTE: this is only about the directory argument of LocalFileSystemTools.write_file and does not overlap CVE-2026-76832.</description>
-</item>
-<item>
-<title>（CVE-2026-163715）Agno LocalFileSystemTools.write_file 目录参数未校验路径导致可写入目标目录之外</title>
-<link>https://vip.tophant.com/detail/2138788862338666496</link>
-<guid isPermaLink="false">108eb5ccd7215b009ebc85963cb66fd3</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:18 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 低危
-（CVE-2026-163715）Agno LocalFileSystemTools.write_file 目录参数未校验路径导致可写入目标目录之外
-路径遍历</description>
-</item>
-<item>
-<title>CVE-2026-163712 · @green-tea/core before 26.11.0-rc.2 on Node.js does not bound slow request headers, allowing unauthenticated remote attackers to exhaust connections and cause a</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163712</link>
-<guid isPermaLink="false">f35a2a193861568e129b96ed42381b3c</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:17 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-@green-tea/core before 26.11.0-rc.2 on Node.js does not bound slow request headers, allowing unauthenticated remote attackers to exhaust connections and cause a denial of service when the server is exposed without a connection-limiting proxy.</description>
-</item>
-<item>
-<title>CVE-2026-163711 · @green-tea/core before 26.11.0-rc.2, when CORS is configured with origins '*' and credentials enabled, reflects any request Origin with Access-Control-Allow-Cre</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163711</link>
-<guid isPermaLink="false">e3df22b7f460e71e5bb681aa48505037</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:17 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-@green-tea/core before 26.11.0-rc.2, when CORS is configured with origins '*' and credentials enabled, reflects any request Origin with Access-Control-Allow-Credentials: true, allowing any website to make credentialed cross-origin requests and read the responses.</description>
-</item>
-<item>
-<title>CVE-2026-163713 · @green-tea/core before 26.11.0-rc.2 on Node.js does not bound half-open WebSocket connections, allowing unauthenticated remote attackers to exhaust connections</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163713</link>
-<guid isPermaLink="false">e108ccb34373437346d7c684ff4ea485</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:17 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-@green-tea/core before 26.11.0-rc.2 on Node.js does not bound half-open WebSocket connections, allowing unauthenticated remote attackers to exhaust connections and cause a denial of service when the server is exposed without a connection-limiting proxy.</description>
-</item>
-<item>
-<title>（CVE-2026-163714）@green-tea/core 静态文件服务暴露点文件导致敏感文件泄露</title>
-<link>https://vip.tophant.com/detail/2138788861336227840</link>
-<guid isPermaLink="false">ac6ff280ae4d09e7f74990f01d97a3bc</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:17 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163714）@green-tea/core 静态文件服务暴露点文件导致敏感文件泄露
-文件或目录导致信息泄露</description>
-</item>
-<item>
-<title>（CVE-2026-163712）@green-tea/core 未限制慢速请求头导致连接耗尽拒绝服务漏洞</title>
-<link>https://vip.tophant.com/detail/2138788859998244864</link>
-<guid isPermaLink="false">ab4f79fb6fc5f01669f1880f70a7b5e2</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:17 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163712）@green-tea/core 未限制慢速请求头导致连接耗尽拒绝服务漏洞
-资源分配未做限制</description>
-</item>
-<item>
-<title>（CVE-2026-163709）@green-tea/core 将内部错误消息写入 SSE 和 NDJSON 错误帧导致信息泄露</title>
-<link>https://vip.tophant.com/detail/2138788858656067584</link>
-<guid isPermaLink="false">a51fd74e11dd336a030b93ccf8b44a31</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:17 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163709）@green-tea/core 将内部错误消息写入 SSE 和 NDJSON 错误帧导致信息泄露
-错误信息导致信息泄露</description>
-</item>
-<item>
-<title>CVE-2026-163714 · @green-tea/core before 26.11.0-rc.2 serves dotfiles (for example /.env) from the static file root, allowing remote attackers to read sensitive files placed ther</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163714</link>
-<guid isPermaLink="false">a4f126e94425e12a06d86c6796046af6</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:17 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-@green-tea/core before 26.11.0-rc.2 serves dotfiles (for example /.env) from the static file root, allowing remote attackers to read sensitive files placed there.</description>
-</item>
-<item>
-<title>（CVE-2026-163713）@green-tea/core 未限制半开 WebSocket 连接导致拒绝服务漏洞</title>
-<link>https://vip.tophant.com/detail/2138788860472201216</link>
-<guid isPermaLink="false">a3583cb1703de89b90684f29d040e772</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:17 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163713）@green-tea/core 未限制半开 WebSocket 连接导致拒绝服务漏洞
-资源分配未做限制</description>
-</item>
-<item>
-<title>CVE-2026-163709 · @green-tea/core before 26.11.0-rc.2 writes internal error messages into SSE and NDJSON error frames sent to clients, exposing whatever the thrown error containe</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163709</link>
-<guid isPermaLink="false">8f4fd633b9905c77ac867cfca5eec68f</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:17 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-@green-tea/core before 26.11.0-rc.2 writes internal error messages into SSE and NDJSON error frames sent to clients, exposing whatever the thrown error contained.</description>
-</item>
-<item>
-<title>CVE-2026-163710 · @green-tea/core before 26.11.0-rc.2, when trustProxy is enabled, uses the left-most X-Forwarded-For entry as ctx.ip. That entry is client-controlled, so remote</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163710</link>
-<guid isPermaLink="false">4c5fcb1d94175b039a9a139b0c53ab9a</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:17 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-@green-tea/core before 26.11.0-rc.2, when trustProxy is enabled, uses the left-most X-Forwarded-For entry as ctx.ip. That entry is client-controlled, so remote attackers can spoof their IP and bypass IP-based rate limiting, allowlists, and audit logging.</description>
-</item>
-<item>
-<title>（CVE-2026-163711）@green-tea/core CORS 通配符与凭据配置不当导致跨源响应泄露</title>
-<link>https://vip.tophant.com/detail/2138788858815451136</link>
-<guid isPermaLink="false">2ace628da4b86c9de7893e84c8ffdda5</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:17 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163711）@green-tea/core CORS 通配符与凭据配置不当导致跨源响应泄露
-跨域策略配置不当</description>
-</item>
-<item>
-<title>（CVE-2026-163710）@green-tea/core 启用 trustProxy 时通过伪造 X-Forwarded-For 导致 IP 欺骗并绕过限流、白名单和审计日志</title>
-<link>https://vip.tophant.com/detail/2138788856751853568</link>
-<guid isPermaLink="false">05df0d84c428af13be2e9e6051c1a2a5</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:17 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163710）@green-tea/core 启用 trustProxy 时通过伪造 X-Forwarded-For 导致 IP 欺骗并绕过限流、白名单和审计日志
-使用信任度较低的来源</description>
-</item>
-<item>
-<title>（CVE-2026-162959）SourceCodester School Management System 1.0 Reportico组件config.php硬编码凭据漏洞</title>
-<link>https://vip.tophant.com/detail/2138788854411431936</link>
-<guid isPermaLink="false">e882607315dce3a2c1e08c3d552038c5</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:16 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-162959）SourceCodester School Management System 1.0 Reportico组件config.php硬编码凭据漏洞
-硬编码凭据</description>
-</item>
-<item>
-<title>（CVE-2026-163700）LabyMod 4 Windows 未验证 OPEN_BROWSER URL 远程代码执行漏洞</title>
-<link>https://vip.tophant.com/detail/2138788939488694272</link>
-<guid isPermaLink="false">daa51cd7f0e184a0e67bd5315692eeca</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:16 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163700）LabyMod 4 Windows 未验证 OPEN_BROWSER URL 远程代码执行漏洞
-未正确校验输入</description>
-</item>
-<item>
-<title>CVE-2026-163707 · The ammonia crate 4.2.0 before 4.2.9 for Rust allows a panic via deeply nested Cascading Style Sheets (CSS) style rules, because a CSS parser was adopted withou</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163707</link>
-<guid isPermaLink="false">bc2f6af0277fff49fc269195478225ce</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:16 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-The ammonia crate 4.2.0 before 4.2.9 for Rust allows a panic via deeply nested Cascading Style Sheets (CSS) style rules, because a CSS parser was adopted without considering lack of handling of a new possible error condition (TooManyNestedBlocks).</description>
-</item>
-<item>
-<title>（CVE-2026-162960）Linksys RE6700 mod_form.so 中 systemCommand/pingstart 函数存在远程操作系统命令注入漏洞</title>
-<link>https://vip.tophant.com/detail/2138788854818279424</link>
-<guid isPermaLink="false">8d99b644ac2ac5facec63bcffb8f7b66</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:16 GMT</pubDate>
+<title>（CVE-2026-156884）Pexip Infinity 输入验证不当导致远程代码执行或服务中止</title>
+<link>https://vip.tophant.com/detail/2138908189100478464</link>
+<guid isPermaLink="false">78e343a9c5db998af6d39d77b2d92951</guid>
+<pubDate>Fri, 01 Jan 2027 06:41:01 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
 <description>斗象漏洞情报 · 威胁情报 · 严重
-（CVE-2026-162960）Linksys RE6700 mod_form.so 中 systemCommand/pingstart 函数存在远程操作系统命令注入漏洞
-命令注入</description>
+（CVE-2026-156884）Pexip Infinity 输入验证不当导致远程代码执行或服务中止
+越界写入</description>
 </item>
 <item>
-<title>CVE-2026-163708 · @green-tea/core before 26.11.0-rc.2 accepts WebSocket upgrades from any Origin, which allows cross-site WebSocket hijacking: an attacker-controlled page can rea</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163708</link>
-<guid isPermaLink="false">7a128aca5c191b18db31ed84116edd42</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:16 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-@green-tea/core before 26.11.0-rc.2 accepts WebSocket upgrades from any Origin, which allows cross-site WebSocket hijacking: an attacker-controlled page can read data streamed to, and send messages as, a user authenticated by cookies on @Ws routes.</description>
-</item>
-<item>
-<title>CVE-2026-162960 · A security vulnerability has been detected in Linksys RE6700 1.2.07.001. Affected is the function systemCommand/pingstart in the library mod_form.so. The manipu</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162960</link>
-<guid isPermaLink="false">378d48b8f2af78d642367daf488a78b2</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:16 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-A security vulnerability has been detected in Linksys RE6700 1.2.07.001. Affected is the function systemCommand/pingstart in the library mod_form.so. The manipulation of the argument command/ping_times/ping_size leads to os command injection. Remote exploitation of the attack is possible. The exploit has been disclosed publicly and may be used.</description>
-</item>
-<item>
-<title>（CVE-2026-163707）Rust ammonia crate 因未处理 TooManyNestedBlocks 错误导致深层嵌套 CSS 规则引发 panic</title>
-<link>https://vip.tophant.com/detail/2138788857494245376</link>
-<guid isPermaLink="false">246b694237c8916ba4016e93d4e582b9</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:16 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 低危
-（CVE-2026-163707）Rust ammonia crate 因未处理 TooManyNestedBlocks 错误导致深层嵌套 CSS 规则引发 panic
-异常情况检查不正确</description>
-</item>
-<item>
-<title>（CVE-2026-163700）LabyMod 4 Windows 远程代码执行漏洞</title>
-<link>https://vip.tophant.com/detail/2138788952012886016</link>
-<guid isPermaLink="false">1cc6a77ab06c6a82cab7cb277d837cef</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:16 GMT</pubDate>
+<title>（CVE-2026-138584）Pexip Infinity 输入验证不当导致资源耗尽型拒绝服务漏洞</title>
+<link>https://vip.tophant.com/detail/2138908189012398080</link>
+<guid isPermaLink="false">e33ecd19f574a739a0412542adb0eef7</guid>
+<pubDate>Fri, 01 Jan 2027 06:38:28 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
 <description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163700）LabyMod 4 Windows 远程代码执行漏洞
-未正确校验输入</description>
-</item>
-<item>
-<title>CVE-2026-163700 · LabyMod 4 4.0.0 before 4.4.12 on Windows contains a remote code execution vulnerability that allows malicious Minecraft servers to run code by sending unvalidat</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163700</link>
-<guid isPermaLink="false">0af139e0f3c4df1b6e750634cb66d42d</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:16 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-LabyMod 4 4.0.0 before 4.4.12 on Windows contains a remote code execution vulnerability that allows malicious Minecraft servers to run code by sending unvalidated OPEN_BROWSER URLs via the Neo protocol InteractionMenuPacket. Attackers can add an interaction menu entry with a file URI pointing to a remote WebDAV share hosting a .jar payload, executing it through rundll32 url.dll,FileProtocolHandler when clicked.</description>
-</item>
-<item>
-<title>（CVE-2026-163708）@green-tea/core 接受任意 Origin 的 WebSocket 升级导致跨站 WebSocket 劫持漏洞</title>
-<link>https://vip.tophant.com/detail/2138788858324717568</link>
-<guid isPermaLink="false">080ddf9c7ef0df09db2b2c6eb670aaa8</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:16 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163708）@green-tea/core 接受任意 Origin 的 WebSocket 升级导致跨站 WebSocket 劫持漏洞
-WebSocket中缺少来源验证</description>
-</item>
-<item>
-<title>CVE-2026-162959 · A weakness has been identified in SourceCodester School Management System 1.0. This impacts an unknown function of the file /reportico-4.6/projects/admin/config</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162959</link>
-<guid isPermaLink="false">07e8c268218f327977ab9fc22ded9773</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:16 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-A weakness has been identified in SourceCodester School Management System 1.0. This impacts an unknown function of the file /reportico-4.6/projects/admin/config.php of the component Reportico. Executing a manipulation can lead to hard-coded credentials. The attack may be launched remotely. The exploit has been made available to the public and could be used for attacks.</description>
-</item>
-<item>
-<title>CVE-2026-162958 · A security flaw has been discovered in SourceCodester Employee Payslip Generator 1.2.0. This affects the function update_settings_info of the file classes/Syste</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162958</link>
-<guid isPermaLink="false">eede3b9b491bcbb6bf96eacb4947ede7</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:15 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-A security flaw has been discovered in SourceCodester Employee Payslip Generator 1.2.0. This affects the function update_settings_info of the file classes/SystemSettings.php. Performing a manipulation of the argument content results in code injection. The attack may be initiated remotely. The exploit has been released to the public and may be used for attacks.</description>
-</item>
-<item>
-<title>（CVE-2026-162958）SourceCodester Employee Payslip Generator 1.2.0 代码注入漏洞</title>
-<link>https://vip.tophant.com/detail/2138788853379633152</link>
-<guid isPermaLink="false">443387b7908383db48a635633c7ccd5d</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:15 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-162958）SourceCodester Employee Payslip Generator 1.2.0 代码注入漏洞
-注入</description>
-</item>
-<item>
-<title>CVE-2026-162957 · A vulnerability was identified in Qualitor up to 8.24.4.120. The impacted element is an unknown function of the file html/st/stdeslocamento/request/searchContat</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162957</link>
-<guid isPermaLink="false">9ad05058769702f5bd4f2b2c710025e4</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:14 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-A vulnerability was identified in Qualitor up to 8.24.4.120. The impacted element is an unknown function of the file html/st/stdeslocamento/request/searchContato.php of the component Displacement Module. Such manipulation leads to missing authentication. The attack can be launched remotely. Upgrading to version 8.24.4.121 is sufficient to resolve this issue. The affected component should be upgraded. This CVE was requested by the vendor.</description>
-</item>
-<item>
-<title>（CVE-2026-162957）Qualitor位移模块searchContato.php缺少身份验证漏洞</title>
-<link>https://vip.tophant.com/detail/2138788853081837568</link>
-<guid isPermaLink="false">34a610fdb712f05f1a990e5ac27b5642</guid>
-<pubDate>Thu, 31 Dec 2026 23:18:14 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-162957）Qualitor位移模块searchContato.php缺少身份验证漏洞
-失效的身份认证</description>
-</item>
-<item>
-<title>CVE-2026-163697 · QuantumNous New API 0.10.8-alpha.1 before 1.0.0-rc.53 contains a quota bypass vulnerability in PostConsumeUserSubscriptionDelta that rejects overrunning settlem</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163697</link>
-<guid isPermaLink="false">bf8cc6b241e1d487caaf862bd1e23338</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:19 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-QuantumNous New API 0.10.8-alpha.1 before 1.0.0-rc.53 contains a quota bypass vulnerability in PostConsumeUserSubscriptionDelta that rejects overrunning settlement deltas while requests still succeed. Authenticated users with an active subscription can send a request costing more than the remaining allowance, avoiding charges and obtaining unbilled usage until expiration.</description>
-</item>
-<item>
-<title>CVE-2026-163698 · Krayin CRM before 2.2.9 contains a stored cross-site scripting vulnerability that allows authenticated users with activities.create permission to upload HTML or</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163698</link>
-<guid isPermaLink="false">a030165500b1a54670bc2f48859e565e</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:19 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Krayin CRM before 2.2.9 contains a stored cross-site scripting vulnerability that allows authenticated users with activities.create permission to upload HTML or SVG attachments containing JavaScript. Attackers can share the same-origin attachment URL so the script executes in the session of any user, including administrators, who opens it.</description>
-</item>
-<item>
-<title>（CVE-2026-163697）QuantumNous New API 用户订阅配额绕过漏洞</title>
-<link>https://vip.tophant.com/detail/2138788848807841792</link>
-<guid isPermaLink="false">8cce39f2549c4b1dbc26755ac3fe1e99</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:19 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163697）QuantumNous New API 用户订阅配额绕过漏洞
-检测到错误状态但未采取行动</description>
-</item>
-<item>
-<title>（CVE-2026-163696）OpenPanel 日志脱敏不完整导致敏感信息泄露漏洞</title>
-<link>https://vip.tophant.com/detail/2138788848690401280</link>
-<guid isPermaLink="false">4f9f8e11a93f8079f9ff7069525f3648</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:19 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 低危
-（CVE-2026-163696）OpenPanel 日志脱敏不完整导致敏感信息泄露漏洞
-日志文件中包含敏感信息</description>
-</item>
-<item>
-<title>CVE-2026-163696 · OpenPanel before 3.35.5 contains a sensitive information exposure vulnerability because log redaction checks only object keys, leaving __path, __referrer and ot</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163696</link>
-<guid isPermaLink="false">31d3bd2bcad16ec67b34b2a725456a1d</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:19 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-OpenPanel before 3.35.5 contains a sensitive information exposure vulnerability because log redaction checks only object keys, leaving __path, __referrer and other payload values unsanitized. Anyone with log read access can obtain visitor IP addresses, user agents and custom properties, plus password-reset tokens and OAuth codes carried in tracked URLs.</description>
-</item>
-<item>
-<title>CVE-2026-163699 · Krayin CRM before 2.2.9 contains a privilege escalation vulnerability that allows non-administrator users to create accounts exceeding their own data scope via</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163699</link>
-<guid isPermaLink="false">10127f1646025e388a306d878642164f</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:19 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Krayin CRM before 2.2.9 contains a privilege escalation vulnerability that allows non-administrator users to create accounts exceeding their own data scope via Settings UserController store(). Attackers with user-management permission can omit view_permission to obtain the default global scope or supply foreign groups[] entries to access other groups' records.</description>
-</item>
-<item>
-<title>（CVE-2026-163699）Krayin CRM 用户管理数据范围越权导致权限提升漏洞</title>
-<link>https://vip.tophant.com/detail/2138788852763070464</link>
-<guid isPermaLink="false">08353ae95a3443612846fce39a54e33e</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:19 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163699）Krayin CRM 用户管理数据范围越权导致权限提升漏洞
-权限管理不当</description>
-</item>
-<item>
-<title>（CVE-2026-163698）Krayin CRM 2.2.9之前版本存储型跨站脚本漏洞</title>
-<link>https://vip.tophant.com/detail/2138788852326862848</link>
-<guid isPermaLink="false">056a7a5b5c99ec6ab015540917c51167</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:19 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163698）Krayin CRM 2.2.9之前版本存储型跨站脚本漏洞
-跨站脚本攻击</description>
-</item>
-<item>
-<title>CVE-2026-163685 · bincode-next through 3.2.1 contains a memory allocation with excessive size value vulnerability in the HashMap and HashSet Decode and BorrowDecode implementatio</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163685</link>
-<guid isPermaLink="false">fdf30cf0323a7ee3350d78257a39ed90</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:18 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-bincode-next through 3.2.1 contains a memory allocation with excessive size value vulnerability in the HashMap and HashSet Decode and BorrowDecode implementations in src/features/impl_std.rs. Attackers can supply input encoding an untrusted element count such as usize::MAX, which is passed to with_capacity_and_hasher() without limits, causing a panic or excessive allocation that terminates the process.</description>
-</item>
-<item>
-<title>CVE-2026-163694 · Kilo CLI before 7.4.1 contains a hard-coded credentials vulnerability that allows attackers to authenticate to the background daemon's agent API using the publi</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163694</link>
-<guid isPermaLink="false">ae74ebea71d29a2cb2e09bdee619ad9b</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:18 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Kilo CLI before 7.4.1 contains a hard-coded credentials vulnerability that allows attackers to authenticate to the background daemon's agent API using the public kilo:kilo HTTP Basic credential on loopback ports 4097-4116. Attackers can use a malicious web page with DNS rebinding to reach the daemon, approve all tool permissions, and run shell commands as the local user.</description>
-</item>
-<item>
-<title>（CVE-2026-163694）Kilo CLI 后台守护进程硬编码凭据漏洞可致通过DNS重绑定执行任意命令</title>
-<link>https://vip.tophant.com/detail/2138788848484880384</link>
-<guid isPermaLink="false">944517679f77751fd43b866223a97b69</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:18 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163694）Kilo CLI 后台守护进程硬编码凭据漏洞可致通过DNS重绑定执行任意命令
-使用硬编码凭据</description>
-</item>
-<item>
-<title>CVE-2026-163686 · sandboxd 0.1.0 before 0.3.1 contains an improper link resolution vulnerability in v1ListFiles(), v1FileContent() and v1Export() that only validate paths lexical</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163686</link>
-<guid isPermaLink="false">822e3afe44c245733f8891128e69e2e5</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:18 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-sandboxd 0.1.0 before 0.3.1 contains an improper link resolution vulnerability in v1ListFiles(), v1FileContent() and v1Export() that only validate paths lexically in safeJoin(). Code inside a sandbox can create workspace symlinks to host paths, then request the files/content or export endpoints to read control-plane secrets and other sandboxes' files.</description>
-</item>
-<item>
-<title>（CVE-2026-163695）LabyMod Server API 未校验集合长度导致的内存耗尽拒绝服务漏洞</title>
-<link>https://vip.tophant.com/detail/2138788848593932288</link>
-<guid isPermaLink="false">7e972d492df20924d773dc5556456d81</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:18 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163695）LabyMod Server API 未校验集合长度导致的内存耗尽拒绝服务漏洞
-内存分配控制不当</description>
-</item>
-<item>
-<title>CVE-2026-163684 · AgentBox before 0.39.0 contains an argument injection vulnerability in the relay's handleGitRpc() function that allows code inside a box to execute host command</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163684</link>
-<guid isPermaLink="false">666b55ee78a1591b91c8ab31d5e0fc58</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:18 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-AgentBox before 0.39.0 contains an argument injection vulnerability in the relay's handleGitRpc() function that allows code inside a box to execute host commands via unsanitized git remote values. Attackers, including prompt-injected coding agents, can send a git.fetch or git.push remote beginning with a dash to run commands on the host as the AgentBox user.</description>
-</item>
-<item>
-<title>（CVE-2026-163684）AgentBox 0.39.0 之前版本 relay handleGitRpc() 参数注入导致主机命令执行漏洞</title>
-<link>https://vip.tophant.com/detail/2138788890318868480</link>
-<guid isPermaLink="false">450614fa12f7766b0a191b76828444c5</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:18 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163684）AgentBox 0.39.0 之前版本 relay handleGitRpc() 参数注入导致主机命令执行漏洞
-参数注入</description>
-</item>
-<item>
-<title>（CVE-2026-163686）sandboxd 符号链接解析不当导致宿主机敏感文件与其他沙箱文件读取漏洞</title>
-<link>https://vip.tophant.com/detail/2138788848463908864</link>
-<guid isPermaLink="false">3f454fc521a980a5f1785a54200d3a51</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:18 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163686）sandboxd 符号链接解析不当导致宿主机敏感文件与其他沙箱文件读取漏洞
-后置链接</description>
-</item>
-<item>
-<title>（CVE-2026-163684）AgentBox 0.39.0之前版本handleGitRpc()参数注入导致主机命令执行</title>
-<link>https://vip.tophant.com/detail/2138788908970938368</link>
-<guid isPermaLink="false">3c444f21bc84a216ac9334ef25d48ffb</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:18 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163684）AgentBox 0.39.0之前版本handleGitRpc()参数注入导致主机命令执行
-参数注入</description>
-</item>
-<item>
-<title>CVE-2026-163695 · LabyMod Server API (labymod4-server-api) before 1.0.14 contains a denial of service vulnerability that allows connected clients to exhaust server memory by decl</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163695</link>
-<guid isPermaLink="false">24eee5a8e284d5689158e78a7e1c2ab6</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:18 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-LabyMod Server API (labymod4-server-api) before 1.0.14 contains a denial of service vulnerability that allows connected clients to exhaust server memory by declaring unchecked collection lengths. Attackers can repeatedly send crafted serverbound Neo packets on the labymod:neo channel with lengths near Integer.MAX_VALUE, forcing multi-gigabyte allocations in readList, readSet, and readArray.</description>
-</item>
-<item>
-<title>（CVE-2026-163685）bincode-next HashMap和HashSet解码实现中的过度内存分配漏洞</title>
-<link>https://vip.tophant.com/detail/2138788848359051264</link>
-<guid isPermaLink="false">06b5bc46ba4ab14c645f1d461101becf</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:18 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163685）bincode-next HashMap和HashSet解码实现中的过度内存分配漏洞
-内存分配控制不当</description>
-</item>
-<item>
-<title>（CVE-2026-163667）Radware AppWall 网页生成期间输入未正确中和导致跨站脚本漏洞</title>
-<link>https://vip.tophant.com/detail/2138788848157724675</link>
-<guid isPermaLink="false">fd7b41cb6342081fef0379fd06e7112d</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:17 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163667）Radware AppWall 网页生成期间输入未正确中和导致跨站脚本漏洞
-跨站脚本攻击</description>
-</item>
-<item>
-<title>CVE-2026-163680 · Blood before 0.0.27 contains an incorrect authorization vulnerability in @deriver capability ceiling enforcement that ignores non-stdlib packages in the deriver</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163680</link>
-<guid isPermaLink="false">f1dd9d39bd763368b48b457646d9d87b</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:17 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Blood before 0.0.27 contains an incorrect authorization vulnerability in @deriver capability ceiling enforcement that ignores non-stdlib packages in the deriver's transitive execution cone. Attackers publishing a dependency declared with caps: [] can route derived code through @inline spliced helpers, constants, or generated helpers to exercise the consuming package's capabilities.</description>
-</item>
-<item>
-<title>（CVE-2026-163680）Blood @deriver 能力上限校验不当导致越权执行漏洞</title>
-<link>https://vip.tophant.com/detail/2138788848157724673</link>
-<guid isPermaLink="false">f1026cf5c40ee75059608c36909c8270</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:17 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163680）Blood @deriver 能力上限校验不当导致越权执行漏洞
-授权不当</description>
-</item>
-<item>
-<title>CVE-2026-163683 · aioquic before 1.11.0 contains an insufficient verification of data authenticity vulnerability in QuicConnection._handle_crypto_frame() that passes CRYPTO frame</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163683</link>
-<guid isPermaLink="false">e65e599dce8dd4f59ec1d47a5b499d1b</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:17 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-aioquic before 1.11.0 contains an insufficient verification of data authenticity vulnerability in QuicConnection._handle_crypto_frame() that passes CRYPTO frame data to TLS without checking encryption level. On-path attackers can derive Initial keys and append a forged Initial packet carrying a NewSessionTicket, causing clients to store it, enabling connection linking and defeating session resumption and 0-RTT.</description>
-</item>
-<item>
-<title>CVE-2026-163668 · Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in 7Twenty 7Twenty Bot.</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163668</link>
-<guid isPermaLink="false">da2dcbc89b1440a11d7865f871599e6e</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:17 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in 7Twenty 7Twenty Bot.
-
-This issue affects 7Twenty Bot.</description>
-</item>
-<item>
-<title>（CVE-2026-163681）Blood 0.0.27之前版本bproto生成Protobuf解码器map字段低效算法复杂度导致CPU耗尽漏洞</title>
-<link>https://vip.tophant.com/detail/2138788848157724674</link>
-<guid isPermaLink="false">8a808d22403d1bfef2e118385b56b86d</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:17 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163681）Blood 0.0.27之前版本bproto生成Protobuf解码器map字段低效算法复杂度导致CPU耗尽漏洞
+（CVE-2026-138584）Pexip Infinity 输入验证不当导致资源耗尽型拒绝服务漏洞
 算法低效导致性能损耗</description>
 </item>
 <item>
-<title>（CVE-2026-163668）7Twenty Bot 跨站脚本漏洞</title>
-<link>https://vip.tophant.com/detail/2138788848157724672</link>
-<guid isPermaLink="false">7b37bfc187ed657845c0f47430fb2d14</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:17 GMT</pubDate>
+<title>（CVE-2026-111860）Cyrus IMAP Sieve脚本存储目录遍历漏洞</title>
+<link>https://vip.tophant.com/detail/2138908188957872129</link>
+<guid isPermaLink="false">6a94499708dd7a36212259d4822924a3</guid>
+<pubDate>Fri, 01 Jan 2027 06:34:10 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
 <description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163668）7Twenty Bot 跨站脚本漏洞
-跨站脚本攻击</description>
+（CVE-2026-111860）Cyrus IMAP Sieve脚本存储目录遍历漏洞
+路径遍历：'../filedir'</description>
 </item>
 <item>
-<title>CVE-2026-163681 · Blood before 0.0.27 contains an inefficient algorithmic complexity vulnerability in bproto-generated protobuf decoders for map fields that linearly scan prior e</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163681</link>
-<guid isPermaLink="false">7502dfd089cf0ab5eb99e62d75871503</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:17 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Blood before 0.0.27 contains an inefficient algorithmic complexity vulnerability in bproto-generated protobuf decoders for map fields that linearly scan prior entries for each key. Unauthenticated remote attackers can send a small protobuf or gRPC message with many distinct map keys to cause O(n^2) comparisons and stall server workers through CPU exhaustion.</description>
-</item>
-<item>
-<title>CVE-2026-163667 · Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in Radware AppWall.</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163667</link>
-<guid isPermaLink="false">6cfc426c20d0ef848a3a5085d291add1</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:17 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in Radware AppWall.
-
-This issue affects AppWall: before 2025-09-27.</description>
-</item>
-<item>
-<title>（CVE-2026-163682）MCP Registry 授权不当导致命名空间接管漏洞</title>
-<link>https://vip.tophant.com/detail/2138788848249999360</link>
-<guid isPermaLink="false">15c2e338f5eb9839c73a8a3fbe781f49</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:17 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163682）MCP Registry 授权不当导致命名空间接管漏洞
-授权不当</description>
-</item>
-<item>
-<title>CVE-2026-163682 · MCP Registry 0.0.1 before 1.8.44 contains an incorrect authorization vulnerability that allows attackers to take over namespaces by registering released GitHub</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163682</link>
-<guid isPermaLink="false">14139d684965c3b37af5e7b883813752</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:17 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-MCP Registry 0.0.1 before 1.8.44 contains an incorrect authorization vulnerability that allows attackers to take over namespaces by registering released GitHub user or organization logins. ExchangeToken() and buildPermissions() in github_at.go grant io.github.&lt;login&gt;/* publish rights without binding to numeric account IDs, letting attackers publish, edit, or change status of the former owner's server entries.</description>
-</item>
-<item>
-<title>（CVE-2026-163683）aioquic 未校验 CRYPTO 帧加密级别导致伪造 NewSessionTicket 与会话恢复破坏漏洞</title>
-<link>https://vip.tophant.com/detail/2138788848304525312</link>
-<guid isPermaLink="false">127359f7dc9a5d76846af790f26285be</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:17 GMT</pubDate>
+<title>（CVE-2026-111859）Cyrus IMAP JMAP Mailbox/set shareWith 处理程序权限校验缺失导致共享邮箱权限越权修改</title>
+<link>https://vip.tophant.com/detail/2138908188957872128</link>
+<guid isPermaLink="false">53a3ea37f04e21122b85f24c027e803a</guid>
+<pubDate>Fri, 01 Jan 2027 06:32:06 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
 <description>斗象漏洞情报 · 威胁情报 · 低危
-（CVE-2026-163683）aioquic 未校验 CRYPTO 帧加密级别导致伪造 NewSessionTicket 与会话恢复破坏漏洞
-未正确验证数据有效性</description>
+（CVE-2026-111859）Cyrus IMAP JMAP Mailbox/set shareWith 处理程序权限校验缺失导致共享邮箱权限越权修改
+授权不当</description>
 </item>
 <item>
-<title>（CVE-2026-162954）Concert Management System Staff Manager Interface 缺少身份验证漏洞</title>
-<link>https://vip.tophant.com/detail/2138788848187084801</link>
-<guid isPermaLink="false">cd799375d000ff4150da2902b6bb2b71</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:16 GMT</pubDate>
+<title>（CVE-2026-111857）Cyrus IMAP message_guid_decode 栈缓冲区溢出漏洞</title>
+<link>https://vip.tophant.com/detail/2138908188962066432</link>
+<guid isPermaLink="false">473a4cdfd3d9d6643782eaa7bb1530b4</guid>
+<pubDate>Fri, 01 Jan 2027 06:29:39 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
 <description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-162954）Concert Management System Staff Manager Interface 缺少身份验证漏洞
-失效的身份认证</description>
+（CVE-2026-111857）Cyrus IMAP message_guid_decode 栈缓冲区溢出漏洞
+栈溢出</description>
 </item>
 <item>
-<title>CVE-2026-162956 · A vulnerability was determined in code-projects Concert Management System 1.0. The affected element is an unknown function of the file searchvendorresult.php. T</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162956</link>
-<guid isPermaLink="false">c3c79718d325b72d313fbfb13cbfa6ad</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:16 GMT</pubDate>
+<title>Ransomware Group Paradox Hits: Carter Ledyard and Milburn</title>
+<link>https://www.hookphish.com/blog/ransomware-group-paradox-hits-carter-ledyard-and-milburn/</link>
+<guid isPermaLink="false">26dcc98470d5488903aa89428092f9e4</guid>
+<pubDate>Fri, 01 Jan 2027 05:40:36 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, Carter Ledyard &amp; Milburn — an organization based in US — has fallen victim to a ransomware attack…
+The post Ransomware Group Paradox Hits: Carter Ledyard and Milburn appeared first on HookPhish.</description>
+</item>
+<item>
+<title>Ransomware Group Wasp Hits: Cabrini Health</title>
+<link>https://www.hookphish.com/blog/ransomware-group-wasp-hits-cabrini-health/</link>
+<guid isPermaLink="false">b672425e6df637408ddfa368891cc9a5</guid>
+<pubDate>Fri, 01 Jan 2027 04:50:13 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, Cabrini Health — an organization based in AU — has fallen victim to a ransomware attack conducted by…
+The post Ransomware Group Wasp Hits: Cabrini Health appeared first on HookPhish.</description>
+</item>
+<item>
+<title>Ransomware Group Wasp Hits: Volvo Car Retail Solutions (TACDIS)</title>
+<link>https://www.hookphish.com/blog/ransomware-group-wasp-hits-volvo-car-retail-solutions-tacdis/</link>
+<guid isPermaLink="false">6fbcadce5b49eec43c8a640ecf47d592</guid>
+<pubDate>Fri, 01 Jan 2027 04:50:09 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, Volvo Car Retail Solutions (TACDIS) — an organization based in SE — has fallen victim to a ransomware…
+The post Ransomware Group Wasp Hits: Volvo Car Retail Solutions (TACDIS) appeared first on Hook</description>
+</item>
+<item>
+<title>CVE-2026-163790 · Unreal Commander before 4.21 build 1761 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded ar</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163790</link>
+<guid isPermaLink="false">ce0906d75470b70f599e07f5e1f1e5cc</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:47 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Unreal Commander before 4.21 build 1761 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files. Attackers can persuade victims to extract a crafted downloaded archive so contained executables or scripts run without SmartScreen or Mark-of-the-Web warnings.</description>
+</item>
+<item>
+<title>CVE-2026-163787 · fman through 1.7.5 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted f</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163787</link>
+<guid isPermaLink="false">cd93fb364ee1e6acc8e9cc9c190e4fb2</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:47 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+fman through 1.7.5 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files. Attackers can persuade victims to extract a downloaded archive with fman or its unpack command so contained executables run without SmartScreen warnings.</description>
+</item>
+<item>
+<title>CVE-2027-26554 · PyScada through 0.8.3 contains a missing authorization vulnerability in form_read_all_task that allows authenticated low-privileged users to bypass group displa</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2027-26554</link>
+<guid isPermaLink="false">cbd81e4eff704da790ab7ae75a434f87</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:47 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+PyScada through 0.8.3 contains a missing authorization vulnerability in form_read_all_task that allows authenticated low-privileged users to bypass group display permissions. Attackers can send POST requests to /form/read_all_task/ to queue DeviceReadTask entries against every configured SCADA/PLC device without read permission.</description>
+</item>
+<item>
+<title>CVE-2026-163788 · WinNc through 11.7.0.0 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extract</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163788</link>
+<guid isPermaLink="false">5f6d36029f4bac5497def9bff116e700</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:47 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+WinNc through 11.7.0.0 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files. Attackers can persuade victims to extract a crafted downloaded archive so contained executables or scripts run without SmartScreen or Mark-of-the-Web warnings.</description>
+</item>
+<item>
+<title>CVE-2026-163789 · Sigma File Manager 2.0.0-beta.3 before 2.4.0 on Windows contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web via ZIP extracti</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163789</link>
+<guid isPermaLink="false">50866b3f9497137df3bb563430b16f22</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:47 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Sigma File Manager 2.0.0-beta.3 before 2.4.0 on Windows contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web via ZIP extraction. The extraction routine in src-tauri/src/archive/extract.rs omits Zone.Identifier streams, so extracted executables or scripts run without SmartScreen or Mark-of-the-Web warnings.</description>
+</item>
+<item>
+<title>（CVE-2027-26554）PyScada form_read_all_task 缺少授权导致低权限用户绕过组显示权限并排队读取所有配置设备</title>
+<link>https://vip.tophant.com/detail/2138849228548608000</link>
+<guid isPermaLink="false">423b13be1bdf419c3049e607c2f79d05</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:47 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2027-26554）PyScada form_read_all_task 缺少授权导致低权限用户绕过组显示权限并排队读取所有配置设备
+缺少授权</description>
+</item>
+<item>
+<title>CVE-2026-163785 · Altap Salamander (Open Salamander) through 4.0 on Windows contains a protection mechanism failure that omits the Zone.Identifier stream when CZipUnpack::SafeCre</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163785</link>
+<guid isPermaLink="false">c9ce38565280620a312caf9d5d0f2bb4</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:46 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Altap Salamander (Open Salamander) through 4.0 on Windows contains a protection mechanism failure that omits the Zone.Identifier stream when CZipUnpack::SafeCreateCFile() extracts archive files. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, Open File security warnings or Office Protected View.</description>
+</item>
+<item>
+<title>CVE-2026-163783 · UltraISO through 9.76 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting the Zone.Identifier stream from extrac</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163783</link>
+<guid isPermaLink="false">93875616ba65976f7ebfb49f17f43c41</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:46 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+UltraISO through 9.76 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting the Zone.Identifier stream from extracted files. Attackers can deliver executables, scripts or Office documents inside a downloaded ISO image that open without SmartScreen, security warnings or Protected View.</description>
+</item>
+<item>
+<title>CVE-2026-163784 · Double Commander before 1.2.13 on Windows contains a protection mechanism failure that drops the Zone.Identifier stream when TWcxArchiveCopyOutOperation.MainExe</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163784</link>
+<guid isPermaLink="false">656675349ddf777d8343b19ca8ba6f2b</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:46 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Double Commander before 1.2.13 on Windows contains a protection mechanism failure that drops the Zone.Identifier stream when TWcxArchiveCopyOutOperation.MainExecute() extracts archive entries. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, Open File warnings or Office Protected View.</description>
+</item>
+<item>
+<title>CVE-2026-163786 · Power Software WinArchiver through 6.3.0.0 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163786</link>
+<guid isPermaLink="false">0ca956412228b6e058361f0ea45abb8b</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:46 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Power Software WinArchiver through 6.3.0.0 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files. Attackers can persuade victims to extract a crafted downloaded archive so contained executables or scripts run without SmartScreen or Mark-of-the-Web warnings.</description>
+</item>
+<item>
+<title>CVE-2026-163780 · Multi Commander through 16.6.0.3245 contains a protection mechanism failure that omits the Zone.Identifier alternate data stream when extracting files from down</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163780</link>
+<guid isPermaLink="false">df3bce7a23eef99cdbfef57b36998399</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:45 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Multi Commander through 16.6.0.3245 contains a protection mechanism failure that omits the Zone.Identifier alternate data stream when extracting files from downloaded archives. Attackers can deliver executables, scripts or Office documents inside archives that open without SmartScreen, Open File warnings or Office Protected View.</description>
+</item>
+<item>
+<title>CVE-2026-163779 · Ouch through 0.8.3 on Windows contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting Zone.Identifier streams on ext</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163779</link>
+<guid isPermaLink="false">b3ed3198d55a6ff31fdbf60a7b67afa9</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:45 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Ouch through 0.8.3 on Windows contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting Zone.Identifier streams on extracted files. Attackers can deliver executables, scripts or Office documents inside downloaded zip, tar, 7z or rar archives that open without SmartScreen, security warnings or Protected View.</description>
+</item>
+<item>
+<title>CVE-2026-163777 · 360 Zip for Windows through 1.0.0.1041 contains a protection mechanism failure that fails to propagate the Zone.Identifier alternate data stream to extracted fi</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163777</link>
+<guid isPermaLink="false">b2d6029cccb4339661734ef8c217ac23</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:45 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+360 Zip for Windows through 1.0.0.1041 contains a protection mechanism failure that fails to propagate the Zone.Identifier alternate data stream to extracted files. Attackers can persuade users to extract a downloaded archive so contained executables, scripts or Office documents open without SmartScreen, Open File warnings or Protected View.</description>
+</item>
+<item>
+<title>CVE-2026-163778 · Mholt archiver (arc) through 3.5.1 on Windows contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting Zone.Identifie</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163778</link>
+<guid isPermaLink="false">9119ac5bcf2b230649a423270ab68010</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:45 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Mholt archiver (arc) through 3.5.1 on Windows contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting Zone.Identifier streams on extracted files. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, Open File warnings or Office Protected View after extraction.</description>
+</item>
+<item>
+<title>CVE-2026-163781 · muCommander through 1.6.2-1 on Windows contains a protection mechanism failure that drops Mark-of-the-Web when UnpackJob.processFile() extracts archive entries</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163781</link>
+<guid isPermaLink="false">8542b020c201223899e08df9138bbec8</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:45 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+muCommander through 1.6.2-1 on Windows contains a protection mechanism failure that drops Mark-of-the-Web when UnpackJob.processFile() extracts archive entries without propagating Zone.Identifier streams. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, security warnings or Office Protected View after extraction.</description>
+</item>
+<item>
+<title>CVE-2026-163782 · PowerISO through 9.5 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting the Zone.Identifier stream on extracted</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163782</link>
+<guid isPermaLink="false">721b224223a814db9c970ce4da6976ff</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:45 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+PowerISO through 9.5 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting the Zone.Identifier stream on extracted files. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, security warnings or Office Protected View.</description>
+</item>
+<item>
+<title>CVE-2026-163774 · Files through 4.4 contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files in Stor</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163774</link>
+<guid isPermaLink="false">e704d40e734f383819aa91c0b5ffb93c</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:44 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Files through 4.4 contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files in StorageArchiveService.cs and ZipStorageFile. Attackers can persuade users to extract a crafted archive so contained executables, scripts or Office documents open without SmartScreen, security warnings or Protected View.</description>
+</item>
+<item>
+<title>CVE-2026-163775 · ExtractNow for Windows through 4.8.3.0 contains a protection mechanism failure that fails to propagate the Zone.Identifier alternate data stream from downloaded</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163775</link>
+<guid isPermaLink="false">c51ce4e47da39d2634479c001f5ca881</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:44 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+ExtractNow for Windows through 4.8.3.0 contains a protection mechanism failure that fails to propagate the Zone.Identifier alternate data stream from downloaded archives to extracted files. Attackers can persuade users to extract crafted archives so contained executables, scripts, or Office documents open without SmartScreen, Open File warnings, or Protected View checks.</description>
+</item>
+<item>
+<title>CVE-2026-163772 · Cram for Windows 1.0.0 before 2.0.2 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by not propagating Zone.Identifier s</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163772</link>
+<guid isPermaLink="false">6032f63cf92e3a9963a606c8d8247eaa</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:44 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Cram for Windows 1.0.0 before 2.0.2 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by not propagating Zone.Identifier streams to extracted files. Attackers can persuade users to extract crafted archives with cram x, cram-extract or self-extractors, causing contained executables or documents to open without SmartScreen or Protected View warnings.</description>
+</item>
+<item>
+<title>CVE-2026-163776 · TUGZip for Windows through 3.5.0.0 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by not propagating the Zone.Identifie</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163776</link>
+<guid isPermaLink="false">1b5794963dc9f3fa90e26516ca3c7387</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:44 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+TUGZip for Windows through 3.5.0.0 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by not propagating the Zone.Identifier stream to extracted files. Attackers can persuade users to extract a downloaded archive so contained executables, scripts or Office documents open without SmartScreen, Open File warnings or Protected View checks.</description>
+</item>
+<item>
+<title>CVE-2026-163773 · Cram for macOS 1.0.0 before 2.0.0 contains a protection mechanism failure that fails to propagate the com.apple.quarantine extended attribute from downloaded ar</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163773</link>
+<guid isPermaLink="false">1ae14b5bf2947d9d4d0f07b1573f8beb</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:44 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Cram for macOS 1.0.0 before 2.0.0 contains a protection mechanism failure that fails to propagate the com.apple.quarantine extended attribute from downloaded archives to extracted files. Attackers can persuade users to extract archives with cram x, cram-extract, or a Cram self-extractor to launch contained applications or scripts without Gatekeeper checks.</description>
+</item>
+<item>
+<title>CVE-2026-163771 · OfficeCLI before 1.0.169 contains a server-side request forgery vulnerability in SsrfGuard.IsPublicAddress() that allows attackers to bypass the guard using IPv</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163771</link>
+<guid isPermaLink="false">f0595a52ae57f03377b9251bea4f001b</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:43 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+OfficeCLI before 1.0.169 contains a server-side request forgery vulnerability in SsrfGuard.IsPublicAddress() that allows attackers to bypass the guard using IPv4-embedding IPv6 addresses. Attackers can supply NAT64, 6to4 or IPv4-compatible addresses in the picture, data, media or model3d properties to reach internal IPv4 hosts and embed responses in output documents.</description>
+</item>
+<item>
+<title>CVE-2026-163769 · Scrapy before 2.20.0 contains a server-side request forgery vulnerability that allows attackers controlling a crawled website to trigger non-HTTP requests via S</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163769</link>
+<guid isPermaLink="false">6663fe146d21f6a26697411eed06c6ab</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:43 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Scrapy before 2.20.0 contains a server-side request forgery vulnerability that allows attackers controlling a crawled website to trigger non-HTTP requests via SitemapSpider._parse_sitemap() and LinkExtractor. Attackers can list file://, ftp://, or s3:// URLs in robots.txt or sitemaps to read local files, leak FTP_USER and FTP_PASSWORD credentials, or send AWS-signed requests to attacker buckets.</description>
+</item>
+<item>
+<title>CVE-2026-163770 · fastavro before 1.16.0 contains an allocation of resources without limits vulnerability in read_array() that trusts the 64-bit block count from Avro data. Attac</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163770</link>
+<guid isPermaLink="false">595d15a6338dac3cc1a98c0e916cdb9b</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:43 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+fastavro before 1.16.0 contains an allocation of resources without limits vulnerability in read_array() that trusts the 64-bit block count from Avro data. Attackers can supply a few-byte payload with null or fieldless record array items via schemaless_reader() or reader() to exhaust memory and cause denial of service.</description>
+</item>
+<item>
+<title>CVE-2026-163768 · WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive authentication attempts vulnerability that allows unauthenticated attackers to take</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163768</link>
+<guid isPermaLink="false">96c8d7754f50818bc6151e018f9bd250</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:42 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 严重
+WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive authentication attempts vulnerability that allows unauthenticated attackers to take over client accounts by brute-forcing six-digit reset tokens. Attackers knowing a client's email can request a token, guess all values via /client/api/resetPassword, reset the password and TOTP secret, and read WireGuard private keys.</description>
+</item>
+<item>
+<title>CVE-2026-163765 · TickerQ.Dashboard before 8.6.1, 9.6.1, 10.6.1 and 11.6.1 contains a race condition in TickerQNotificationHub.OnConnectedAsync() that lets unauthenticated attack</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163765</link>
+<guid isPermaLink="false">93d0aeeb7a9ece31d9686924ae084286</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:42 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+TickerQ.Dashboard before 8.6.1, 9.6.1, 10.6.1 and 11.6.1 contains a race condition in TickerQNotificationHub.OnConnectedAsync() that lets unauthenticated attackers receive dashboard broadcasts before authentication completes. Attackers can open connections to the notification hub to capture Clients.All broadcasts, including UpdateHostExceptionNotification with full scheduler exception text, ticker ids, and host status.</description>
+</item>
+<item>
+<title>CVE-2026-163766 · Duende IdentityServer 8.0.0 before 8.0.11 contains an improper signature verification vulnerability in Saml2RedirectBinding.CheckSignature() that mishandles '='</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163766</link>
+<guid isPermaLink="false">496b8d4c9e03bcf0e2cbcf901965f6e7</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:42 GMT</pubDate>
 <category>漏洞库</category>
 <category>NVD</category>
 <description>NVD · 漏洞库 · 低危
-A vulnerability was determined in code-projects Concert Management System 1.0. The affected element is an unknown function of the file searchvendorresult.php. This manipulation of the argument Name causes cross site scripting. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized.</description>
+Duende IdentityServer 8.0.0 before 8.0.11 contains an improper signature verification vulnerability in Saml2RedirectBinding.CheckSignature() that mishandles '=' characters in query parameters. Attackers can append '=' and arbitrary text to the RelayState of a signed single logout request, causing IdentityServer to return the altered RelayState in a LogoutResponse signed with its own key.</description>
 </item>
 <item>
-<title>（CVE-2026-162953）code-projects Concert Management System 1.0 login_check.php 参数 id/password SQL注入漏洞</title>
-<link>https://vip.tophant.com/detail/2138788848187084802</link>
-<guid isPermaLink="false">bcc3a3c1bdcb3fd2ae1fdc8b41dc4405</guid>
-<pubDate>Thu, 31 Dec 2026 22:19:16 GMT</pubDate>
+<title>CVE-2026-163767 · files-sdk before 3.3.1 contains an improper case sensitivity handling vulnerability in resolvedKeySegments() that allows authenticated gateway clients to bypass</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163767</link>
+<guid isPermaLink="false">359389094c53e4d9680617d231ed4328</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:42 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+files-sdk before 3.3.1 contains an improper case sensitivity handling vulnerability in resolvedKeySegments() that allows authenticated gateway clients to bypass reserved folder restrictions by using Unicode key spellings. Attackers can use a long s (U+017F) or soft hyphen (U+00AD) to reach .trash, .versions, or .dedup folders on APFS or casefold ext4, permanently deleting other users' trashed files.</description>
+</item>
+<item>
+<title>CVE-2026-163760 · Terminus before 0.91.0 contains a missing authentication vulnerability in the screen preview middleware that allows unauthenticated attackers to view rendered s</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163760</link>
+<guid isPermaLink="false">e8e89c46c5c5d00a55da749d38e0b612</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:41 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Terminus before 0.91.0 contains a missing authentication vulnerability in the screen preview middleware that allows unauthenticated attackers to view rendered screens streamed as server-sent events. Attackers can request paths like /x/preview/&lt;id&gt; to bypass the Authenticator prefix check and enumerate sequential screen ids to view screen content.</description>
+</item>
+<item>
+<title>CVE-2026-163763 · LibreSign 12.2.0 through 12.5.0, 13.0.0 before 13.4.10, 14.0.0 before 14.2.10, and 15.0.0 before 15.0.13 contains a server-side request forgery vulnerability in</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163763</link>
+<guid isPermaLink="false">adaad8cdda5a2a133ec81ad9e0ce7c67</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:41 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+LibreSign 12.2.0 through 12.5.0, 13.0.0 before 13.4.10, 14.0.0 before 14.2.10, and 15.0.0 before 15.0.13 contains a server-side request forgery vulnerability in CrlRevocationChecker::downloadCrlContent() that fetches certificate CRL URLs with file_get_contents(), bypassing Nextcloud local address protections. Unauthenticated attackers can upload a PDF signed with a crafted certificate to the POST /api/v1/file/validate/ endpoint, when external CRL validation is enabled, to map internal services, trigger GET-based actions, and tie up server processes.</description>
+</item>
+<item>
+<title>CVE-2026-163761 · TutorLoom before 1.0.8 contains a missing authorization vulnerability in TeacherDashboardView.get() that allows any authenticated user to read batch analytics o</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163761</link>
+<guid isPermaLink="false">6a7456846efe788bccc1288024b78b77</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:41 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+TutorLoom before 1.0.8 contains a missing authorization vulnerability in TeacherDashboardView.get() that allows any authenticated user to read batch analytics of other organizations. Attackers can iterate sequential organization and batch ids against the batch analytics endpoint to read average assignment scores, at-risk student counts, and top drop-off lesson ids.</description>
+</item>
+<item>
+<title>CVE-2026-163764 · YoutubeExplode before 6.6.5 contains a regular expression denial of service vulnerability in PlaylistId.TryNormalize() that allows attackers to exhaust CPU thro</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163764</link>
+<guid isPermaLink="false">2ccacc5f09e06cedc9154747886c5316</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:41 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+YoutubeExplode before 6.6.5 contains a regular expression denial of service vulnerability in PlaylistId.TryNormalize() that allows attackers to exhaust CPU through crafted playlist input. Attackers can submit a few kilobytes of repeated youtube./embed/ sequences, matched by lazy-wildcard patterns without a timeout, to stall a CPU core for seconds per call.</description>
+</item>
+<item>
+<title>CVE-2026-163762 · RDoc 8.0.0 before 8.2.0 contains an origin validation error in RDoc::Server#handle_client that allows remote attackers to read served documentation by ignoring</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163762</link>
+<guid isPermaLink="false">2c18f17911635b67b2a69a939237e9cc</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:41 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+RDoc 8.0.0 before 8.2.0 contains an origin validation error in RDoc::Server#handle_client that allows remote attackers to read served documentation by ignoring Host headers. Attackers can lure a developer running rdoc --server to a malicious page and use DNS rebinding or script-tag loading of /js/search_data.js to read method source, names, paths and comments.</description>
+</item>
+<item>
+<title>CVE-2026-163758 · Kensaku before 1.0.21 contains an improper link resolution vulnerability in agent_read_allowed() that allows MCP clients to read credential files via symbolic l</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163758</link>
+<guid isPermaLink="false">c8b138a89e472ed566342188112fcc51</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:40 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Kensaku before 1.0.21 contains an improper link resolution vulnerability in agent_read_allowed() that allows MCP clients to read credential files via symbolic links. Attackers can request an indexed symlink with a harmless name like notes.txt that points to a private SSH key, bypassing the filename-only denylist and exposing the key's contents.</description>
+</item>
+<item>
+<title>CVE-2026-163756 · dsh-rewind-plugin before 0.30.1 contains an improper link resolution vulnerability in parent_still_matches() that allows restores to write recorded file content</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163756</link>
+<guid isPermaLink="false">c69593d0d42cbca581aef7cec2c52c5d</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:40 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+dsh-rewind-plugin before 0.30.1 contains an improper link resolution vulnerability in parent_still_matches() that allows restores to write recorded file content outside the workspace. Attackers controlling session writes via prompt injection can replace a workspace folder with a symlink to the home directory, recreating files like ~/.ssh/authorized_keys on rewind.</description>
+</item>
+<item>
+<title>CVE-2026-163757 · Kensaku before 1.0.21 contains an incorrect authorization vulnerability in handle_rest_search() that allows agents to search outside their configured agent_scop</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163757</link>
+<guid isPermaLink="false">8871a782e01cf6a646df30fb940fa7cb</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:40 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Kensaku before 1.0.21 contains an incorrect authorization vulnerability in handle_rest_search() that allows agents to search outside their configured agent_scoped_roots folder limits. Clients holding the loopback API token can send GET /search queries with in: scope qualifiers that skip path_allowed() checks, exposing indexed files outside restricted roots.</description>
+</item>
+<item>
+<title>CVE-2026-163759 · MarkdownSnippets before 31.0.0 contains a path traversal vulnerability in RelativeFile.InnerFind() that allows attackers to read files outside the repository th</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163759</link>
+<guid isPermaLink="false">3136f1f308e972bfac93ed29e753031e</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:40 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+MarkdownSnippets before 31.0.0 contains a path traversal vulnerability in RelativeFile.InnerFind() that allows attackers to read files outside the repository through unconfined include: and snippet: keys. Attackers can contribute markdown containing relative traversal sequences or absolute paths to embed any file readable by the build process into generated markdown.</description>
+</item>
+<item>
+<title>CVE-2026-163755 · php-http/message before 1.17.0 contains an incorrect domain matching vulnerability in Cookie::matchDomain() that allows attackers to receive cookies for unrelat</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163755</link>
+<guid isPermaLink="false">25cc171ba3285a1641fe7f1854f85a71</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:40 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+php-http/message before 1.17.0 contains an incorrect domain matching vulnerability in Cookie::matchDomain() that allows attackers to receive cookies for unrelated domains via a flawed word-boundary regex. Attackers controlling a host ending in a hyphen plus the victim domain can induce CookiePlugin requests to obtain session cookies for the victim domain.</description>
+</item>
+<item>
+<title>CVE-2026-163752 · AnQiCMS before 3.9.1 contains a path traversal (Zip Slip) vulnerability in TransferWebsite.transferStatics() that allows writing files outside the public direct</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163752</link>
+<guid isPermaLink="false">e6c341e6dd09910baee5bc02ba9584d3</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:39 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+AnQiCMS before 3.9.1 contains a path traversal (Zip Slip) vulnerability in TransferWebsite.transferStatics() that allows writing files outside the public directory via crafted zip entry names. Attackers controlling the migration source response can return zip entries like ../config.json during a transfer started via /system/api/plugin/transfer/start to overwrite configuration or templates and take over the site.</description>
+</item>
+<item>
+<title>CVE-2026-163753 · php-zip (nelexa/zip) before 4.2.0 contains an incorrect permission assignment vulnerability in ZipFile::extractTo() that applies archive-stored Unix modes via c</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163753</link>
+<guid isPermaLink="false">a6c0ee621d2e6c4bd89a51dda174297a</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:39 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+php-zip (nelexa/zip) before 4.2.0 contains an incorrect permission assignment vulnerability in ZipFile::extractTo() that applies archive-stored Unix modes via chmod() without clearing bits. Attackers can supply crafted archives to create setuid, setgid, or world-writable extracted files, letting local users run code as the extracting user or modify content.</description>
+</item>
+<item>
+<title>CVE-2026-163750 · Maigret before 0.6.8 contains a stored cross-site scripting vulnerability that allows remote attackers to inject script by saving malicious site names through t</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163750</link>
+<guid isPermaLink="false">7f99c56db394e0b9403c5cfc44d07c52</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:39 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Maigret before 0.6.8 contains a stored cross-site scripting vulnerability that allows remote attackers to inject script by saving malicious site names through the unauthenticated POST /settings endpoint. Attackers can use a malicious website to submit a CSRF form with an img onerror payload, which innerHTML renders on every Maigret web UI page.</description>
+</item>
+<item>
+<title>CVE-2026-163754 · code-review-graph 2.0.0 before 2.4.0.1 contains an origin validation error in the visualize --serve command that fails to validate Host or Origin headers on loc</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163754</link>
+<guid isPermaLink="false">56046cc941dd9446abe4187626290746</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:39 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+code-review-graph 2.0.0 before 2.4.0.1 contains an origin validation error in the visualize --serve command that fails to validate Host or Origin headers on localhost port 8765. Remote attackers can lure a developer to a malicious web page and use DNS rebinding to read graph.db, graph.html and graph.data.js, disclosing private repository file paths, symbols and call graphs.</description>
+</item>
+<item>
+<title>CVE-2026-163751 · Halo 2.20.0 before 2.28.2 contains an open redirect vulnerability in HaloServerRequestCache that allows unauthenticated attackers to redirect users by supplying</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163751</link>
+<guid isPermaLink="false">24fcffe2647e06b7a4d7ace895e644eb</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:39 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Halo 2.20.0 before 2.28.2 contains an open redirect vulnerability in HaloServerRequestCache that allows unauthenticated attackers to redirect users by supplying a redirect_uri path beginning with '//'. Attackers can send crafted login links so that after the victim signs in or completes OAuth registration, Halo redirects the browser to an attacker-controlled site.</description>
+</item>
+<item>
+<title>CVE-2026-163748 · Mailjet mailjet-apiv3-php before 1.6.9 contains an injection vulnerability in Client::buildURL() that allows attackers to alter API request URLs by supplying un</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163748</link>
+<guid isPermaLink="false">cee08076b0cd6beaad24f40c4bdbaefb</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:38 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Mailjet mailjet-apiv3-php before 1.6.9 contains an injection vulnerability in Client::buildURL() that allows attackers to alter API request URLs by supplying unencoded id or actionid values. Attackers can inject '/', '../', '?' or '#' characters to redirect authenticated Mailjet API requests made with the application's credentials to unintended resources or parameters.</description>
+</item>
+<item>
+<title>CVE-2026-163746 · Needle before 2.9.2 and 3.5.2 contains an information exposure vulnerability in Needle.prototype.setup() in lib/needle.js that writes URL credentials into the c</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163746</link>
+<guid isPermaLink="false">b40be55cb2dd1a40b8e8ba2331566c77</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:38 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Needle before 2.9.2 and 3.5.2 contains an information exposure vulnerability in Needle.prototype.setup() in lib/needle.js that writes URL credentials into the caller's options object. Attackers controlling a host requested with a reused options object receive a Basic Authorization header containing credentials intended for an earlier host.</description>
+</item>
+<item>
+<title>CVE-2026-163744 · Needle before 2.9.2 and 3.5.2 contains an uncaught exception in send_request() and StreamDecoder that allows malicious servers to crash clients via inherited pr</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163744</link>
+<guid isPermaLink="false">45bec99dfcf9890dc5461fb940271aa1</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:38 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Needle before 2.9.2 and 3.5.2 contains an uncaught exception in send_request() and StreamDecoder that allows malicious servers to crash clients via inherited property names. Attackers can return Content-Encoding, Content-Type, or charset values of constructor to trigger a TypeError that terminates the requesting Node.js process.</description>
+</item>
+<item>
+<title>CVE-2026-163745 · Needle before 2.9.2 and 3.0.0 before 3.5.2 contains a multipart form field injection vulnerability that allows attackers to inject form fields by embedding the</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163745</link>
+<guid isPermaLink="false">3edfd64e0720d29d60796538388cabe8</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:38 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Needle before 2.9.2 and 3.0.0 before 3.5.2 contains a multipart form field injection vulnerability that allows attackers to inject form fields by embedding the fixed public boundary in forwarded input. Attackers can place the boundary string and unescaped quotes or CR/LF part headers in values or field names processed by generate_part() to add or override fields and files received by the target server.</description>
+</item>
+<item>
+<title>CVE-2026-163747 · needle 3.2.0 before 3.5.3 and 4.0.0 before 4.0.1 contains a proxy bypass vulnerability in should_proxy_to() in lib/utils.js that matches unanchored NO_PROXY pat</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163747</link>
+<guid isPermaLink="false">375455b2360327d52e9e1d15e14a31ce</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:38 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+needle 3.2.0 before 3.5.3 and 4.0.0 before 4.0.1 contains a proxy bypass vulnerability in should_proxy_to() in lib/utils.js that matches unanchored NO_PROXY patterns against the full request URL. Attackers who supply URLs fetched through an environment-configured proxy can embed a NO_PROXY entry in the path, query, or userinfo to send requests directly, evading proxy egress controls.</description>
+</item>
+<item>
+<title>CVE-2026-163749 · CortenDesk before 1.24.3 and 2.0.0-beta.1 before 2.0.0-beta.7 contains an authentication bypass in SyncController::uuidMatches() that treats an empty uuid as ma</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163749</link>
+<guid isPermaLink="false">35936b50cb428cf0fbbda6d4aae2dd3f</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:38 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+CortenDesk before 1.24.3 and 2.0.0-beta.1 before 2.0.0-beta.7 contains an authentication bypass in SyncController::uuidMatches() that treats an empty uuid as matching a device's pinned uuid. Unauthenticated attackers knowing a device's RustDesk id can send an empty uuid to the tokenless /api/sysinfo and /api/heartbeat endpoints to overwrite device records, re-pin the device, and impersonate it.</description>
+</item>
+<item>
+<title>CVE-2026-163740 · Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check_user_password_ldap() that allows unauthenticated attackers to log</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163740</link>
+<guid isPermaLink="false">acf563266dc3415e4420598f5cc83424</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:37 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 严重
+Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check_user_password_ldap() that allows unauthenticated attackers to log in by submitting an empty password. Attackers who know a login name, including an administrator's, can exploit directories treating empty-password binds as unauthenticated success via WebDAV, SOAP, or OpenID-enabled logins to open that user's session.</description>
+</item>
+<item>
+<title>CVE-2026-163742 · MaxKB 2.0.0 through 2.10.11-lts and 3.0.0 before 3.1.0 contains an authorization bypass vulnerability that allows authenticated users to delete other users' fil</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163742</link>
+<guid isPermaLink="false">a70b81cf56bb77fae371a2cf33eb04fc</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:37 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+MaxKB 2.0.0 through 2.10.11-lts and 3.0.0 before 3.1.0 contains an authorization bypass vulnerability that allows authenticated users to delete other users' files by supplying a controlled meta.source_file_id. Attackers can create a document whose meta dictionary names another user's file ID, then delete the document to permanently remove that file.</description>
+</item>
+<item>
+<title>CVE-2026-163743 · RDoc 4.0.0 before 8.2.0 contains a path traversal vulnerability in RDoc::RI::Servlet#asset that allows unauthenticated remote attackers to read files by using b</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163743</link>
+<guid isPermaLink="false">a3974234d6858f143acebe1525f9ef3a</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:37 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+RDoc 4.0.0 before 8.2.0 contains a path traversal vulnerability in RDoc::RI::Servlet#asset that allows unauthenticated remote attackers to read files by using backslash traversal segments. Attackers reaching a ri --server or gem server instance on Windows can request asset paths containing ..\ segments to read any file on the same drive readable by the server user.</description>
+</item>
+<item>
+<title>CVE-2026-163739 · Mindee docTR through 1.2.0 contains a path traversal vulnerability in _VisionDataset.__init__() that allows attackers to write files outside the dataset directo</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163739</link>
+<guid isPermaLink="false">63da29996e43e74d95a8b505c45fdc5c</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:37 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Mindee docTR through 1.2.0 contains a path traversal vulnerability in _VisionDataset.__init__() that allows attackers to write files outside the dataset directory via unfiltered shutil.unpack_archive extraction. Attackers can supply a crafted tar archive with ../ or absolute member paths through an unpinned dataset URL or planted cache file to write arbitrary files as the docTR process user.</description>
+</item>
+<item>
+<title>CVE-2026-163741 · OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page that allows unauthenticated attackers to overwrite</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163741</link>
+<guid isPermaLink="false">16e832a2042b5ed3ca3705756cac145a</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:37 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 严重
+OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page that allows unauthenticated attackers to overwrite vendor user passwords via the setPassword() action. Attackers who know or enumerate a survey ID can take over the respondent's vendor account or register a new one, then read and modify that vendor's surveys, answers and documents.</description>
+</item>
+<item>
+<title>CVE-2026-163737 · Simple CAPTCHA with Cloudflare Turnstile WordPress plugin before 1.46.1 contains a race condition that allows unauthenticated attackers to reuse verified tokens</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163737</link>
+<guid isPermaLink="false">c341308498df6de0b45471c6ef11f99c</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:36 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Simple CAPTCHA with Cloudflare Turnstile WordPress plugin before 1.46.1 contains a race condition that allows unauthenticated attackers to reuse verified tokens via non-atomic transient checks. Attackers can send concurrent Forminator, Easy Digital Downloads checkout, or MemberPress submissions with one solved token to get multiple submissions accepted.</description>
+</item>
+<item>
+<title>CVE-2026-163736 · Krayin CRM 2.1.0 before 2.2.9 contains an authorization bypass vulnerability in LeadRepository::create() and LeadRepository::update() that resolves person[id] w</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163736</link>
+<guid isPermaLink="false">4cd2ff48ac237dd85c9c8ea604959589</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:36 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Krayin CRM 2.1.0 before 2.2.9 contains an authorization bypass vulnerability in LeadRepository::create() and LeadRepository::update() that resolves person[id] without scoping it to the user's data scope. Authenticated users with leads.create or leads.edit permission can attach any contact id to their own lead to read that contact's name, emails, phone numbers and organization.</description>
+</item>
+<item>
+<title>CVE-2026-163735 · Krayin CRM before 2.2.9 contains an authorization bypass vulnerability in QuoteRepository::update() and LeadRepository::update() that fails to verify line item</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163735</link>
+<guid isPermaLink="false">3e070f02ac32bd9a26a474bbec40305a</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:36 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Krayin CRM before 2.2.9 contains an authorization bypass vulnerability in QuoteRepository::update() and LeadRepository::update() that fails to verify line item ownership. Authenticated users with quotes.edit or leads.edit permission can submit another user's quote item or lead product ID to overwrite its quantity and price and move it into their own record.</description>
+</item>
+<item>
+<title>CVE-2026-163738 · SModelS through 3.3.0 contains an eval injection vulnerability in getParticlesFromSLHA() that passes key and value tokens from SLHA BLOCK QNUMBERS lines to eval</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163738</link>
+<guid isPermaLink="false">3181c41973df622e02c98dd1c9c5e19d</guid>
+<pubDate>Fri, 01 Jan 2027 03:17:36 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+SModelS through 3.3.0 contains an eval injection vulnerability in getParticlesFromSLHA() that passes key and value tokens from SLHA BLOCK QNUMBERS lines to eval(). Attackers can trick users or analysis pipelines into loading crafted SLHA or LHE files to execute Python code as the SModelS process user.</description>
+</item>
+<item>
+<title>Krayin CRM before 2.2.9 Authorization Bypass via Quote Item and Lead Product IDs</title>
+<link>https://vip.tophant.com/detail/2138848661059276800</link>
+<guid isPermaLink="false">97a60242513619a5e5662a5e7d3f6049</guid>
+<pubDate>Fri, 01 Jan 2027 02:19:01 GMT</pubDate>
 <category>威胁情报</category>
 <category>斗象漏洞情报</category>
 <description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-162953）code-projects Concert Management System 1.0 login_check.php 参数 id/password SQL注入漏洞
+Krayin CRM before 2.2.9 Authorization Bypass via Quote Item and Lead Product IDs
+权限绕过</description>
+</item>
+<item>
+<title>Krayin CRM 2.1.0 before 2.2.9 Information Disclosure via person[id] in Lead Create/Update</title>
+<link>https://vip.tophant.com/detail/2138848661067665408</link>
+<guid isPermaLink="false">7b3d842a4b7c57177acae3c7af1cd2a8</guid>
+<pubDate>Fri, 01 Jan 2027 02:19:00 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+Krayin CRM 2.1.0 before 2.2.9 Information Disclosure via person[id] in Lead Create/Update
+权限绕过</description>
+</item>
+<item>
+<title>Simple CAPTCHA with Cloudflare Turnstile before 1.46.1 CAPTCHA Bypass via Race Condition</title>
+<link>https://vip.tophant.com/detail/2138848661126385664</link>
+<guid isPermaLink="false">9e51cac9ce49e16202d494b5ccff52e4</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:59 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+Simple CAPTCHA with Cloudflare Turnstile before 1.46.1 CAPTCHA Bypass via Race Condition
+检查时间使用时间差异导致条件竞争</description>
+</item>
+<item>
+<title>SModelS through 3.3.0 Code Execution via eval() in getParticlesFromSLHA</title>
+<link>https://vip.tophant.com/detail/2138848661101219840</link>
+<guid isPermaLink="false">4e9734280db33cb4bef73ba6026fcf78</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:57 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+SModelS through 3.3.0 Code Execution via eval() in getParticlesFromSLHA
+动态评估代码中指令未正确处理（'Eval 注入'）</description>
+</item>
+<item>
+<title>Mindee docTR through 1.2.0 Path Traversal via _VisionDataset Archive Extraction</title>
+<link>https://vip.tophant.com/detail/2138848661117997056</link>
+<guid isPermaLink="false">a4b941eaf92af61438a88a8f0dab612b</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:56 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+Mindee docTR through 1.2.0 Path Traversal via _VisionDataset Archive Extraction
+路径遍历</description>
+</item>
+<item>
+<title>Dolibarr ERP CRM 8.0.0 through 24.0.4 Authentication Bypass via LDAP Empty Password</title>
+<link>https://vip.tophant.com/detail/2138848661134774272</link>
+<guid isPermaLink="false">963e29535aaaf56d4f4a8627a5217241</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:55 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 严重
+Dolibarr ERP CRM 8.0.0 through 24.0.4 Authentication Bypass via LDAP Empty Password
+失效的身份认证</description>
+</item>
+<item>
+<title>OpenGRC before 1.1.0 Account Takeover via Unauthenticated Survey Access Page</title>
+<link>https://vip.tophant.com/detail/2138848661155745792</link>
+<guid isPermaLink="false">fbc531e4331189533765c981d5c5ade7</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:54 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 严重
+OpenGRC before 1.1.0 Account Takeover via Unauthenticated Survey Access Page
+缺少关键功能的身份验证</description>
+</item>
+<item>
+<title>MaxKB 2.0.0 through 2.10.11-lts and 3.0.0 before 3.1.0 Arbitrary File Deletion via meta.source_file_id</title>
+<link>https://vip.tophant.com/detail/2138848661176717312</link>
+<guid isPermaLink="false">e7485e00fcfb7e442d7e265a98953862</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:53 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+MaxKB 2.0.0 through 2.10.11-lts and 3.0.0 before 3.1.0 Arbitrary File Deletion via meta.source_file_id
+权限绕过</description>
+</item>
+<item>
+<title>RDoc 4.0.0 before 8.2.0 Path Traversal via RDoc::RI::Servlet#asset on Windows</title>
+<link>https://vip.tophant.com/detail/2138848661206077440</link>
+<guid isPermaLink="false">5f000d7d5700c96f77baf641c80e6687</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:52 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+RDoc 4.0.0 before 8.2.0 Path Traversal via RDoc::RI::Servlet#asset on Windows
+路径遍历</description>
+</item>
+<item>
+<title>Needle before 2.9.2 and 3.5.2 Denial of Service via Inherited Property Name</title>
+<link>https://vip.tophant.com/detail/2138848661222854656</link>
+<guid isPermaLink="false">b5236ccb1f55e0235139b0c9211299c9</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:51 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+Needle before 2.9.2 and 3.5.2 Denial of Service via Inherited Property Name
+未捕获异常</description>
+</item>
+<item>
+<title>Needle before 2.9.2 and 3.5.2 Multipart Form Field Injection via Fixed Boundary</title>
+<link>https://vip.tophant.com/detail/2138848661243826176</link>
+<guid isPermaLink="false">c2df619cd5da568fb3cd56b4325e9691</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:49 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+Needle before 2.9.2 and 3.5.2 Multipart Form Field Injection via Fixed Boundary
 注入</description>
+</item>
+<item>
+<title>Needle before 2.9.2 and 3.5.2 Credential Exposure via Persisted URL Credentials</title>
+<link>https://vip.tophant.com/detail/2138848661264797696</link>
+<guid isPermaLink="false">895132e30dfbcb515d28adf69a29c62e</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:48 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+Needle before 2.9.2 and 3.5.2 Credential Exposure via Persisted URL Credentials
+身份凭据保护不当</description>
+</item>
+<item>
+<title>needle 3.2.0 before 3.5.3 and 4.0.0 before 4.0.1 Proxy Bypass via NO_PROXY Matching</title>
+<link>https://vip.tophant.com/detail/2138848661281574912</link>
+<guid isPermaLink="false">a8d9b0308c9bec0afe4d41f31d72d2e5</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:47 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+needle 3.2.0 before 3.5.3 and 4.0.0 before 4.0.1 Proxy Bypass via NO_PROXY Matching
+正则表达式未使用锚点</description>
+</item>
+<item>
+<title>mailjet-apiv3-php before 1.6.9 Request Path Injection via Client::buildURL</title>
+<link>https://vip.tophant.com/detail/2138848661298352128</link>
+<guid isPermaLink="false">6287037cd3c5aa10f5f6f6c75c41b28b</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:46 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+mailjet-apiv3-php before 1.6.9 Request Path Injection via Client::buildURL
+注入</description>
+</item>
+<item>
+<title>CortenDesk before 1.24.3 and 2.0.0-beta.7 Authentication Bypass via Empty uuid</title>
+<link>https://vip.tophant.com/detail/2138848661315129344</link>
+<guid isPermaLink="false">c3c75886c46438ba450ba9b0303895f5</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:44 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+CortenDesk before 1.24.3 and 2.0.0-beta.7 Authentication Bypass via Empty uuid
+失效的身份认证</description>
+</item>
+<item>
+<title>Maigret before 0.6.8 Stored XSS via Site List in /settings</title>
+<link>https://vip.tophant.com/detail/2138848661327712256</link>
+<guid isPermaLink="false">841d22048b8e22d7697f49116fd5a78e</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:43 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 低危
+Maigret before 0.6.8 Stored XSS via Site List in /settings
+跨站脚本攻击</description>
+</item>
+<item>
+<title>Halo 2.20.0 before 2.28.2 Open Redirect via Protocol-Relative redirect_uri</title>
+<link>https://vip.tophant.com/detail/2138848661348683776</link>
+<guid isPermaLink="false">ac6708e769af47956729484ee6df6034</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:42 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 低危
+Halo 2.20.0 before 2.28.2 Open Redirect via Protocol-Relative redirect_uri
+任意重定向</description>
+</item>
+<item>
+<title>AnQiCMS before 3.9.1 Path Traversal via Site Migration Static Import</title>
+<link>https://vip.tophant.com/detail/2138848661365460992</link>
+<guid isPermaLink="false">fd396b4a09e11eba5ebd7e7977696cfe</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:41 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+AnQiCMS before 3.9.1 Path Traversal via Site Migration Static Import
+路径遍历</description>
+</item>
+<item>
+<title>php-zip before 4.2.0 Incorrect Permission Assignment via extractTo Unix Mode</title>
+<link>https://vip.tophant.com/detail/2138848661382238208</link>
+<guid isPermaLink="false">8f2a6f31dd5fb1d1d8a3e42491439226</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:40 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+php-zip before 4.2.0 Incorrect Permission Assignment via extractTo Unix Mode
+权限分配不正确</description>
+</item>
+<item>
+<title>code-review-graph 2.0.0 before 2.4.0.1 DNS Rebinding via visualize --serve</title>
+<link>https://vip.tophant.com/detail/2138848661399015424</link>
+<guid isPermaLink="false">4ae685fcf8d3a748678e581f77695354</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:38 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+code-review-graph 2.0.0 before 2.4.0.1 DNS Rebinding via visualize --serve
+未正确验证数据来源</description>
+</item>
+<item>
+<title>php-http/message before 1.17.0 Cookie Disclosure via Cookie::matchDomain</title>
+<link>https://vip.tophant.com/detail/2138848661419986944</link>
+<guid isPermaLink="false">fcb8030e8856dc6b2059e073c08e318c</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:37 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+php-http/message before 1.17.0 Cookie Disclosure via Cookie::matchDomain
+不正确的正则表达式</description>
+</item>
+<item>
+<title>dsh-rewind-plugin before 0.30.1 Arbitrary File Write via Ancestor Symlink in Restore</title>
+<link>https://vip.tophant.com/detail/2138848661440958464</link>
+<guid isPermaLink="false">477cb157461a975f89be72f0be05dbb7</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:36 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+dsh-rewind-plugin before 0.30.1 Arbitrary File Write via Ancestor Symlink in Restore
+后置链接</description>
+</item>
+<item>
+<title>Kensaku before 1.0.21 Authorization Bypass via REST GET /search</title>
+<link>https://vip.tophant.com/detail/2138848661457735680</link>
+<guid isPermaLink="false">9f230893374827d001d9c763b13fb746</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:35 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+Kensaku before 1.0.21 Authorization Bypass via REST GET /search
+授权不当</description>
+</item>
+<item>
+<title>Kensaku before 1.0.21 Credential File Disclosure via Symlink in MCP read_snippet</title>
+<link>https://vip.tophant.com/detail/2138848661470318592</link>
+<guid isPermaLink="false">a1de38c783844a7ab0b83cc7429dc877</guid>
+<pubDate>Fri, 01 Jan 2027 02:18:34 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+Kensaku before 1.0.21 Credential File Disclosure via Symlink in MCP read_snippet
+后置链接</description>
 </item>
 </channel>
 </rss>
