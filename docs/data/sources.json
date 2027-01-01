@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31 19:50:05",
- "generated_iso": "2026-12-31T19:50:05.110280+00:00",
+ "generated_at": "2027-01-01 01:55:47",
+ "generated_iso": "2027-01-01T01:55:47.397414+00:00",
  "window_days": 90,
  "sources": [
   {
@@ -10,11 +10,11 @@
    "kind_label": "漏洞库",
    "disabled": false,
    "ok": true,
-   "count": 4014,
-   "new_count": 315,
+   "count": 4147,
+   "new_count": 133,
    "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": "2027-01-01 01:54:36"
   },
   {
    "id": "threatbook",
@@ -26,8 +26,8 @@
    "count": 60,
    "new_count": 0,
    "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": "2027-01-01 01:54:36"
   },
   {
    "id": "aliyun",
@@ -39,7 +39,7 @@
    "count": 0,
    "new_count": 0,
    "error": "高危列表：源站要求浏览器验证；官网首页：源站未返回可解析的公开漏洞列表",
-   "last_run": "2026-12-31 19:48:51",
+   "last_run": "2027-01-01 01:54:36",
    "last_success": ""
   },
   {
@@ -52,8 +52,8 @@
    "count": 60,
    "new_count": 60,
    "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": "2027-01-01 01:54:36"
   },
   {
    "id": "chaitin",
@@ -62,11 +62,11 @@
    "kind_label": "漏洞库",
    "disabled": false,
    "ok": true,
-   "count": 57,
+   "count": 58,
    "new_count": 0,
    "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": "2027-01-01 01:54:36"
   },
   {
    "id": "nsfocus",
@@ -78,8 +78,8 @@
    "count": 10,
    "new_count": 0,
    "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": "2027-01-01 01:54:36"
   },
   {
    "id": "tenable",
@@ -89,10 +89,10 @@
    "disabled": false,
    "ok": true,
    "count": 10,
-   "new_count": 10,
+   "new_count": 0,
    "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": "2027-01-01 01:54:36"
   },
   {
    "id": "msrc",
@@ -104,8 +104,8 @@
    "count": 100,
    "new_count": 0,
    "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": "2027-01-01 01:54:36"
   },
   {
    "id": "redhat",
@@ -115,10 +115,10 @@
    "disabled": false,
    "ok": true,
    "count": 100,
-   "new_count": 8,
+   "new_count": 5,
    "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": "2027-01-01 01:54:36"
   },
   {
    "id": "cisco",
@@ -130,8 +130,8 @@
    "count": 99,
    "new_count": 0,
    "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": "2027-01-01 01:54:36"
   },
   {
    "id": "paloalto",
@@ -143,8 +143,8 @@
    "count": 25,
    "new_count": 0,
    "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": "2027-01-01 01:54:36"
   },
   {
    "id": "fortinet",
@@ -156,8 +156,8 @@
    "count": 48,
    "new_count": 0,
    "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": "2027-01-01 01:54:36"
   },
   {
    "id": "zdi",
@@ -169,8 +169,8 @@
    "count": 100,
    "new_count": 0,
    "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": "2027-01-01 01:54:36"
   },
   {
    "id": "cisa",
@@ -180,10 +180,10 @@
    "disabled": false,
    "ok": true,
    "count": 1883,
-   "new_count": 1,
+   "new_count": 0,
    "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": "2027-01-01 01:54:36"
   },
   {
    "id": "aisle",
@@ -192,11 +192,11 @@
    "kind_label": "AI 发现",
    "disabled": false,
    "ok": true,
-   "count": 528,
+   "count": 527,
    "new_count": 0,
    "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": "2027-01-01 01:54:36"
   },
   {
    "id": "mozilla",
@@ -204,12 +204,12 @@
    "kind": "ai",
    "kind_label": "AI 发现",
    "disabled": false,
-   "ok": true,
-   "count": 27,
+   "ok": false,
+   "count": 0,
    "new_count": 0,
-   "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://api.github.com/repos/mozilla/foundation-security-advisories/contents/announce/2027",
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": ""
   },
   {
    "id": "vulnwiki",
@@ -221,8 +221,8 @@
    "count": 109,
    "new_count": 0,
    "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": "2027-01-01 01:54:36"
   },
   {
    "id": "antimalware",
@@ -230,12 +230,12 @@
    "kind": "news",
    "kind_label": "安全资讯",
    "disabled": false,
-   "ok": true,
-   "count": 10,
+   "ok": false,
+   "count": 0,
    "new_count": 0,
-   "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "error": "来源连接失败或超时；历史情报已保留",
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": ""
   },
   {
    "id": "techradar",
@@ -244,11 +244,11 @@
    "kind_label": "安全资讯",
    "disabled": false,
    "ok": true,
-   "count": 43,
-   "new_count": 4,
+   "count": 42,
+   "new_count": 0,
    "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": "2027-01-01 01:54:36"
   },
   {
    "id": "hookphish",
@@ -258,10 +258,10 @@
    "disabled": false,
    "ok": true,
    "count": 10,
-   "new_count": 3,
+   "new_count": 2,
    "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": "2027-01-01 01:54:36"
   },
   {
    "id": "infostealers",
@@ -273,8 +273,8 @@
    "count": 10,
    "new_count": 0,
    "error": "",
-   "last_run": "2026-12-31 19:48:51",
-   "last_success": "2026-12-31 19:48:51"
+   "last_run": "2027-01-01 01:54:36",
+   "last_success": "2027-01-01 01:54:36"
   }
  ]
 }
