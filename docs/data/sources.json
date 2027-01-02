@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-02 01:59:24",
- "generated_iso": "2027-01-02T01:59:24.254576+00:00",
+ "generated_at": "2027-01-02 10:16:58",
+ "generated_iso": "2027-01-02T10:16:58.317147+00:00",
  "window_days": 90,
  "sources": [
   {
@@ -10,11 +10,11 @@
    "kind_label": "漏洞库",
    "disabled": false,
    "ok": true,
-   "count": 3691,
-   "new_count": 25,
+   "count": 3456,
+   "new_count": 63,
    "error": "",
-   "last_run": "2027-01-02 01:58:40",
-   "last_success": "2027-01-02 01:58:40"
+   "last_run": "2027-01-02 10:16:17",
+   "last_success": "2027-01-02 10:16:17"
   },
   {
    "id": "threatbook",
@@ -26,8 +26,8 @@
    "count": 60,
    "new_count": 0,
    "error": "",
-   "last_run": "2027-01-02 01:58:40",
-   "last_success": "2027-01-02 01:58:40"
+   "last_run": "2027-01-02 10:16:17",
+   "last_success": "2027-01-02 10:16:17"
   },
   {
    "id": "aliyun",
@@ -39,7 +39,7 @@
    "count": 0,
    "new_count": 0,
    "error": "高危列表：源站要求浏览器验证；官网首页：源站未返回可解析的公开漏洞列表",
-   "last_run": "2027-01-02 01:58:40",
+   "last_run": "2027-01-02 10:16:17",
    "last_success": ""
   },
   {
@@ -52,8 +52,8 @@
    "count": 60,
    "new_count": 60,
    "error": "",
-   "last_run": "2027-01-02 01:58:40",
-   "last_success": "2027-01-02 01:58:40"
+   "last_run": "2027-01-02 10:16:17",
+   "last_success": "2027-01-02 10:16:17"
   },
   {
    "id": "chaitin",
@@ -65,8 +65,8 @@
    "count": 58,
    "new_count": 0,
    "error": "",
-   "last_run": "2027-01-02 01:58:40",
-   "last_success": "2027-01-02 01:58:40"
+   "last_run": "2027-01-02 10:16:17",
+   "last_success": "2027-01-02 10:16:17"
   },
   {
    "id": "nsfocus",
@@ -78,8 +78,8 @@
    "count": 10,
    "new_count": 0,
    "error": "",
-   "last_run": "2027-01-02 01:58:40",
-   "last_success": "2027-01-02 01:58:40"
+   "last_run": "2027-01-02 10:16:17",
+   "last_success": "2027-01-02 10:16:17"
   },
   {
    "id": "tenable",
@@ -91,8 +91,8 @@
    "count": 10,
    "new_count": 0,
    "error": "",
-   "last_run": "2027-01-02 01:58:40",
-   "last_success": "2027-01-02 01:58:40"
+   "last_run": "2027-01-02 10:16:17",
+   "last_success": "2027-01-02 10:16:17"
   },
   {
    "id": "msrc",
@@ -100,12 +100,12 @@
    "kind": "vendor",
    "kind_label": "厂商通告",
    "disabled": false,
-   "ok": true,
-   "count": 100,
+   "ok": false,
+   "count": 0,
    "new_count": 0,
-   "error": "",
-   "last_run": "2027-01-02 01:58:40",
-   "last_success": "2027-01-02 01:58:40"
+   "error": "KeyError: 'Vulnerability'",
+   "last_run": "2027-01-02 10:16:17",
+   "last_success": ""
   },
   {
    "id": "redhat",
@@ -117,8 +117,8 @@
    "count": 100,
    "new_count": 0,
    "error": "",
-   "last_run": "2027-01-02 01:58:40",
-   "last_success": "2027-01-02 01:58:40"
+   "last_run": "2027-01-02 10:16:17",
+   "last_success": "2027-01-02 10:16:17"
   },
   {
    "id": "cisco",
@@ -130,8 +130,8 @@
    "count": 99,
    "new_count": 0,
    "error": "",
-   "last_run": "2027-01-02 01:58:40",
-   "last_success": "2027-01-02 01:58:40"
+   "last_run": "2027-01-02 10:16:17",
+   "last_success": "2027-01-02 10:16:17"
   },
   {
    "id": "paloalto",
@@ -143,8 +143,8 @@
    "count": 25,
    "new_count": 0,
    "error": "",
-   "last_run": "2027-01-02 01:58:40",
-   "last_success": "2027-01-02 01:58:40"
+   "last_run": "2027-01-02 10:16:17",
+   "last_success": "2027-01-02 10:16:17"
   },
   {
    "id": "fortinet",
@@ -156,8 +156,8 @@
    "count": 48,
    "new_count": 0,
    "error": "",
-   "last_run": "2027-01-02 01:58:40",
-   "last_success": "2027-01-02 01:58:40"
+   "last_run": "2027-01-02 10:16:17",
+   "last_success": "2027-01-02 10:16:17"
   },
   {
    "id": "zdi",
@@ -169,7 +169,7 @@
    "count": 0,
    "new_count": 0,
    "error": "ValueError: ZDI RSS 格式异常或为空",
-   "last_run": "2027-01-02 01:58:40",
+   "last_run": "2027-01-02 10:16:17",
    "last_success": ""
   },
   {
@@ -182,8 +182,8 @@
    "count": 1883,
    "new_count": 0,
    "error": "",
-   "last_run": "2027-01-02 01:58:40",
-   "last_success": "2027-01-02 01:58:40"
+   "last_run": "2027-01-02 10:16:17",
+   "last_success": "2027-01-02 10:16:17"
   },
   {
    "id": "aisle",
@@ -195,8 +195,8 @@
    "count": 526,
    "new_count": 0,
    "error": "",
-   "last_run": "2027-01-02 01:58:40",
-   "last_success": "2027-01-02 01:58:40"
+   "last_run": "2027-01-02 10:16:17",
+   "last_success": "2027-01-02 10:16:17"
   },
   {
    "id": "mozilla",
@@ -208,7 +208,7 @@
    "count": 0,
    "new_count": 0,
    "error": "HTTPError: 404 Client Error: Not Found for url: https://api.github.com/repos/mozilla/foundation-security-advisories/contents/announce/2027",
-   "last_run": "2027-01-02 01:58:40",
+   "last_run": "2027-01-02 10:16:17",
    "last_success": ""
   },
   {
@@ -221,8 +221,8 @@
    "count": 109,
    "new_count": 0,
    "error": "",
-   "last_run": "2027-01-02 01:58:40",
-   "last_success": "2027-01-02 01:58:40"
+   "last_run": "2027-01-02 10:16:17",
+   "last_success": "2027-01-02 10:16:17"
   },
   {
    "id": "antimalware",
@@ -234,8 +234,8 @@
    "count": 10,
    "new_count": 0,
    "error": "",
-   "last_run": "2027-01-02 01:58:40",
-   "last_success": "2027-01-02 01:58:40"
+   "last_run": "2027-01-02 10:16:17",
+   "last_success": "2027-01-02 10:16:17"
   },
   {
    "id": "techradar",
@@ -245,10 +245,10 @@
    "disabled": false,
    "ok": true,
    "count": 41,
-   "new_count": 1,
+   "new_count": 0,
    "error": "",
-   "last_run": "2027-01-02 01:58:40",
-   "last_success": "2027-01-02 01:58:40"
+   "last_run": "2027-01-02 10:16:17",
+   "last_success": "2027-01-02 10:16:17"
   },
   {
    "id": "hookphish",
@@ -258,10 +258,10 @@
    "disabled": false,
    "ok": true,
    "count": 10,
-   "new_count": 9,
+   "new_count": 6,
    "error": "",
-   "last_run": "2027-01-02 01:58:40",
-   "last_success": "2027-01-02 01:58:40"
+   "last_run": "2027-01-02 10:16:17",
+   "last_success": "2027-01-02 10:16:17"
   },
   {
    "id": "infostealers",
@@ -273,8 +273,8 @@
    "count": 10,
    "new_count": 0,
    "error": "",
-   "last_run": "2027-01-02 01:58:40",
-   "last_success": "2027-01-02 01:58:40"
+   "last_run": "2027-01-02 10:16:17",
+   "last_success": "2027-01-02 10:16:17"
   }
  ]
 }
