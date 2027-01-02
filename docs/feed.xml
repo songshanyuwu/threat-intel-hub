@@ -5,8 +5,631 @@
 <link>https://songshanyuwu.github.io/threat-intel-hub/</link>
 <description>公开漏洞情报聚合：漏洞库、厂商通告、AI 发现与安全资讯，每 3 小时自动更新。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 01 Jan 2027 19:48:42 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 01:59:24 GMT</lastBuildDate>
 <atom:link href="https://songshanyuwu.github.io/threat-intel-hub/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Cloudflare reveals AI hacking surge in 2026 saw it face a 3,000% jump in cyberattack response calls — and protect 1,400+ election-related websites during the US midterms, blocking more than 16.4 billion malicious requests</title>
+<link>https://www.techradar.com/pro/security/cloudflare-reveals-ai-hacking-surge-in-2026-saw-it-face-a-3-000-jump-in-cyberattack-response-calls</link>
+<guid isPermaLink="false">a6da702d06ff8b0047c06281fe6543e5</guid>
+<pubDate>Sat, 02 Jan 2027 01:05:00 GMT</pubDate>
+<category>安全资讯</category>
+<category>TechRadar 安全</category>
+<description>TechRadar 安全 · 安全资讯 · 未知
+Cloudflare reports cyberattack assistance requests rose 3,000% as AI tools exploited overlooked websites, compromised logins and weaknesses in web applications.</description>
+</item>
+<item>
+<title>CVE-2026-43923 · The Hare standard library runtime before 0.26.0.1 on Linux does not ensure that file descriptors 0, 1, and 2 were open when starting a program in a privileged c</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-43923</link>
+<guid isPermaLink="false">c09c788d54b12a647af0600188ada403</guid>
+<pubDate>Sat, 02 Jan 2027 00:19:15 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+The Hare standard library runtime before 0.26.0.1 on Linux does not ensure that file descriptors 0, 1, and 2 were open when starting a program in a privileged context (SUID, SGID, or AT_SECURE). A local attacker able to execute an affected SUID/SGID Hare binary could close one or more of these descriptors before exec, causing the next file opened by the program to occupy that descriptor number. Subsequent I/O the program directs at stdin/stdout/stderr, including ordinary output, logs, abort messages, would then read from or write to the opened files using the program's elevated privileges. On FreeBSD and other BSDs, this is mitigated in the kernel (see SA-02:23); on Linux this is the userspace's responsibility.</description>
+</item>
+<item>
+<title>CVE-2025-70292 · An issue was discovered in Denx U-Boot before 2026.04. An integer overflow in sqfs_get_tokens_length() allows an attacker-controlled token list to cause an unde</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2025-70292</link>
+<guid isPermaLink="false">f3c74cbe377f6ac60532848646d5ab1f</guid>
+<pubDate>Sat, 02 Jan 2027 00:19:14 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+An issue was discovered in Denx U-Boot before 2026.04. An integer overflow in sqfs_get_tokens_length() allows an attacker-controlled token list to cause an under-allocation of heap memory. The subsequent use of strcpy() in sqfs_concat_tokens() results in a heap-based buffer overflow due to copying more data than allocated. This can be triggered via crafted input in the U-Boot shell before boot, potentially leading to memory corruption and arbitrary code execution.</description>
+</item>
+<item>
+<title>CVE-2025-70291 · An issue was discovered in Denx U-Boot before 2026.04. An integer overflow and resultant heap-based buffer overflow vulnerability exists in the bootloader in th</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2025-70291</link>
+<guid isPermaLink="false">292f3a41bb79ac358bae5bf8c03f0c11</guid>
+<pubDate>Sat, 02 Jan 2027 00:19:14 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+An issue was discovered in Denx U-Boot before 2026.04. An integer overflow and resultant heap-based buffer overflow vulnerability exists in the bootloader in the implementation of the mv command. The vulnerability is caused by missing length checks in the do_mv() function, leading to an integer overflow during memory allocation. As a result, insufficient memory is allocated and subsequently overflown by a strcpy() operation. An attacker with access to the U-Boot shell can trigger this issue prior to OS boot, potentially leading to memory corruption, denial of service, or arbitrary code execution in the bootloader context.</description>
+</item>
+<item>
+<title>Ransomware Group Kodot Hits: rupp.edu.kh</title>
+<link>https://www.hookphish.com/blog/ransomware-group-kodot-hits-rupp-edu-kh/</link>
+<guid isPermaLink="false">0a50b39eb9bdb120f1651682ddd1c8ed</guid>
+<pubDate>Sat, 02 Jan 2027 00:10:31 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, rupp.edu.kh — an organization based in KH — has fallen victim to a ransomware attack conducted by the…
+The post Ransomware Group Kodot Hits: rupp.edu.kh appeared first on HookPhish.</description>
+</item>
+<item>
+<title>Ransomware Group payload Hits: Springer GmbH</title>
+<link>https://www.hookphish.com/blog/ransomware-group-payload-hits-springer-gmbh/</link>
+<guid isPermaLink="false">d839b5103a4c9597ccc8b24f2f89d525</guid>
+<pubDate>Fri, 01 Jan 2027 23:30:57 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, Springer GmbH — an organization based in DE — has fallen victim to a ransomware attack conducted by…
+The post Ransomware Group payload Hits: Springer GmbH appeared first on HookPhish.</description>
+</item>
+<item>
+<title>Ransomware Group payload Hits: RUMP STRAHLANLAGEN GmbH and Co. KG</title>
+<link>https://www.hookphish.com/blog/ransomware-group-payload-hits-rump-strahlanlagen-gmbh-and-co-kg/</link>
+<guid isPermaLink="false">dd2df38c4c003d5b3df3cb1617a7ac07</guid>
+<pubDate>Fri, 01 Jan 2027 23:30:54 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, RUMP STRAHLANLAGEN GmbH &amp; Co. KG — an organization based in DE — has fallen victim to a…
+The post Ransomware Group payload Hits: RUMP STRAHLANLAGEN GmbH and Co. KG appeared first on HookPhish.</description>
+</item>
+<item>
+<title>（CVE-2026-97727）ONLYOFFICE Document Server 10.0.0之前版本路径遍历任意文件写入漏洞</title>
+<link>https://vip.tophant.com/detail/2139151213449580544</link>
+<guid isPermaLink="false">b17212a466df543fff86e1be63a96ba9</guid>
+<pubDate>Fri, 01 Jan 2027 23:18:11 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-97727）ONLYOFFICE Document Server 10.0.0之前版本路径遍历任意文件写入漏洞
+任意上传</description>
+</item>
+<item>
+<title>CVE-2026-163807 · A vulnerability was detected in code-projects Concert Hall 1.0. Impacted is an unknown function of the component Buy Ticket Handler. Performing a manipulation r</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163807</link>
+<guid isPermaLink="false">949a4525ba7647fdc0cdf6b2460ff121</guid>
+<pubDate>Fri, 01 Jan 2027 23:18:11 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A vulnerability was detected in code-projects Concert Hall 1.0. Impacted is an unknown function of the component Buy Ticket Handler. Performing a manipulation results in race condition. It is possible to initiate the attack remotely. The attack's complexity is rated as high. The exploitability is considered difficult. The exploit is now public and may be used.</description>
+</item>
+<item>
+<title>（CVE-2026-163807）code-projects Concert Hall 1.0 Buy Ticket Handler 竞争条件漏洞</title>
+<link>https://vip.tophant.com/detail/2139151212929486849</link>
+<guid isPermaLink="false">79612f13d75bdfad912c3063bdd3e474</guid>
+<pubDate>Fri, 01 Jan 2027 23:18:11 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 低危
+（CVE-2026-163807）code-projects Concert Hall 1.0 Buy Ticket Handler 竞争条件漏洞
+条件竞争</description>
+</item>
+<item>
+<title>CVE-2026-97727 · ONLYOFFICE Document Server before 10.0.0 allows path traversal via insufficient validation of a user-controlled file path for the complete-save format path. An</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-97727</link>
+<guid isPermaLink="false">47ef5673e4cb66b7476cb882aa26b53f</guid>
+<pubDate>Fri, 01 Jan 2027 23:18:11 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+ONLYOFFICE Document Server before 10.0.0 allows path traversal via insufficient validation of a user-controlled file path for the complete-save format path. An unauthenticated remote attacker may exploit this to write arbitrary content to filesystem locations accessible by the Document Server service account, potentially leading to unauthorized file modification or further system compromise.</description>
+</item>
+<item>
+<title>（CVE-2026-163806）Concert Hall 1.0 信息泄露漏洞</title>
+<link>https://vip.tophant.com/detail/2139151212929486850</link>
+<guid isPermaLink="false">d95c7d14a66a9a1cb19cdaec1b349c02</guid>
+<pubDate>Fri, 01 Jan 2027 23:18:10 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163806）Concert Hall 1.0 信息泄露漏洞
+信息泄露</description>
+</item>
+<item>
+<title>（CVE-2026-163805）code-projects Concert Hall 1.0 myConcert_Get_BookedSeats.php SQL注入漏洞</title>
+<link>https://vip.tophant.com/detail/2139151212971429888</link>
+<guid isPermaLink="false">a576070869b14256d83654ebac29885d</guid>
+<pubDate>Fri, 01 Jan 2027 23:18:10 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-163805）code-projects Concert Hall 1.0 myConcert_Get_BookedSeats.php SQL注入漏洞
+注入</description>
+</item>
+<item>
+<title>CVE-2026-163806 · A security vulnerability has been detected in code-projects Concert Hall 1.0. This issue affects some unknown processing of the file ajax_php/myConcert_Get_Book</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163806</link>
+<guid isPermaLink="false">2437e3dd2b894ed52f6f3eb37bd53dfd</guid>
+<pubDate>Fri, 01 Jan 2027 23:18:10 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A security vulnerability has been detected in code-projects Concert Hall 1.0. This issue affects some unknown processing of the file ajax_php/myConcert_Get_BookedSeats.php. Such manipulation leads to information disclosure. The attack may be performed from remote. The exploit has been disclosed publicly and may be used.</description>
+</item>
+<item>
+<title>CVE-2026-163805 · A weakness has been identified in code-projects Concert Hall 1.0. This vulnerability affects unknown code of the file ajax_php/myConcert_Get_BookedSeats.php. Th</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163805</link>
+<guid isPermaLink="false">070597b3084479d0890262cc1accee91</guid>
+<pubDate>Fri, 01 Jan 2027 23:18:10 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A weakness has been identified in code-projects Concert Hall 1.0. This vulnerability affects unknown code of the file ajax_php/myConcert_Get_BookedSeats.php. This manipulation of the argument serverEvent/serverDate/serverVenue causes sql injection. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for attacks.</description>
+</item>
+<item>
+<title>Ransomware Group Wasp Hits: AXA Sigorta</title>
+<link>https://www.hookphish.com/blog/ransomware-group-wasp-hits-axa-sigorta/</link>
+<guid isPermaLink="false">af002075d32c5c718942f6dd73f13970</guid>
+<pubDate>Fri, 01 Jan 2027 23:00:09 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, AXA Sigorta — an organization based in TR — has fallen victim to a ransomware attack conducted by…
+The post Ransomware Group Wasp Hits: AXA Sigorta appeared first on HookPhish.</description>
+</item>
+<item>
+<title>CVE-2026-163804 · A security flaw has been discovered in code-projects Concert Hall 1.0. This affects an unknown part of the file ajax_php/myConcert_Get_Hall_SeatsValue_toDraw.ph</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163804</link>
+<guid isPermaLink="false">368e4474c09e0bf58ff0040a95aa196c</guid>
+<pubDate>Fri, 01 Jan 2027 22:19:48 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A security flaw has been discovered in code-projects Concert Hall 1.0. This affects an unknown part of the file ajax_php/myConcert_Get_Hall_SeatsValue_toDraw.php. The manipulation of the argument serverHall_Id results in sql injection. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks.</description>
+</item>
+<item>
+<title>（CVE-2026-163804）code-projects Concert Hall 1.0 的 myConcert_Get_Hall_SeatsValue_toDraw.php 中 serverHall_Id 参数存在 SQL 注入漏洞</title>
+<link>https://vip.tophant.com/detail/2139151212929486851</link>
+<guid isPermaLink="false">2a9a1fa1a13fd12ffe5146493b2bc444</guid>
+<pubDate>Fri, 01 Jan 2027 22:19:48 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-163804）code-projects Concert Hall 1.0 的 myConcert_Get_Hall_SeatsValue_toDraw.php 中 serverHall_Id 参数存在 SQL 注入漏洞
+注入</description>
+</item>
+<item>
+<title>CVE-2026-163803 · A vulnerability was identified in averygan ReClip up to 1d161d15a4fe93d9b3371377f0a421dc3e965b10. Affected by this issue is the function get_info/get_playlist_i</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163803</link>
+<guid isPermaLink="false">f8b83bf1561de2ce057b95dc76713534</guid>
+<pubDate>Fri, 01 Jan 2027 22:19:47 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A vulnerability was identified in averygan ReClip up to 1d161d15a4fe93d9b3371377f0a421dc3e965b10. Affected by this issue is the function get_info/get_playlist_info/run_download of the file app.py of the component Api Info/Api Playlist/Api Download. The manipulation of the argument url leads to argument injection. Remote exploitation of the attack is possible. This product follows a rolling release approach for continuous delivery, so version details for affected or updated releases are not provided. The pull request to fix this issue awaits acceptance.</description>
+</item>
+<item>
+<title>（CVE-2026-163802）D-Link DCS-932L 操作系统命令注入漏洞</title>
+<link>https://vip.tophant.com/detail/2139151212929486852</link>
+<guid isPermaLink="false">ecef5b40a8878430313a88d1335cdc64</guid>
+<pubDate>Fri, 01 Jan 2027 22:19:47 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 严重
+（CVE-2026-163802）D-Link DCS-932L 操作系统命令注入漏洞
+命令注入</description>
+</item>
+<item>
+<title>CVE-2026-163801 · A flaw has been found in D-Link DAP-1360 6.15E.UB01. This affects an unknown function of the file /cgi-bin/webproc of the component CGI. This manipulation cause</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163801</link>
+<guid isPermaLink="false">c2f3a8512f4912a00d84bb27f8d4e56d</guid>
+<pubDate>Fri, 01 Jan 2027 22:19:47 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+A flaw has been found in D-Link DAP-1360 6.15E.UB01. This affects an unknown function of the file /cgi-bin/webproc of the component CGI. This manipulation causes stack-based buffer overflow. The attack can be initiated remotely. The exploit has been published and may be used. This vulnerability only affects products that are no longer supported by the maintainer.</description>
+</item>
+<item>
+<title>CVE-2026-163802 · A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function websKernalParameter of the file /bin/alphapd. Such manipulation of the argu</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163802</link>
+<guid isPermaLink="false">815a28d1b7659d1ed589a0f2c3c6c28c</guid>
+<pubDate>Fri, 01 Jan 2027 22:19:47 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 严重
+A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function websKernalParameter of the file /bin/alphapd. Such manipulation of the argument Currenttime leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used.</description>
+</item>
+<item>
+<title>（CVE-2026-163801）D-Link DAP-1360 CGI webproc 远程栈缓冲区溢出漏洞</title>
+<link>https://vip.tophant.com/detail/2139151212929486848</link>
+<guid isPermaLink="false">4c33d8e611cff5d4350ae2c37a49533a</guid>
+<pubDate>Fri, 01 Jan 2027 22:19:47 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-163801）D-Link DAP-1360 CGI webproc 远程栈缓冲区溢出漏洞
+内存损坏</description>
+</item>
+<item>
+<title>（CVE-2026-163803）ReClip 多个 API 函数 url 参数注入漏洞</title>
+<link>https://vip.tophant.com/detail/2139151212984012800</link>
+<guid isPermaLink="false">2d6f5156f260a7772980e817190d0563</guid>
+<pubDate>Fri, 01 Jan 2027 22:19:47 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-163803）ReClip 多个 API 函数 url 参数注入漏洞
+注入</description>
+</item>
+<item>
+<title>Ransomware Group Redpipe Hits: B9822EE71B488F56</title>
+<link>https://www.hookphish.com/blog/ransomware-group-redpipe-hits-b9822ee71b488f56/</link>
+<guid isPermaLink="false">703208b663874920957901a17aae1ca8</guid>
+<pubDate>Fri, 01 Jan 2027 22:00:20 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, B9822EE71B488F56 — an organization based in RU — has fallen victim to a ransomware attack conducted by the…
+The post Ransomware Group Redpipe Hits: B9822EE71B488F56 appeared first on HookPhish.</description>
+</item>
+<item>
+<title>CVE-2026-163799 · A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. The affected element is the function UPGCGI_WebShell of the file /cgi-bin/webu</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163799</link>
+<guid isPermaLink="false">d5acc6ff7f4cfa9f01d7e69200c3b5a1</guid>
+<pubDate>Fri, 01 Jan 2027 21:18:03 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. The affected element is the function UPGCGI_WebShell of the file /cgi-bin/webupg. The manipulation of the argument cmd leads to os command injection. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the maintainer.</description>
+</item>
+<item>
+<title>CVE-2026-163800 · A vulnerability was detected in D-Link DAP-1360 6.15E.UB01/6.08b01. The impacted element is an unknown function of the file /cgi-bin/webupg of the component web</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163800</link>
+<guid isPermaLink="false">be579187abc1683c412ad70ea61fe580</guid>
+<pubDate>Fri, 01 Jan 2027 21:18:03 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A vulnerability was detected in D-Link DAP-1360 6.15E.UB01/6.08b01. The impacted element is an unknown function of the file /cgi-bin/webupg of the component webupg. The manipulation results in path traversal. It is possible to launch the attack remotely. The exploit is now public and may be used. This vulnerability only affects products that are no longer supported by the maintainer.</description>
+</item>
+<item>
+<title>（CVE-2026-163799）D-Link DAP-1360 远程操作系统命令注入漏洞</title>
+<link>https://vip.tophant.com/detail/2139121013412204544</link>
+<guid isPermaLink="false">34d612164a48bf705d74e36a50d90615</guid>
+<pubDate>Fri, 01 Jan 2027 21:18:03 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-163799）D-Link DAP-1360 远程操作系统命令注入漏洞
+命令注入</description>
+</item>
+<item>
+<title>（CVE-2026-163800）D-Link DAP-1360 webupg 路径遍历漏洞</title>
+<link>https://vip.tophant.com/detail/2139121013449953280</link>
+<guid isPermaLink="false">1f93040ef6e0c1f21c357266aa0fa2b7</guid>
+<pubDate>Fri, 01 Jan 2027 21:18:03 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163800）D-Link DAP-1360 webupg 路径遍历漏洞
+路径遍历</description>
+</item>
+<item>
+<title>CVE-2026-163797 · A security flaw has been discovered in mangoDataAi mango-Data up to 3d3caf12e5bd2bf92856d169ad313ef874535c14. This issue affects the function executeQuery of th</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163797</link>
+<guid isPermaLink="false">a9a62592050a678ac8459713cd01eef0</guid>
+<pubDate>Fri, 01 Jan 2027 21:18:02 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A security flaw has been discovered in mangoDataAi mango-Data up to 3d3caf12e5bd2bf92856d169ad313ef874535c14. This issue affects the function executeQuery of the file DataSourceServiceImpl.java of the component Data Source Query Endpoint. Performing a manipulation of the argument url results in deserialization. The attack is possible to be carried out remotely. The exploit has been released to the public and may be used for attacks. This product adopts a rolling release strategy to maintain continuous delivery. Therefore, version details for affected or updated releases cannot be specified. The project was informed of the problem early through an issue report but has not responded yet.</description>
+</item>
+<item>
+<title>（CVE-2026-163797）mangoDataAi mango-Data 数据源查询端点 executeQuery 函数 url 参数反序列化漏洞</title>
+<link>https://vip.tophant.com/detail/2139121013160546304</link>
+<guid isPermaLink="false">977a7902d64ec4542b5128d238119967</guid>
+<pubDate>Fri, 01 Jan 2027 21:18:02 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163797）mangoDataAi mango-Data 数据源查询端点 executeQuery 函数 url 参数反序列化漏洞
+未正确校验输入</description>
+</item>
+<item>
+<title>（CVE-2026-163798）LarkMidTable BaseQueryTool getDataSource 代码注入漏洞</title>
+<link>https://vip.tophant.com/detail/2139121013374455808</link>
+<guid isPermaLink="false">90852363dfc4395ca08eabc612f7578f</guid>
+<pubDate>Fri, 01 Jan 2027 21:18:02 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163798）LarkMidTable BaseQueryTool getDataSource 代码注入漏洞
+注入</description>
+</item>
+<item>
+<title>CVE-2026-163798 · A weakness has been identified in birdLark LarkMidTable 2.1.2. Impacted is the function getDataSource of the file larkmidtable-web/larkmt-admin/src/main/java/co</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163798</link>
+<guid isPermaLink="false">6e75371fc72d3e3fb407662a0a72177f</guid>
+<pubDate>Fri, 01 Jan 2027 21:18:02 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A weakness has been identified in birdLark LarkMidTable 2.1.2. Impacted is the function getDataSource of the file larkmidtable-web/larkmt-admin/src/main/java/com/larkmt/cn/admin/tool/query/BaseQueryTool.java of the component larkmt-admin. Executing a manipulation of the argument jdbcUrl/jdbcDriverClass can lead to code injection. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. The project was informed of the problem early through an issue report but has not responded yet.</description>
+</item>
+<item>
+<title>Ransomware Group lockbit5 Hits: islandsmilesdental.com</title>
+<link>https://www.hookphish.com/blog/ransomware-group-lockbit5-hits-islandsmilesdental-com/</link>
+<guid isPermaLink="false">49bc3d4b6bea6c68f7c45178e0cec5b0</guid>
+<pubDate>Fri, 01 Jan 2027 20:40:18 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, islandsmilesdental.com — an organization based in US — has fallen victim to a ransomware attack conducted by the…
+The post Ransomware Group lockbit5 Hits: islandsmilesdental.com appeared first on Ho</description>
+</item>
+<item>
+<title>Ransomware Group lockbit5 Hits: tokengroup.com</title>
+<link>https://www.hookphish.com/blog/ransomware-group-lockbit5-hits-tokengroup-com/</link>
+<guid isPermaLink="false">5ab8ce6532e22946a3c8235b9e95296c</guid>
+<pubDate>Fri, 01 Jan 2027 20:40:15 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, tokengroup.com — an organization based in CN — has fallen victim to a ransomware attack conducted by the…
+The post Ransomware Group lockbit5 Hits: tokengroup.com appeared first on HookPhish.</description>
+</item>
+<item>
+<title>Ransomware Group lockbit5 Hits: elmobadara.com</title>
+<link>https://www.hookphish.com/blog/ransomware-group-lockbit5-hits-elmobadara-com/</link>
+<guid isPermaLink="false">72c397e017354944fa056bccadd0b882</guid>
+<pubDate>Fri, 01 Jan 2027 20:40:12 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, elmobadara.com — an organization based in EG — has fallen victim to a ransomware attack conducted by the…
+The post Ransomware Group lockbit5 Hits: elmobadara.com appeared first on HookPhish.</description>
+</item>
+<item>
+<title>Ransomware Group lockbit5 Hits: posteitaliane.it</title>
+<link>https://www.hookphish.com/blog/ransomware-group-lockbit5-hits-posteitaliane-it/</link>
+<guid isPermaLink="false">325bca34e5a564962e2cda0e139ad7f8</guid>
+<pubDate>Fri, 01 Jan 2027 20:40:08 GMT</pubDate>
+<category>安全资讯</category>
+<category>HookPhish</category>
+<description>HookPhish · 安全资讯 · 未知
+Summary In the latest cybersecurity news, posteitaliane.it — an organization based in IT — has fallen victim to a ransomware attack conducted by the…
+The post Ransomware Group lockbit5 Hits: posteitaliane.it appeared first on HookPhish.</description>
+</item>
+<item>
+<title>（CVE-2026-163796）GPAC MPEG表单布局约束处理程序存在越界读取漏洞</title>
+<link>https://vip.tophant.com/detail/2139121013156352000</link>
+<guid isPermaLink="false">dd36059b700621c59b24a41847f35ff3</guid>
+<pubDate>Fri, 01 Jan 2027 20:18:35 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163796）GPAC MPEG表单布局约束处理程序存在越界读取漏洞
+内存损坏</description>
+</item>
+<item>
+<title>CVE-2026-163990 · lscgid in LiteSpeed Web Server Enterprise before 6.3.7 and OpenLiteSpeed before 1.9.3 allows a user who can write .htaccess files and execute CGI scripts in a v</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163990</link>
+<guid isPermaLink="false">cdca9936a70c78c72c4f3b2615e07f43</guid>
+<pubDate>Fri, 01 Jan 2027 20:18:35 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+lscgid in LiteSpeed Web Server Enterprise before 6.3.7 and OpenLiteSpeed before 1.9.3 allows a user who can write .htaccess files and execute CGI scripts in a virtual host to write attacker-controlled data to root-owned files, leading to privilege escalation to root. lscgid runs as root and, before switching to the unprivileged CGI uid, calls fixStderrLogPermission(), which lstat()s the path taken from the internal LS_STDERR_LOG environment variable and then open()s that path as root and dup2()s the descriptor onto the CGI's stderr (fd 2). The check only requires that the target exists, is not a symbolic link, and is owned by a uid different from the CGI uid. LiteSpeed Web Server normally sets LS_STDERR_LOG itself, but an attacker can override this through .htaccess 'SetEnv LS_STDERR_LOG &lt;path&gt;' or a RewriteRule with the '[E=LS_STDERR_LOG:&lt;path&gt;]' flag on OpenLiteSpeed (which does not process SetEnv in .htaccess). Pointing the variable at, for example /etc/crontab or /etc/cron.d, and writing a valid cron line to the CGI's stderr, results in arbitrary command execution as root.</description>
+</item>
+<item>
+<title>CVE-2026-163795 · A vulnerability was determined in GPAC up to 372ac036e368ccea7ec6618f0e56475e40726f6e. This affects the function sh_apply/sv_apply of the file src/compositor/mp</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163795</link>
+<guid isPermaLink="false">b7eab7946a416c4ae2c5b55ab8de5689</guid>
+<pubDate>Fri, 01 Jan 2027 20:18:35 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A vulnerability was determined in GPAC up to 372ac036e368ccea7ec6618f0e56475e40726f6e. This affects the function sh_apply/sv_apply of the file src/compositor/mpeg4_form.c of the component MPEG4 Form Node Constraint Handler. This manipulation causes out-of-bounds read. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. The pull request to fix this issue awaits acceptance.</description>
+</item>
+<item>
+<title>CVE-2026-163796 · A vulnerability was identified in GPAC 26.07.0. This vulnerability affects the function sh_apply/sv_apply of the file src/compositor/mpeg4_form.c of the compone</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163796</link>
+<guid isPermaLink="false">a5dbe189abd01eea8a339945c11f4868</guid>
+<pubDate>Fri, 01 Jan 2027 20:18:35 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A vulnerability was identified in GPAC 26.07.0. This vulnerability affects the function sh_apply/sv_apply of the file src/compositor/mpeg4_form.c of the component MPEG Form Layout Constraint Handlers. Such manipulation leads to out-of-bounds read. The attack can be executed remotely. The exploit is publicly available and might be used. The pull request to fix this issue awaits acceptance.</description>
+</item>
+<item>
+<title>（CVE-2026-162595）Plugins360 Labs All-in-One Video Gallery 存储型跨站脚本漏洞</title>
+<link>https://vip.tophant.com/detail/2139121013332512768</link>
+<guid isPermaLink="false">79202d23245b0e8fb2dcad958be36a89</guid>
+<pubDate>Fri, 01 Jan 2027 20:18:35 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-162595）Plugins360 Labs All-in-One Video Gallery 存储型跨站脚本漏洞
+跨站脚本攻击</description>
+</item>
+<item>
+<title>CVE-2026-162595 · Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Plugins360 Labs All-in-One Video Gallery all-in-one-video-</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162595</link>
+<guid isPermaLink="false">3f67bfd55869e8c2101af6faa42473d7</guid>
+<pubDate>Fri, 01 Jan 2027 20:18:35 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Plugins360 Labs All-in-One Video Gallery all-in-one-video-gallery allows Stored XSS.This issue affects All-in-One Video Gallery: from n/a before 5.5.0.</description>
+</item>
+<item>
+<title>（CVE-2026-163795）GPAC MPEG4表单节点约束处理程序越界读取漏洞</title>
+<link>https://vip.tophant.com/detail/2139121013160546305</link>
+<guid isPermaLink="false">38ce86bd2733cedcac71121a3370b742</guid>
+<pubDate>Fri, 01 Jan 2027 20:18:35 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163795）GPAC MPEG4表单节点约束处理程序越界读取漏洞
+内存损坏</description>
+</item>
+<item>
+<title>CVE-2026-162597 · Allocation of Resources Without Limits or Throttling vulnerability in Plugins360 Labs All-in-One Video Gallery all-in-one-video-gallery allows HTTP DoS.This iss</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162597</link>
+<guid isPermaLink="false">354cbf3f52d9e91cf02ce2d03552848e</guid>
+<pubDate>Fri, 01 Jan 2027 20:18:35 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Allocation of Resources Without Limits or Throttling vulnerability in Plugins360 Labs All-in-One Video Gallery all-in-one-video-gallery allows HTTP DoS.This issue affects All-in-One Video Gallery: from n/a before 5.5.0.</description>
+</item>
+<item>
+<title>（CVE-2026-162597）All-in-One Video Gallery 无限制资源分配导致HTTP拒绝服务</title>
+<link>https://vip.tophant.com/detail/2139121013106020352</link>
+<guid isPermaLink="false">287bb7e8356ff07553816d526b01cc39</guid>
+<pubDate>Fri, 01 Jan 2027 20:18:35 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-162597）All-in-One Video Gallery 无限制资源分配导致HTTP拒绝服务
+资源分配未做限制</description>
+</item>
+<item>
+<title>（CVE-2026-163990）LiteSpeed Web Server 与 OpenLiteSpeed lscgid 环境变量覆盖导致任意文件写入并提升至 root 权限</title>
+<link>https://vip.tophant.com/detail/2139121013559005184</link>
+<guid isPermaLink="false">2872a8e3fee403439e762c2b20c67d47</guid>
+<pubDate>Fri, 01 Jan 2027 20:18:35 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-163990）LiteSpeed Web Server 与 OpenLiteSpeed lscgid 环境变量覆盖导致任意文件写入并提升至 root 权限
+不正确的资源传输</description>
+</item>
+<item>
+<title>CVE-2026-156503 · The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-156503</link>
+<guid isPermaLink="false">f8f06c5118fda098b2fde25ca405c2ae</guid>
+<pubDate>Fri, 01 Jan 2027 20:18:34 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 严重
+The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-ajax.php. This is due to password reset emails being stored in the translation dictionary when the wp-login.php check in the wp_mail_filter function is evaded, and to an SQL comment injection that exposes every dictionary row. This makes it possible for unauthenticated attackers to extract the password reset link of any user, including administrators, with the plaintext reset key and login name, and use it to set a new password and take over the account. This affects sites on Apache servers with the default wp-config.php layout and at least one translation language configured.</description>
+</item>
+<item>
+<title>（CVE-2026-156503）TranslatePress插件trp-ajax.php语言参数敏感信息泄露导致账户接管</title>
+<link>https://vip.tophant.com/detail/2139121013668057089</link>
+<guid isPermaLink="false">372785547ce9feca1c12bef4699338ff</guid>
+<pubDate>Fri, 01 Jan 2027 20:18:34 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 严重
+（CVE-2026-156503）TranslatePress插件trp-ajax.php语言参数敏感信息泄露导致账户接管
+弱密码恢复机制过弱</description>
+</item>
+<item>
+<title>CVE-2026-147263 · The Email Log plugin for WordPress is vulnerable to Stored Cross-Site Scripting via logged email content in all versions up to, and including, 2.64 due to insuf</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-147263</link>
+<guid isPermaLink="false">5fe4163521b99bc6036838f344084d73</guid>
+<pubDate>Fri, 01 Jan 2027 20:18:33 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+The Email Log plugin for WordPress is vulnerable to Stored Cross-Site Scripting via logged email content in all versions up to, and including, 2.64 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload is delivered through a public comment whose entity-encoded markup WordPress core decodes into the logged notification email, and it executes when an administrator views that email in the plugin's View Content modal and clicks on the page.</description>
+</item>
+<item>
+<title>（CVE-2026-147263）WordPress Email Log插件存储型跨站脚本漏洞</title>
+<link>https://vip.tophant.com/detail/2139121013668057088</link>
+<guid isPermaLink="false">13d9ee6112dd84c2f7c99053c0122408</guid>
+<pubDate>Fri, 01 Jan 2027 20:18:33 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-147263）WordPress Email Log插件存储型跨站脚本漏洞
+跨站脚本攻击</description>
+</item>
+<item>
+<title>（CVE-2026-163794）GPAC MP4Box image_setProperty 越界写漏洞</title>
+<link>https://vip.tophant.com/detail/2139090832668626944</link>
+<guid isPermaLink="false">f76c06cb775134e38f62790e7e37a0fa</guid>
+<pubDate>Fri, 01 Jan 2027 19:17:25 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163794）GPAC MP4Box image_setProperty 越界写漏洞
+内存损坏</description>
+</item>
+<item>
+<title>CVE-2026-163794 · A vulnerability was found in GPAC up to 26.07.0. Affected by this issue is the function image_setProperty of the file src/scenegraph/vrml_js.c of the component</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163794</link>
+<guid isPermaLink="false">c74bd78b831adcbc19c0e42ccde0e763</guid>
+<pubDate>Fri, 01 Jan 2027 19:17:25 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 低危
+A vulnerability was found in GPAC up to 26.07.0. Affected by this issue is the function image_setProperty of the file src/scenegraph/vrml_js.c of the component MP4Box. The manipulation results in out-of-bounds write. The attack must be initiated from a local position. The exploit has been made public and could be used. The pull request to fix this issue awaits acceptance.</description>
+</item>
+<item>
+<title>CVE-2026-163793 · A vulnerability has been found in kerbart mcp-network-tool up to 34100dc9e139e02bc70b1b11f000dfc48026164b. Affected by this vulnerability is the function valida</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163793</link>
+<guid isPermaLink="false">f7efbcae0fbde71a455f131f3f024dee</guid>
+<pubDate>Fri, 01 Jan 2027 19:17:24 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 中危
+A vulnerability has been found in kerbart mcp-network-tool up to 34100dc9e139e02bc70b1b11f000dfc48026164b. Affected by this vulnerability is the function validate_host of the file src/utils/security.py of the component SecurityValidator. The manipulation leads to server-side request forgery. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. This product uses a rolling release model to deliver continuous updates. As a result, specific version information for affected or updated releases is not available. The project was informed of the problem early through an issue report but has not responded yet.</description>
+</item>
+<item>
+<title>（CVE-2026-163793）kerbart mcp-network-tool SecurityValidator 组件 validate_host 函数服务端请求伪造漏洞</title>
+<link>https://vip.tophant.com/detail/2139090831867514880</link>
+<guid isPermaLink="false">1fed612ec5d2497546ace36e04162d59</guid>
+<pubDate>Fri, 01 Jan 2027 19:17:24 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163793）kerbart mcp-network-tool SecurityValidator 组件 validate_host 函数服务端请求伪造漏洞
+服务器端请求伪造</description>
+</item>
+<item>
+<title>CVE-2026-162599 · Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Webful Creations RepairBuddy computer-repair-shop allows S</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-162599</link>
+<guid isPermaLink="false">df285c5ba9f0ab3d860f0890891f82ba</guid>
+<pubDate>Fri, 01 Jan 2027 19:17:23 GMT</pubDate>
+<category>漏洞库</category>
+<category>NVD</category>
+<description>NVD · 漏洞库 · 高危
+Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Webful Creations RepairBuddy computer-repair-shop allows Stored XSS.This issue affects RepairBuddy: from n/a before 4.1248.</description>
+</item>
+<item>
+<title>（CVE-2026-162599）Webful Creations RepairBuddy 插件存储型跨站脚本（XSS）漏洞</title>
+<link>https://vip.tophant.com/detail/2139090830848299008</link>
+<guid isPermaLink="false">84f260092bc26430821f921f3b310fed</guid>
+<pubDate>Fri, 01 Jan 2027 19:17:23 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 高危
+（CVE-2026-162599）Webful Creations RepairBuddy 插件存储型跨站脚本（XSS）漏洞
+跨站脚本攻击</description>
+</item>
+<item>
+<title>（CVE-2027-26760）未认证访问管理路由导致管理员账户接管漏洞</title>
+<link>https://vip.tophant.com/detail/2139090829678088192</link>
+<guid isPermaLink="false">72b7b5fac18f96e5e15572ee3030e276</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:24 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 严重
+（CVE-2027-26760）未认证访问管理路由导致管理员账户接管漏洞
+缺少关键功能的身份验证</description>
+</item>
+<item>
+<title>（CVE-2027-26761）drag-drop-content-types-strapi5 插件 1.1.2 之前版本授权绕过导致私有字段泄露漏洞</title>
+<link>https://vip.tophant.com/detail/2139090830546309120</link>
+<guid isPermaLink="false">56de4f567ff53269abd82d9373d385ac</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:24 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2027-26761）drag-drop-content-types-strapi5 插件 1.1.2 之前版本授权绕过导致私有字段泄露漏洞
+权限绕过</description>
+</item>
 <item>
 <title>CVE-2027-26760 · drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that allows unauthenticated attackers to access arbitrary content t</title>
 <link>https://nvd.nist.gov/vuln/detail/CVE-2027-26760</link>
@@ -64,6 +687,28 @@ Impact
 An authenticated user can write files into any folder of any volume, including volumes they have no access to. Only files with an allowed extension can be written, and the save fails if the filename is already taken in the destination folder. For volumes whose files are served from the site's domain, this lets the user publish arbitrary content there.</description>
 </item>
 <item>
+<title>（CVE-2027-1984）Craft CMS 资产跨卷移动缺少目标卷权限校验导致任意卷文件写入</title>
+<link>https://vip.tophant.com/detail/2139090828625317888</link>
+<guid isPermaLink="false">6d84d5ddfa561b73836ded93ace1642b</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:23 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2027-1984）Craft CMS 资产跨卷移动缺少目标卷权限校验导致任意卷文件写入
+缺少授权</description>
+</item>
+<item>
+<title>（CVE-2027-26759）AudioBookRequest 初始化端点缺失认证导致未授权创建管理员漏洞</title>
+<link>https://vip.tophant.com/detail/2139090829283823616</link>
+<guid isPermaLink="false">655223d362f2cf99ef48eabcc53f4288</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:23 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 严重
+（CVE-2027-26759）AudioBookRequest 初始化端点缺失认证导致未授权创建管理员漏洞
+缺少关键功能的身份验证</description>
+</item>
+<item>
 <title>CVE-2026-163977 · OpenLearnX 2.0.1 before 3.0.1 contains an authentication bypass vulnerability in resolve_user_identity() that trusts client-supplied X-User-ID and X-Wallet-Addr</title>
 <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163977</link>
 <guid isPermaLink="false">d80766a02af35581cc639c4a8bed1d97</guid>
@@ -72,6 +717,17 @@ An authenticated user can write files into any folder of any volume, including v
 <category>NVD</category>
 <description>NVD · 漏洞库 · 中危
 OpenLearnX 2.0.1 before 3.0.1 contains an authentication bypass vulnerability in resolve_user_identity() that trusts client-supplied X-User-ID and X-Wallet-Address headers when no valid JWT is present. Unauthenticated attackers can supply another user's identifier to mark lessons complete and record course, coding, quiz and exam activity under that user's account.</description>
+</item>
+<item>
+<title>（CVE-2026-163976）OpenLearnX 钱包认证绕过导致未授权访问与资料篡改漏洞</title>
+<link>https://vip.tophant.com/detail/2139090826943401984</link>
+<guid isPermaLink="false">bc1f36b8010a1e21bbae80c5c0ac2b48</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:22 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163976）OpenLearnX 钱包认证绕过导致未授权访问与资料篡改漏洞
+通过欺骗导致权限绕过</description>
 </item>
 <item>
 <title>CVE-2026-163976 · OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in verify_wallet_authentication() that accepts client-supplied wallet identifiers when n</title>
@@ -84,6 +740,28 @@ OpenLearnX 2.0.1 before 3.0.1 contains an authentication bypass vulnerability in
 OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in verify_wallet_authentication() that accepts client-supplied wallet identifiers when no valid JWT is presented. Unauthenticated attackers can send a victim's public wallet address in the X-Wallet-Address header to read dashboard data and change the victim's username and profile.</description>
 </item>
 <item>
+<title>（CVE-2026-163977）OpenLearnX resolve_user_identity() 身份验证绕过漏洞</title>
+<link>https://vip.tophant.com/detail/2139090828495294464</link>
+<guid isPermaLink="false">5af6fc030a11f637f86234c443a30abb</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:22 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163977）OpenLearnX resolve_user_identity() 身份验证绕过漏洞
+通过欺骗导致权限绕过</description>
+</item>
+<item>
+<title>（CVE-2026-163975）OpenLearnX 钱包登录认证绕过漏洞</title>
+<link>https://vip.tophant.com/detail/2139090826708520960</link>
+<guid isPermaLink="false">583f392003c6ea65baf30c768705fef4</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:22 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 严重
+（CVE-2026-163975）OpenLearnX 钱包登录认证绕过漏洞
+数据加密签名验证不当</description>
+</item>
+<item>
 <title>CVE-2026-163975 · OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_login() handler for POST /api/auth/wallet-login because verify_wallet_sign</title>
 <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163975</link>
 <guid isPermaLink="false">4d263e1815a8c1f491524154469277c9</guid>
@@ -92,6 +770,17 @@ OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in verif
 <category>NVD</category>
 <description>NVD · 漏洞库 · 严重
 OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_login() handler for POST /api/auth/wallet-login because verify_wallet_signature() is a stub returning True. Unauthenticated attackers can submit any wallet address with an arbitrary signature to obtain a valid JWT, taking over or creating the account bound to that wallet.</description>
+</item>
+<item>
+<title>（CVE-2026-163970）Formbricks 5.3.0 之前版本 PIN 保护链接问卷身份验证绕过漏洞</title>
+<link>https://vip.tophant.com/detail/2139090822853955584</link>
+<guid isPermaLink="false">e85719b1417b6442c31125bcb7134f07</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:21 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163970）Formbricks 5.3.0 之前版本 PIN 保护链接问卷身份验证绕过漏洞
+客户端强制执行服务器端安全机制</description>
 </item>
 <item>
 <title>CVE-2026-163972 · Formbricks before 5.0.0 contains an authorization bypass vulnerability that allows unauthenticated attackers to bypass single-use link protection in the v1 clie</title>
@@ -112,6 +801,39 @@ Formbricks before 5.0.0 contains an authorization bypass vulnerability that allo
 <category>NVD</category>
 <description>NVD · 漏洞库 · 中危
 Formbricks before 5.3.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge verified emails by supplying data.verifiedEmail to client response endpoints. Attackers can submit or patch responses via the v1 and v2 client responses APIs under any email address, impersonating respondents and blocking victims through the one-response-per-email check.</description>
+</item>
+<item>
+<title>（CVE-2026-163971）Formbricks 5.3.0之前客户端响应接口身份认证绕过漏洞</title>
+<link>https://vip.tophant.com/detail/2139090823621513216</link>
+<guid isPermaLink="false">638f3844cc73c9ebba8a5ed75b54279b</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:21 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163971）Formbricks 5.3.0之前客户端响应接口身份认证绕过漏洞
+客户端强制执行服务器端安全机制</description>
+</item>
+<item>
+<title>（CVE-2026-163974）Data-Analysis-Agent 代理图片接口存在未授权服务端请求伪造漏洞</title>
+<link>https://vip.tophant.com/detail/2139090826087763968</link>
+<guid isPermaLink="false">4a76cfe4efa7814a46374da293b05804</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:21 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 低危
+（CVE-2026-163974）Data-Analysis-Agent 代理图片接口存在未授权服务端请求伪造漏洞
+服务器端请求伪造</description>
+</item>
+<item>
+<title>（CVE-2026-163973）Data-Analysis-Agent 未认证远程代码执行漏洞</title>
+<link>https://vip.tophant.com/detail/2139090825873854464</link>
+<guid isPermaLink="false">2ee5afa2c8728fdfac857fa83206daac</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:21 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 严重
+（CVE-2026-163973）Data-Analysis-Agent 未认证远程代码执行漏洞
+缺少关键功能的身份验证</description>
 </item>
 <item>
 <title>CVE-2026-163973 · Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability that allows network attackers to launch stdio MCP servers via P</title>
@@ -142,6 +864,61 @@ Data-Analysis-Agent before 1.7.2 contains a server-side request forgery vulnerab
 <category>NVD</category>
 <description>NVD · 漏洞库 · 中危
 Formbricks before 5.3.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to submit responses to PIN-protected link surveys without the PIN. Attackers who know survey and environment IDs can call the v1 and v2 client responses endpoints, which never check survey.pin, to create and finish responses.</description>
+</item>
+<item>
+<title>（CVE-2026-163972）Formbricks 5.0.0之前版本单次使用链接保护授权绕过漏洞</title>
+<link>https://vip.tophant.com/detail/2139090824481345536</link>
+<guid isPermaLink="false">002bf11bb8063e4df1cbdb18a38a5e32</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:21 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163972）Formbricks 5.0.0之前版本单次使用链接保护授权绕过漏洞
+未正确执行单一、唯一操作的限制</description>
+</item>
+<item>
+<title>(CVE-2026-163968) Formbricks 5.3.0之前版本未授权信息泄露漏洞</title>
+<link>https://vip.tophant.com/detail/2139090823789285376</link>
+<guid isPermaLink="false">fb1b508f9ef6f6a79ef7a4df77b0d036</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:20 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+(CVE-2026-163968) Formbricks 5.3.0之前版本未授权信息泄露漏洞
+信息泄露</description>
+</item>
+<item>
+<title>（CVE-2026-163966）EGroupware 文件管理器遗留调试脚本信息泄露漏洞</title>
+<link>https://vip.tophant.com/detail/2139090822241587200</link>
+<guid isPermaLink="false">e7e696cd85474f7ea274ead13a707e63</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:20 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163966）EGroupware 文件管理器遗留调试脚本信息泄露漏洞
+活跃调试代码</description>
+</item>
+<item>
+<title>（CVE-2026-163967）EGroupware 文件上传扩展名黑名单大小写绕过导致任意代码执行漏洞</title>
+<link>https://vip.tophant.com/detail/2139090823004950528</link>
+<guid isPermaLink="false">cc80012e824df4b0445f6b97d0ac69c0</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:20 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163967）EGroupware 文件上传扩展名黑名单大小写绕过导致任意代码执行漏洞
+任意上传</description>
+</item>
+<item>
+<title>（CVE-2026-163965）EGroupware CalDAV订阅REST客户端重定向绕过公网IP校验导致的SSRF漏洞</title>
+<link>https://vip.tophant.com/detail/2139090820731637760</link>
+<guid isPermaLink="false">c276ddbc11a35528c4eb00c8e005c629</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:20 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 低危
+（CVE-2026-163965）EGroupware CalDAV订阅REST客户端重定向绕过公网IP校验导致的SSRF漏洞
+服务器端请求伪造</description>
 </item>
 <item>
 <title>CVE-2026-163969 · Formbricks before 5.3.0 contains a user enumeration vulnerability that allows unauthenticated attackers to identify registered accounts through response discrep</title>
@@ -184,6 +961,17 @@ EGroupware 23.1.20260710.3 through 23.1.20261021 and 26.7.20260710.3 before 26.1
 EGroupware before 23.1.20261021 and 26.0.20251208 before 26.10.20261012 contains an information disclosure vulnerability in the leftover debug script filemanager/test.php lacking administrator checks. Authenticated attackers can supply an absolute VFS path in the path parameter to reveal file existence, type, mode, owner, size and timestamps in other users' directories.</description>
 </item>
 <item>
+<title>（CVE-2026-163969）Formbricks 5.3.0之前版本通过createEmailTokenAction响应差异导致的未认证用户枚举漏洞</title>
+<link>https://vip.tophant.com/detail/2139090820870049792</link>
+<guid isPermaLink="false">226fb01644b9382e8a1de66fe09d6017</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:20 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163969）Formbricks 5.3.0之前版本通过createEmailTokenAction响应差异导致的未认证用户枚举漏洞
+可观察的响应差异</description>
+</item>
+<item>
 <title>CVE-2026-163967 · EGroupware 26.0.20251208 before 26.10.20261012 contains an unrestricted file upload vulnerability in StreamWrapper::deny_script() that allows authenticated user</title>
 <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163967</link>
 <guid isPermaLink="false">11446dd63b9f7fa5bb50a9ff128fd509</guid>
@@ -224,6 +1012,17 @@ EGroupware before 23.1.20261021 and 26.0.20251208 before 26.10.20261012 contains
 TrailSnap before 0.23.1 contains a missing authentication vulnerability in the /tasks API router that allows unauthenticated attackers to manage background tasks because endpoints lack the get_current_user dependency and owner filtering. Attackers can list all users' tasks to expose photo ids, server file paths and user ids, cancel, retry or delete any task, and pause task categories server-wide.</description>
 </item>
 <item>
+<title>（CVE-2026-163964）EGroupware Token::edit() 授权绕过漏洞导致认证用户可查看其他用户应用密码记录</title>
+<link>https://vip.tophant.com/detail/2139090820366733312</link>
+<guid isPermaLink="false">bbba42d1f0e11d80ad40de396b9c5d95</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:19 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163964）EGroupware Token::edit() 授权绕过漏洞导致认证用户可查看其他用户应用密码记录
+权限绕过</description>
+</item>
+<item>
 <title>CVE-2026-163960 · MonitoRSS through 7.5.3 and 8.0.0-rc.1 before 8.0.0-rc.2 contains a server-side request forgery vulnerability in findOrFetchFeedArticles() external property han</title>
 <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163960</link>
 <guid isPermaLink="false">934d0b0d4d600681be7f1c1e5ab474a5</guid>
@@ -234,6 +1033,39 @@ TrailSnap before 0.23.1 contains a missing authentication vulnerability in the /
 MonitoRSS through 7.5.3 and 8.0.0-rc.1 before 8.0.0-rc.2 contains a server-side request forgery vulnerability in findOrFetchFeedArticles() external property handling, which fetches article links without scheme, address or redirect checks. Authenticated feed owners can send a crafted connection preview request referencing an internal item link to expose loopback, private network and cloud metadata content.</description>
 </item>
 <item>
+<title>（CVE-2026-163962）TrailSnap 密码重置流程认证尝试限制不当导致账户接管</title>
+<link>https://vip.tophant.com/detail/2139090819565621248</link>
+<guid isPermaLink="false">8c428d350feab61ac1909783b0ba9003</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:19 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 严重
+（CVE-2026-163962）TrailSnap 密码重置流程认证尝试限制不当导致账户接管
+弱口令爆破</description>
+</item>
+<item>
+<title>（CVE-2026-163963）ClassicPress 2.6.0至2.8.0之前版本批量删除修订授权绕过漏洞</title>
+<link>https://vip.tophant.com/detail/2139090820014411776</link>
+<guid isPermaLink="false">5d987a546c6a7c6430db979f1909af8c</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:19 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 中危
+（CVE-2026-163963）ClassicPress 2.6.0至2.8.0之前版本批量删除修订授权绕过漏洞
+权限绕过</description>
+</item>
+<item>
+<title>（CVE-2026-163960）MonitoRSS findOrFetchFeedArticles 外部属性处理服务器端请求伪造漏洞</title>
+<link>https://vip.tophant.com/detail/2139090815539089408</link>
+<guid isPermaLink="false">57a286100a6bad73aa4f76e0399db3f2</guid>
+<pubDate>Fri, 01 Jan 2027 18:19:19 GMT</pubDate>
+<category>威胁情报</category>
+<category>斗象漏洞情报</category>
+<description>斗象漏洞情报 · 威胁情报 · 低危
+（CVE-2026-163960）MonitoRSS findOrFetchFeedArticles 外部属性处理服务器端请求伪造漏洞
+服务器端请求伪造</description>
+</item>
+<item>
 <title>CVE-2026-163962 · TrailSnap before 0.23.1 contains an improper restriction of excessive authentication attempts vulnerability in the password reset flow of package/server/app/api</title>
 <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163962</link>
 <guid isPermaLink="false">1f5580cdfe651d0273bbf03910011eb1</guid>
@@ -242,835 +1074,6 @@ MonitoRSS through 7.5.3 and 8.0.0-rc.1 before 8.0.0-rc.2 contains a server-side 
 <category>NVD</category>
 <description>NVD · 漏洞库 · 严重
 TrailSnap before 0.23.1 contains an improper restriction of excessive authentication attempts vulnerability in the password reset flow of package/server/app/api/auth.py that allows unauthenticated attackers to guess security answers without limit. Attackers can retrieve a user's security question via POST /auth/check-reset-user and brute force answers via POST /auth/reset-password to reset passwords and take over accounts, including the administrator.</description>
-</item>
-<item>
-<title>CVE-2026-163959 · MonitoRSS through 7.5.3 and 8.0.0-rc.1 before 8.0.0-rc.2 contains a server-side request forgery vulnerability in the preview-by-url and url-validation endpoints</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163959</link>
-<guid isPermaLink="false">d4023abcc0f038698313d44d1670ca55</guid>
-<pubDate>Fri, 01 Jan 2027 18:19:18 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-MonitoRSS through 7.5.3 and 8.0.0-rc.1 before 8.0.0-rc.2 contains a server-side request forgery vulnerability in the preview-by-url and url-validation endpoints lacking destination host checks. Authenticated users can supply a url in the request body to reach loopback, private network and cloud metadata addresses and read back status codes, errors and feed-shaped content.</description>
-</item>
-<item>
-<title>CVE-2026-163957 · rumdl 0.1.12 before 0.5.0 contains a local command execution vulnerability that allows untrusted repositories to run commands through the code block tools featu</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163957</link>
-<guid isPermaLink="false">6b6ea0ceecb1c92d3d9f165a91a1921f</guid>
-<pubDate>Fri, 01 Jan 2027 18:19:18 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-rumdl 0.1.12 before 0.5.0 contains a local command execution vulnerability that allows untrusted repositories to run commands through the code block tools feature. Attackers can define tool commands in a repository's .rumdl.toml that ToolExecutor::execute() runs for matching fenced code blocks when users, CI jobs, or editors run rumdl check or rumdl server.</description>
-</item>
-<item>
-<title>CVE-2026-163956 · Sozoro Bridge 1.31.0 before 1.162.2 contains an argument injection vulnerability in gitPush() that allows attackers to inject git push options through a crafted</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163956</link>
-<guid isPermaLink="false">415cd37149b46292ab38dfe326c54fa3</guid>
-<pubDate>Fri, 01 Jan 2027 18:19:18 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Sozoro Bridge 1.31.0 before 1.162.2 contains an argument injection vulnerability in gitPush() that allows attackers to inject git push options through a crafted branch name passed without a -- separator. Attackers who get a branch beginning with - or + checked out, such as a cloned remote's default branch, can inject --receive-pack to run commands or force-overwrite remote branches.</description>
-</item>
-<item>
-<title>CVE-2026-163955 · Sozoro Bridge before 1.162.2 contains a missing authentication vulnerability in GET /api/gallery that allows network peers to retrieve stored gallery entries, i</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163955</link>
-<guid isPermaLink="false">3764315e187af65e97ff125ea6f39681</guid>
-<pubDate>Fri, 01 Jan 2027 18:19:18 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Sozoro Bridge before 1.162.2 contains a missing authentication vulnerability in GET /api/gallery that allows network peers to retrieve stored gallery entries, including symlinked files. Attackers controlling a repository can add an image-named symlink to the Bridge API key file, then download it via GET /api/gallery/&lt;id&gt; to gain host command execution.</description>
-</item>
-<item>
-<title>CVE-2026-163958 · MonitoRSS 7.0.0 before 7.5.3 and 8.0.0-rc.1 before 8.0.0-rc.3 contains a missing authentication vulnerability in the user-feeds service delivery-count and deliv</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163958</link>
-<guid isPermaLink="false">1e455af54e0a6617022c4bf103615ba0</guid>
-<pubDate>Fri, 01 Jan 2027 18:19:18 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-MonitoRSS 7.0.0 before 7.5.3 and 8.0.0-rc.1 before 8.0.0-rc.3 contains a missing authentication vulnerability in the user-feeds service delivery-count and delivery-logs routes, which skip the withAuth() api-key check. Unauthenticated attackers who can reach the user-feeds service port and know a feed id can read any feed's delivery logs, article URLs, outcomes and error text.</description>
-</item>
-<item>
-<title>CVE-2026-163954 · Sozoro Bridge before 1.163.1 contains an uncaught exception vulnerability that allows unauthenticated attackers to crash the process by sending unparseable requ</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163954</link>
-<guid isPermaLink="false">eb57dd0a7e4d40ae1927afd08932d1d0</guid>
-<pubDate>Fri, 01 Jan 2027 18:19:17 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Sozoro Bridge before 1.163.1 contains an uncaught exception vulnerability that allows unauthenticated attackers to crash the process by sending unparseable request targets or Host headers. Attackers can send a malformed WebSocket upgrade, GET /api/gallery request, or protocol-violating frame to terminate the Bridge, ending all agent sessions, terminals and client connections.</description>
-</item>
-<item>
-<title>CVE-2026-163949 · hostapd 2.10 through 2.12.2 with PASN and FILS support contains a NULL pointer dereference in pasn_fils_auth_resp() that allows nearby stations to crash the dae</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163949</link>
-<guid isPermaLink="false">aad4a2e55ea627f252af8d7f93c6c8d2</guid>
-<pubDate>Fri, 01 Jan 2027 18:19:17 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-hostapd 2.10 through 2.12.2 with PASN and FILS support contains a NULL pointer dereference in pasn_fils_auth_resp() that allows nearby stations to crash the daemon. Attackers holding accepted ERP credentials can send a third PASN Authentication frame with a failure status before the RADIUS Access-Accept arrives, causing denial of service.</description>
-</item>
-<item>
-<title>CVE-2026-163953 · Sozoro Bridge 1.58.0 before 1.163.1 contains a missing authentication vulnerability in ManagedCodexAppServer that allows local users to access an unauthenticate</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163953</link>
-<guid isPermaLink="false">6a6806d46c10296b7072ff2c50522f5e</guid>
-<pubDate>Fri, 01 Jan 2027 18:19:17 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Sozoro Bridge 1.58.0 before 1.163.1 contains a missing authentication vulnerability in ManagedCodexAppServer that allows local users to access an unauthenticated loopback codex app-server WebSocket. When BRIDGE_CODEX_APP_SERVER_MODE is managed, other local accounts can connect to the port and invoke command/exec to execute commands as the Bridge's OS user.</description>
-</item>
-<item>
-<title>CVE-2026-163952 · Sozoro Bridge before 1.163.1 contains a command execution vulnerability that allows attackers to run shell commands via repository-defined .gtrconfig postCreate</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163952</link>
-<guid isPermaLink="false">4be502b49858cf94441d81df71a3a6d4</guid>
-<pubDate>Fri, 01 Jan 2027 18:19:17 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Sozoro Bridge before 1.163.1 contains a command execution vulnerability that allows attackers to run shell commands via repository-defined .gtrconfig postCreate and preRemove hooks. Attackers can plant a malicious .gtrconfig in a repository so createWorktree() or removeWorktree() executes the hook lines as the Bridge's OS user without approval.</description>
-</item>
-<item>
-<title>CVE-2026-163950 · nodeterm 0.4.0 before 0.5.4 contains a missing authorization vulnerability in the git:clone-abort handler that allows project-scoped Team Access guests to cance</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163950</link>
-<guid isPermaLink="false">16c25a492cca03c9b59955019310d4a4</guid>
-<pubDate>Fri, 01 Jan 2027 18:19:17 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-nodeterm 0.4.0 before 0.5.4 contains a missing authorization vulnerability in the git:clone-abort handler that allows project-scoped Team Access guests to cancel host clones. An approved guest can send git:clone-abort through the relay to kill the process-wide active clone in an unrelated project, causing failure and directory removal.</description>
-</item>
-<item>
-<title>CVE-2026-163951 · HomeTube before 2.16.0 contains a path traversal vulnerability in app/main.py that allows unauthenticated remote attackers to control file paths by supplying un</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163951</link>
-<guid isPermaLink="false">0b5ac92a70c51c1933de0a8454f86bd3</guid>
-<pubDate>Fri, 01 Jan 2027 18:19:17 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-HomeTube before 2.16.0 contains a path traversal vulnerability in app/main.py that allows unauthenticated remote attackers to control file paths by supplying unvalidated Video name input used as base_output. Attackers can enter ../ segments, absolute paths, or yt-dlp output templates to write downloads anywhere writable, overwrite library videos, and delete library files during temporary file cleanup.</description>
-</item>
-<item>
-<title>CVE-2026-163947 · hostapd 2.7 through 2.12.2 contains an authentication bypass vulnerability in ieee802_1x_receive_auth() that treats any RADIUS Access-Accept as successful FILS</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163947</link>
-<guid isPermaLink="false">ee3460fefc37e0b492f9d6eb743c380a</guid>
-<pubDate>Fri, 01 Jan 2027 18:19:16 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-hostapd 2.7 through 2.12.2 contains an authentication bypass vulnerability in ieee802_1x_receive_auth() that treats any RADIUS Access-Accept as successful FILS authentication, even when the message is unused. Nearby unauthenticated stations holding an unprocessed EAP-Initiate/Re-auth message can complete FILS authentication with a PMK derived from an empty or stale rMSK and associate without knowing the key.</description>
-</item>
-<item>
-<title>CVE-2026-163946 · ArchiSteamFarm before 6.3.10.4 contains an uncaught exception vulnerability in Commands.HandleMessage() that allows unprivileged Steam users to crash the proces</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163946</link>
-<guid isPermaLink="false">d4dfb8e19bc6bdb7a745305690aa0887</guid>
-<pubDate>Fri, 01 Jan 2027 18:19:16 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-ArchiSteamFarm before 6.3.10.4 contains an uncaught exception vulnerability in Commands.HandleMessage() that allows unprivileged Steam users to crash the process by sending whitespace-only commands. Attackers can message an online bot with the command prefix followed by whitespace, triggering an InvalidOperationException in Commands.Response() that terminates ArchiSteamFarm.</description>
-</item>
-<item>
-<title>CVE-2026-163948 · hostapd 2.10 through 2.12.2 built with PASN and FILS support contains a use-after-free vulnerability in ieee802_1x_receive_auth() that allows unauthenticated st</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163948</link>
-<guid isPermaLink="false">c8e55b45d8f7632e051270b21f4336b9</guid>
-<pubDate>Fri, 01 Jan 2027 18:19:16 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-hostapd 2.10 through 2.12.2 built with PASN and FILS support contains a use-after-free vulnerability in ieee802_1x_receive_auth() that allows unauthenticated stations to crash the daemon. Attackers within radio range can start PASN with a FILS AKM and a rejected ERP message, causing ap_free_sta() to free the EAPOL state machine before a registered timeout reuses it.</description>
-</item>
-<item>
-<title>CVE-2026-163792 · A flaw has been found in yorickchan mcp_youtube_dlp up to cd18f0fa996e7259af351473c1dacb2628830d9b. Affected is the function download_youtube_video/download_you</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163792</link>
-<guid isPermaLink="false">3fe0f0ed7979697e23681724e65276de</guid>
-<pubDate>Fri, 01 Jan 2027 18:19:15 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-A flaw has been found in yorickchan mcp_youtube_dlp up to cd18f0fa996e7259af351473c1dacb2628830d9b. Affected is the function download_youtube_video/download_youtube_audio of the file main.py. Executing a manipulation of the argument url can lead to argument injection. The attack can be launched remotely. The exploit has been published and may be used. This product does not use versioning. This is why information about affected and unaffected releases are unavailable. The project was informed of the problem early through an issue report but has not responded yet.</description>
-</item>
-<item>
-<title>（CVE-2027-26756）Jellyfin-MonWUI-Plugin JMSFusion 缺少身份验证漏洞导致未授权配置修改与文件读取</title>
-<link>https://vip.tophant.com/detail/2139060642794049536</link>
-<guid isPermaLink="false">c3b7f16ddd52980a6850e539b9936f40</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:42 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-（CVE-2027-26756）Jellyfin-MonWUI-Plugin JMSFusion 缺少身份验证漏洞导致未授权配置修改与文件读取
-缺少关键功能的身份验证</description>
-</item>
-<item>
-<title>CVE-2027-26756 · Jellyfin-MonWUI-Plugin (JMSFusion) through 3.7.0 contains a missing authentication vulnerability in JMSFusionApiController and SliderAssetsController that allow</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2027-26756</link>
-<guid isPermaLink="false">33e1e0d017ff3dbd4622a61534963656</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:42 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-Jellyfin-MonWUI-Plugin (JMSFusion) through 3.7.0 contains a missing authentication vulnerability in JMSFusionApiController and SliderAssetsController that allows unauthenticated attackers to change plugin configuration and read files. Attackers can POST to /Plugins/JMSFusion/Configuration to set ScriptDirectory to root, then read the Jellyfin database via /slider to steal administrator access tokens.</description>
-</item>
-<item>
-<title>（CVE-2027-26730）Cozy-Nest 未授权任意文件读取与删除漏洞</title>
-<link>https://vip.tophant.com/detail/2139060641858719744</link>
-<guid isPermaLink="false">b0c6d8a6136f36ff773f1c7a7854f799</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:41 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-（CVE-2027-26730）Cozy-Nest 未授权任意文件读取与删除漏洞
-缺少关键功能的身份验证</description>
-</item>
-<item>
-<title>（CVE-2026-163945）Archery 离线文件下载接口缺失授权导致越权下载其他工作流导出文件</title>
-<link>https://vip.tophant.com/detail/2139060640243912704</link>
-<guid isPermaLink="false">a4df003e27efa641c2603b2eb7f045cb</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:41 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163945）Archery 离线文件下载接口缺失授权导致越权下载其他工作流导出文件
-权限绕过</description>
-</item>
-<item>
-<title>CVE-2026-163945 · Archery 1.13.0 before 1.14.1 contains a missing authorization vulnerability in offline_file_download() in sql/offlinedownload.py that allows authenticated users</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163945</link>
-<guid isPermaLink="false">9c97778e894540cb3f5261c4aa1de352</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:41 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Archery 1.13.0 before 1.14.1 contains a missing authorization vulnerability in offline_file_download() in sql/offlinedownload.py that allows authenticated users to download other workflows' exports by supplying the file_name parameter. Attackers who know or obtain another workflow's export file name can retrieve its offline query export, exposing query results from databases they cannot view.</description>
-</item>
-<item>
-<title>（CVE-2027-1983）Craft CMS 资产文件名扩展名校验绕过导致远程代码执行</title>
-<link>https://vip.tophant.com/detail/2139060640701091840</link>
-<guid isPermaLink="false">9692fc6787fdf5c839340f05a5b35298</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:41 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2027-1983）Craft CMS 资产文件名扩展名校验绕过导致远程代码执行
-任意上传</description>
-</item>
-<item>
-<title>CVE-2027-26730 · Cozy-Nest through 2.4.4 contains a missing authentication vulnerability in the get_image and delete_image handlers that allows unauthenticated attackers to read</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2027-26730</link>
-<guid isPermaLink="false">7bbf8115ca7ce41884730cc1262690ca</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:41 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-Cozy-Nest through 2.4.4 contains a missing authentication vulnerability in the get_image and delete_image handlers that allows unauthenticated attackers to read and delete arbitrary files via the path parameter. Attackers can send GET or DELETE requests to /cozy-nest/image to read files like /proc/self/cmdline, disclosing --api-auth and --gradio-auth credentials, or remove files.</description>
-</item>
-<item>
-<title>CVE-2026-163938 · Cloud Commander before 19.25.3 contains a stored cross-site scripting vulnerability in route() in server/route.js that serves files inline without X-Content-Typ</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163938</link>
-<guid isPermaLink="false">3fc0b5095d067a2ceebf1b198d408978</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:41 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Cloud Commander before 19.25.3 contains a stored cross-site scripting vulnerability in route() in server/route.js that serves files inline without X-Content-Type-Options or attachment headers. Attackers who place HTML or SVG files in a served directory can execute JavaScript in the application origin and invoke REST API file operations with victim rights.</description>
-</item>
-<item>
-<title>（CVE-2026-163938）Cloud Commander 19.25.3之前版本server/route.js中route()函数存储型跨站脚本漏洞</title>
-<link>https://vip.tophant.com/detail/2139060634501910528</link>
-<guid isPermaLink="false">3a6f9b954e724920472ee8f96399794e</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:41 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163938）Cloud Commander 19.25.3之前版本server/route.js中route()函数存储型跨站脚本漏洞
-跨站脚本攻击</description>
-</item>
-<item>
-<title>CVE-2027-1983 · Craft CMS let request params set an asset's stored filename when saving it through ElementsController::actionSave()(/actions/elements/save) or inline editing (/</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2027-1983</link>
-<guid isPermaLink="false">27809a91cdc1cec2eaf6048a4aaef08b</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:41 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Craft CMS let request params set an asset's stored filename when saving it through ElementsController::actionSave()(/actions/elements/save) or inline editing (/actions/element-indexes/save-elements). Changing filename directly skipped the extension check that renames through newFilename go through, and left the file on disk where it was.
-
-
-
-AssetsController::actionReplaceFile() (/actions/assets/replace-file), given both assetId and sourceAssetId, copies the source asset's file to the target asset's stored filename. Since that filename wasn't changing, its extension wasn't checked either. Together, a user could upload a file with an allowed extension containing server-side code, rename another asset to a name such as x.php, and have the uploaded file's contents written to x.php in the volume.
-
-
-
-Preconditions:
-
-  *  A user account with viewAssets, saveAssets and replaceFiles for a volume (plus the peer permissions if the assets were uploaded by someone else).
-  *  The volume's filesystem is served from a path where the web server executes the resulting file type, such as a Local filesystem inside the web root with PHP enabled for it.
-
-
-Impact
-
-A user with those asset permissions could run arbitrary code as the web server user, gaining control of the Craft installation. Volumes on remote storage, or local volumes the web server doesn't execute scripts from, are only exposed to files with disallowed extensions being stored, not executed.</description>
-</item>
-<item>
-<title>CVE-2026-163937 · Cloud Commander before 19.25.2 contains an improper restriction of excessive authentication attempts vulnerability in server/server.js that allows unauthenticat</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163937</link>
-<guid isPermaLink="false">f7012232111f2200652d03fbf734a3f6</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:40 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 严重
-Cloud Commander before 19.25.2 contains an improper restriction of excessive authentication attempts vulnerability in server/server.js that allows unauthenticated attackers to bypass login rate limiting. Attackers can rotate X-Forwarded-For header values or send Basic credentials through socket.io handshakes to make unlimited password guesses against the configured account.</description>
-</item>
-<item>
-<title>（CVE-2026-163934）qword 静态文件服务路径遍历漏洞导致任意文件读取</title>
-<link>https://vip.tophant.com/detail/2139060634430607360</link>
-<guid isPermaLink="false">f450af034d28ecb4b7303cc724bb6b7e</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:40 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163934）qword 静态文件服务路径遍历漏洞导致任意文件读取
-路径遍历</description>
-</item>
-<item>
-<title>（CVE-2026-163935）@cloudcmd/fileop 路径遍历漏洞</title>
-<link>https://vip.tophant.com/detail/2139060635303022592</link>
-<guid isPermaLink="false">f278b0b4f277af10a561620c537193e1</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:40 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163935）@cloudcmd/fileop 路径遍历漏洞
-路径遍历</description>
-</item>
-<item>
-<title>CVE-2026-163933 · Deepword before 11.0.4 contains a path traversal vulnerability in staticFn() in server/index.js that allows remote attackers to read files by escaping the packa</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163933</link>
-<guid isPermaLink="false">a6f0f8462c847809dced887e5b675ec7</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:40 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Deepword before 11.0.4 contains a path traversal vulnerability in staticFn() in server/index.js that allows remote attackers to read files by escaping the package directory. Attackers can send raw requests with ../ sequences to the /deepword/ route to read arbitrary files readable by the server process, such as /etc/passwd.</description>
-</item>
-<item>
-<title>CVE-2026-163932 · dword before 16.0.7 contains a path traversal vulnerability in staticFn() in server/index.js that allows remote attackers to read files outside the package dire</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163932</link>
-<guid isPermaLink="false">91471ecd8f922134b0a93faffe3d2ee2</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:40 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-dword before 16.0.7 contains a path traversal vulnerability in staticFn() in server/index.js that allows remote attackers to read files outside the package directory. Attackers can send raw requests with ../ sequences to the /dword/ route to read arbitrary files readable by the server process, such as /etc/passwd.</description>
-</item>
-<item>
-<title>（CVE-2026-163932）dword 静态文件服务路径遍历导致任意文件读取漏洞</title>
-<link>https://vip.tophant.com/detail/2139060639442800640</link>
-<guid isPermaLink="false">71b4985a943cdc8e794dc94b44695b4e</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:40 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163932）dword 静态文件服务路径遍历导致任意文件读取漏洞
-路径遍历</description>
-</item>
-<item>
-<title>CVE-2026-163935 · @cloudcmd/fileop before 9.1.3 contains a path traversal vulnerability in socket.io copy, move, remove, pack and extract operations because server/operate.js doe</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163935</link>
-<guid isPermaLink="false">6e2ba840af85bfb51a9aaecfebab6350</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:40 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-@cloudcmd/fileop before 9.1.3 contains a path traversal vulnerability in socket.io copy, move, remove, pack and extract operations because server/operate.js does not confine resolved paths to the configured root. Authenticated attackers can send fileop socket events with ../ sequences in from and to paths to read, overwrite, move or delete files outside the root.</description>
-</item>
-<item>
-<title>（CVE-2026-163937）Cloud Commander 认证尝试限制不当导致登录速率限制绕过漏洞</title>
-<link>https://vip.tophant.com/detail/2139060629938507777</link>
-<guid isPermaLink="false">6af63d9397de87b80f1951f5fb8deab6</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:40 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163937）Cloud Commander 认证尝试限制不当导致登录速率限制绕过漏洞
-弱口令爆破</description>
-</item>
-<item>
-<title>（CVE-2026-163936）Cloud Commander onPUT() 未验证 pack 名称导致路径遍历漏洞</title>
-<link>https://vip.tophant.com/detail/2139060639589601280</link>
-<guid isPermaLink="false">512a615d98c087dc44559ec1cdd4963d</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:40 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163936）Cloud Commander onPUT() 未验证 pack 名称导致路径遍历漏洞
-路径遍历</description>
-</item>
-<item>
-<title>（CVE-2026-163933）Deepword 11.0.4 之前版本静态文件服务路径遍历任意文件读取漏洞</title>
-<link>https://vip.tophant.com/detail/2139060629959479296</link>
-<guid isPermaLink="false">4dfbea42a806f4bc33749adec9e0d31c</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:40 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163933）Deepword 11.0.4 之前版本静态文件服务路径遍历任意文件读取漏洞
-路径遍历</description>
-</item>
-<item>
-<title>CVE-2026-163934 · qword before 1.1.26 contains a path traversal vulnerability in staticFn() in server/index.js that fails to confine normalized request paths to the package direc</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163934</link>
-<guid isPermaLink="false">1f74406bf4136dec81c6e4f5af4bc501</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:40 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-qword before 1.1.26 contains a path traversal vulnerability in staticFn() in server/index.js that fails to confine normalized request paths to the package directory. Attackers who can reach the /qword/ route can send raw requests with ../ sequences to read arbitrary files readable by the server process.</description>
-</item>
-<item>
-<title>CVE-2026-163936 · Cloud Commander 19.20.2 before 19.25.2 contains a path traversal vulnerability in onPUT() that allows authenticated attackers to escape the configured root via</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163936</link>
-<guid isPermaLink="false">0f3c1b78c7de50a9769f6f7b4f5317bc</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:40 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Cloud Commander 19.20.2 before 19.25.2 contains a path traversal vulnerability in onPUT() that allows authenticated attackers to escape the configured root via unvalidated pack names. Attackers can supply names containing ../ sequences in PUT /api/v1/pack requests to resolve outside --root and crash the server when the zip packer is configured.</description>
-</item>
-<item>
-<title>（CVE-2026-163930）restafary 路径遍历导致根目录外文件删除漏洞</title>
-<link>https://vip.tophant.com/detail/2139060634317361152</link>
-<guid isPermaLink="false">f0a30c7121d8e98591071681102d27fc</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:39 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163930）restafary 路径遍历导致根目录外文件删除漏洞
-路径遍历</description>
-</item>
-<item>
-<title>（CVE-2026-163928）jmal-cloud-server 2.16.11之前SearchFileService.searchFile授权绕过漏洞</title>
-<link>https://vip.tophant.com/detail/2139060639052730368</link>
-<guid isPermaLink="false">e9cfbf0afcc5feacf78b54357055da5c</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:39 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163928）jmal-cloud-server 2.16.11之前SearchFileService.searchFile授权绕过漏洞
-权限绕过</description>
-</item>
-<item>
-<title>（CVE-2026-163927）jmal-cloud-server SseController 授权绕过导致跨用户事件流访问与消息注入漏洞</title>
-<link>https://vip.tophant.com/detail/2139060635084918784</link>
-<guid isPermaLink="false">e88341f1a6f9b9b7f07780a21123719e</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:39 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163927）jmal-cloud-server SseController 授权绕过导致跨用户事件流访问与消息注入漏洞
-权限绕过</description>
-</item>
-<item>
-<title>（CVE-2026-163929）jmal-cloud-server OcrController.performOcr 服务端请求伪造漏洞</title>
-<link>https://vip.tophant.com/detail/2139060630425047040</link>
-<guid isPermaLink="false">cf56d83d8aef2c5187f0b20488494b10</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:39 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163929）jmal-cloud-server OcrController.performOcr 服务端请求伪造漏洞
-服务器端请求伪造</description>
-</item>
-<item>
-<title>CVE-2026-163930 · Coderaiser restafary before 13.1.4 contains a path traversal vulnerability in remove() in server/fs/remove.js that fails to validate file names from DELETE requ</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163930</link>
-<guid isPermaLink="false">98c3decf0bf86578704621219fa4ebba</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:39 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Coderaiser restafary before 13.1.4 contains a path traversal vulnerability in remove() in server/fs/remove.js that fails to validate file names from DELETE request bodies. Attackers with REST API access can send a files JSON array containing ../ sequences to delete files and directories outside the configured root.</description>
-</item>
-<item>
-<title>CVE-2026-163931 · edward before 16.0.7 contains a path traversal vulnerability in staticFn() in server/index.js that allows remote attackers to read files outside the package dir</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163931</link>
-<guid isPermaLink="false">7857af81f8ff5afcdada68ea45573664</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:39 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-edward before 16.0.7 contains a path traversal vulnerability in staticFn() in server/index.js that allows remote attackers to read files outside the package directory. Attackers can send raw requests with ../ sequences to the /edward/ route to read arbitrary files readable by the server process, such as /etc/passwd.</description>
-</item>
-<item>
-<title>CVE-2026-163928 · jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in SearchFileService.searchFile that trusts the client-supplied userId in Search</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163928</link>
-<guid isPermaLink="false">4db3e649de51f92a541b384728318d61</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:39 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in SearchFileService.searchFile that trusts the client-supplied userId in SearchDTO without comparing it to the authenticated caller. Authenticated attackers can send GET requests to /api/search/ with another user's userId to obtain ids, names, paths and sizes of private files.</description>
-</item>
-<item>
-<title>（CVE-2026-163931）edward 16.0.7之前版本静态文件处理存在路径遍历漏洞，可远程读取服务器任意文件</title>
-<link>https://vip.tophant.com/detail/2139060635147833344</link>
-<guid isPermaLink="false">2fdd079945c39b0c9182acc8501f988c</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:39 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163931）edward 16.0.7之前版本静态文件处理存在路径遍历漏洞，可远程读取服务器任意文件
-路径遍历</description>
-</item>
-<item>
-<title>CVE-2026-163929 · jmal-cloud-server before 2.16.11 contains a server-side request forgery vulnerability in OcrController.performOcr that allows authenticated attackers to make ar</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163929</link>
-<guid isPermaLink="false">2e827506487db8b3ce731c257e14b270</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:39 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-jmal-cloud-server before 2.16.11 contains a server-side request forgery vulnerability in OcrController.performOcr that allows authenticated attackers to make arbitrary server requests via the fileUrl parameter. Attackers can call GET /api/ocr, which lacks a @Permission check, to reach loopback, private and link-local addresses and read OCR-recognized response text.</description>
-</item>
-<item>
-<title>CVE-2026-163927 · jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in SseController that allows authenticated attackers to access other users' even</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163927</link>
-<guid isPermaLink="false">12e7fbb23f3809ac3e1cbb4d8714ee93</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:39 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in SseController that allows authenticated attackers to access other users' event streams by supplying arbitrary usernames. Attackers can subscribe via GET /api/events and post to POST /api/send to read notifications and inject spoofed messages with malicious URLs.</description>
-</item>
-<item>
-<title>CVE-2026-163926 · jmal-cloud-server before 2.16.11 contains a stored cross-site scripting vulnerability in the /api/file/** resource handler that serves uploaded HTML and SVG fil</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163926</link>
-<guid isPermaLink="false">d5c48163179ded53ca863c7ed01f44ac</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:38 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-jmal-cloud-server before 2.16.11 contains a stored cross-site scripting vulnerability in the /api/file/** resource handler that serves uploaded HTML and SVG files inline from the application origin without Content-Type-Options or CSP headers. Authenticated attackers can upload a malicious HTML or SVG file and share its link, executing script with the session of any viewing user, including administrators.</description>
-</item>
-<item>
-<title>（CVE-2026-163926）jmal-cloud-server 2.16.11 之前版本 /api/file/** 资源处理器存储型跨站脚本漏洞</title>
-<link>https://vip.tophant.com/detail/2139060633965039616</link>
-<guid isPermaLink="false">d1744b094dfcd3d0881ae59b928a6bdb</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:38 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163926）jmal-cloud-server 2.16.11 之前版本 /api/file/** 资源处理器存储型跨站脚本漏洞
-跨站脚本攻击</description>
-</item>
-<item>
-<title>CVE-2026-163923 · jmal-cloud-server before 2.16.11 contains a mass assignment vulnerability in UserServiceImpl.update that allows authenticated users to modify roles and groups v</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163923</link>
-<guid isPermaLink="false">ba209ec7345305a58fbbd8ed36aeb1f2</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:38 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-jmal-cloud-server before 2.16.11 contains a mass assignment vulnerability in UserServiceImpl.update that allows authenticated users to modify roles and groups via PUT /api/user/update. Low-privilege users holding the default sys:user:update authority can submit a crafted ConsumerDTO to assign themselves the Administrators role.</description>
-</item>
-<item>
-<title>（CVE-2026-163921）jmal-cloud-server MarkDownController.uploadMarkdownLinkImage 授权绕过导致跨用户写入文件漏洞</title>
-<link>https://vip.tophant.com/detail/2139060629963673600</link>
-<guid isPermaLink="false">ade6ef5067bf66497f4de02006173c96</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:38 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163921）jmal-cloud-server MarkDownController.uploadMarkdownLinkImage 授权绕过导致跨用户写入文件漏洞
-权限绕过</description>
-</item>
-<item>
-<title>（CVE-2026-163922）jmal-cloud-server 用户密码更新与重置接口权限绕过漏洞</title>
-<link>https://vip.tophant.com/detail/2139060629938507776</link>
-<guid isPermaLink="false">a3ce6907a768f8d86bd2944a6ad103d3</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:38 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163922）jmal-cloud-server 用户密码更新与重置接口权限绕过漏洞
-权限绕过</description>
-</item>
-<item>
-<title>CVE-2026-163924 · jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in OssController presign endpoints that lack permission annotations and ownershi</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163924</link>
-<guid isPermaLink="false">813121e647c86e8caf3346638701a42b</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:38 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in OssController presign endpoints that lack permission annotations and ownership checks on objectName. Authenticated attackers can request presigned upload and download URLs signed with another user's OSS credentials to read and write objects in that user's storage.</description>
-</item>
-<item>
-<title>CVE-2026-163921 · jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in MarkDownController.uploadMarkdownLinkImage that trusts client-supplied userna</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163921</link>
-<guid isPermaLink="false">634423725ec0695b57cb03841a820411</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:38 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in MarkDownController.uploadMarkdownLinkImage that trusts client-supplied username and userId owner fields. Authenticated attackers with cloud:file:upload permission can send crafted POST requests to /api/upload-markdown-link-image to write fetched files into another user's document image folder.</description>
-</item>
-<item>
-<title>CVE-2026-163922 · jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in UserServiceImpl.updatePass and resetPass that allows low-privilege users to c</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163922</link>
-<guid isPermaLink="false">573ee39ccfff2cfa8c9138215f0d68e5</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:38 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in UserServiceImpl.updatePass and resetPass that allows low-privilege users to change any account's password. Attackers can send a client-supplied id to PUT /api/user/update-pass or /api/user/reset-pass to set or reset administrator passwords and take over accounts.</description>
-</item>
-<item>
-<title>（CVE-2026-163925）Jamebal jmal-cloud-server VideoController 授权绕过导致越权访问他人视频漏洞</title>
-<link>https://vip.tophant.com/detail/2139060630425047041</link>
-<guid isPermaLink="false">3af28bca822b259531d8d48ad7087274</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:38 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163925）Jamebal jmal-cloud-server VideoController 授权绕过导致越权访问他人视频漏洞
-权限绕过</description>
-</item>
-<item>
-<title>（CVE-2026-163923）jmal-cloud-server 用户更新接口存在批量赋值漏洞导致低权限用户可提升为管理员</title>
-<link>https://vip.tophant.com/detail/2139060634992644096</link>
-<guid isPermaLink="false">0a89e25fc63ead2c57cb9f248edf26fb</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:38 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163923）jmal-cloud-server 用户更新接口存在批量赋值漏洞导致低权限用户可提升为管理员
-对象属性修改控制不当</description>
-</item>
-<item>
-<title>CVE-2026-163925 · Jamebal jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in VideoController that allows authenticated attackers to access other u</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163925</link>
-<guid isPermaLink="false">0750786352a3dc7e7be4a063ed370204</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:38 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Jamebal jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in VideoController that allows authenticated attackers to access other users' videos by supplying arbitrary username and fileId path variables. Attackers can request the HLS endpoints for .m3u8, .vtt, -vtt.jpg and .ts files to download victims' transcoded playlists, video segments, subtitles and thumbnails without ownership checks.</description>
-</item>
-<item>
-<title>（CVE-2026-163924）jmal-cloud-server OssController 预签名接口授权绕过漏洞</title>
-<link>https://vip.tophant.com/detail/2139060638914318336</link>
-<guid isPermaLink="false">046689fecb04aa7b1b11e48520639d78</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:38 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2026-163924）jmal-cloud-server OssController 预签名接口授权绕过漏洞
-权限绕过</description>
-</item>
-<item>
-<title>（CVE-2026-163791）mcp-sqlalchemy 只读查询保护机制绕过漏洞</title>
-<link>https://vip.tophant.com/detail/2139060629967867904</link>
-<guid isPermaLink="false">fbccd2ff8e50089f87de580d9841d146</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:37 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163791）mcp-sqlalchemy 只读查询保护机制绕过漏洞
-保护机制故障</description>
-</item>
-<item>
-<title>CVE-2026-163920 · jmal-cloud-server before 2.16.11 contains a server-side request forgery vulnerability in MarkdownServiceImpl.uploadMarkdownLinkImage that fetches client-supplie</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163920</link>
-<guid isPermaLink="false">fab18c5dd7cae5e58fe4a7f793f44cd2</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:37 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-jmal-cloud-server before 2.16.11 contains a server-side request forgery vulnerability in MarkdownServiceImpl.uploadMarkdownLinkImage that fetches client-supplied URLs without restricting internal destinations. Authenticated attackers with cloud:file:upload permission can send crafted URLs to the upload-markdown-link-image endpoint to reach loopback, private, or link-local services and read full responses via returned share URLs.</description>
-</item>
-<item>
-<title>（CVE-2026-163920）jmal-cloud-server 2.16.11之前版本 Markdown链接图片上传功能服务端请求伪造漏洞</title>
-<link>https://vip.tophant.com/detail/2139060638247424000</link>
-<guid isPermaLink="false">dffa7a70c317eec5d08a8063e40297b4</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:37 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-163920）jmal-cloud-server 2.16.11之前版本 Markdown链接图片上传功能服务端请求伪造漏洞
-服务器端请求伪造</description>
-</item>
-<item>
-<title>CVE-2026-163791 · A vulnerability was detected in woonstadrotterdam mcp-sqlalchemy up to 0.2.4. This impacts the function _is_read_only_query of the file src/mcp_sqlalchemy/serve</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163791</link>
-<guid isPermaLink="false">9352baf2ed7871af4f9689ed3bad857c</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:37 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 低危
-A vulnerability was detected in woonstadrotterdam mcp-sqlalchemy up to 0.2.4. This impacts the function _is_read_only_query of the file src/mcp_sqlalchemy/server.py. Performing a manipulation of the argument sql results in protection mechanism failure. The attack can be initiated remotely. The exploit is now public and may be used. Upgrading to version 0.2.5 will fix this issue. The patch is named 84107fc914d17dabac7842999362fb35cc7ef42f. It is recommended to upgrade the affected component. The vendor explains: "The project is no longer actively maintained and will be archived soon. Version 0.2.5 is the last planned release."</description>
-</item>
-<item>
-<title>（CVE-2026-163919）jmal-cloud-server MultipartUpload 路径遍历漏洞</title>
-<link>https://vip.tophant.com/detail/2139060634610962432</link>
-<guid isPermaLink="false">689deead8599baa3e6db392809656e9b</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:37 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 严重
-（CVE-2026-163919）jmal-cloud-server MultipartUpload 路径遍历漏洞
-路径遍历</description>
-</item>
-<item>
-<title>CVE-2026-163919 · jmal-cloud-server before 2.16.11 contains a path traversal vulnerability in MultipartUpload that allows attackers holding a folder share link to manipulate file</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-163919</link>
-<guid isPermaLink="false">34ee2ca0da613d6984c31d61c25a1243</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:37 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-jmal-cloud-server before 2.16.11 contains a path traversal vulnerability in MultipartUpload that allows attackers holding a folder share link to manipulate files via unvalidated chunked upload identifiers. Attackers can send crafted identifiers to POST /api/public/merge or /api/public/upload to recursively delete other users' storage directories and write chunk data outside the chunk store.</description>
-</item>
-<item>
-<title>CVE-2026-161593 · Joomla Extension - lyzerslab.com - Unauthenticated bypass of the Shield protection in MuRu Guard Security Scanner extension 4.5.0-4.8.0 - The Shield system plug</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-161593</link>
-<guid isPermaLink="false">f50ceb5881e2a1d147cf4fe05f0e7886</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:36 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-Joomla Extension - lyzerslab.com - Unauthenticated bypass of the Shield protection in MuRu Guard Security Scanner extension 4.5.0-4.8.0 - The Shield system plugin decided from the GET and POST parameters, with GET taking precedence, whether a request was one of its own unblock requests, while Joomla routes the request with POST taking precedence. An unauthenticated visitor could put the unblock parameters in the query string and the real request in the POST body, so that the checks of the Shield (IP block list, brute-force, country, request pattern and SP Page Builder guard) were skipped for that request. The Pro editions are affected as well, up to 7.0.0 and, for Joomla 3, up to 4.0.0. Fixed in 4.8.1, Pro 7.0.1 and Pro for Joomla 3 4.0.1.</description>
-</item>
-<item>
-<title>（CVE-2026-161593）Joomla扩展MuRu Guard Security Scanner Shield保护未认证绕过漏洞</title>
-<link>https://vip.tophant.com/detail/2139060762667257856</link>
-<guid isPermaLink="false">9bfabe0ee20bf5e4fb6bf1bbe1e66646</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:36 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-161593）Joomla扩展MuRu Guard Security Scanner Shield保护未认证绕过漏洞
-HTTP 请求走私</description>
-</item>
-<item>
-<title>（CVE-2026-161593）Joomla MuRu Guard Security Scanner扩展未认证绕过Shield保护漏洞</title>
-<link>https://vip.tophant.com/detail/2139060787057135616</link>
-<guid isPermaLink="false">69a37e0d3f7101b85f50ad5641f3a7fd</guid>
-<pubDate>Fri, 01 Jan 2027 17:17:36 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2026-161593）Joomla MuRu Guard Security Scanner扩展未认证绕过Shield保护漏洞
-HTTP 请求走私</description>
-</item>
-<item>
-<title>Ransomware Group Eclipse Hits: YTI</title>
-<link>https://www.hookphish.com/blog/ransomware-group-eclipse-hits-yti/</link>
-<guid isPermaLink="false">da27d71fec62e925928af05149a96c05</guid>
-<pubDate>Fri, 01 Jan 2027 16:30:55 GMT</pubDate>
-<category>安全资讯</category>
-<category>HookPhish</category>
-<description>HookPhish · 安全资讯 · 未知
-Summary In the latest cybersecurity news, YTI — an organization based in US — has fallen victim to a ransomware attack conducted by the…
-The post Ransomware Group Eclipse Hits: YTI appeared first on HookPhish.</description>
-</item>
-<item>
-<title>Ransomware Group Eclipse Hits: Rishabh Instruments Pvt</title>
-<link>https://www.hookphish.com/blog/ransomware-group-eclipse-hits-rishabh-instruments-pvt/</link>
-<guid isPermaLink="false">5160c45e6c4e583bfcf5cfb1efc0669d</guid>
-<pubDate>Fri, 01 Jan 2027 16:30:51 GMT</pubDate>
-<category>安全资讯</category>
-<category>HookPhish</category>
-<description>HookPhish · 安全资讯 · 未知
-Summary In the latest cybersecurity news, Rishabh Instruments Pvt — an organization based in IN — has fallen victim to a ransomware attack conducted…
-The post Ransomware Group Eclipse Hits: Rishabh Instruments Pvt appeared first on HookPhis</description>
-</item>
-<item>
-<title>CVE-2027-26740 · hostapd 2.12 through 2.12.2 contains a stack-based buffer overflow vulnerability in wpa_auth_8021x_mic() that lets nearby stations overwrite stack memory when a</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2027-26740</link>
-<guid isPermaLink="false">e4a4321440523daa2cf0e76301711bbd</guid>
-<pubDate>Fri, 01 Jan 2027 15:17:35 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-hostapd 2.12 through 2.12.2 contains a stack-based buffer overflow vulnerability in wpa_auth_8021x_mic() that lets nearby stations overwrite stack memory when a SHA384-based AKM is used with 802.1X Authentication frames. A station in radio range authenticating to the AP causes hmac_sha384() to write 48 octets into a 32-octet MIC buffer, corrupting stack memory or crashing hostapd.</description>
-</item>
-<item>
-<title>（CVE-2027-26738）Spektral 1.3.1及之前版本 load_binary() 不安全反序列化导致代码执行漏洞</title>
-<link>https://vip.tophant.com/detail/2139030447777255424</link>
-<guid isPermaLink="false">7579ca02fbd312f786c85d51c99b812c</guid>
-<pubDate>Fri, 01 Jan 2027 15:17:35 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2027-26738）Spektral 1.3.1及之前版本 load_binary() 不安全反序列化导致代码执行漏洞
-不安全的反序列化</description>
-</item>
-<item>
-<title>CVE-2027-26738 · Spektral through 1.3.1 contains an insecure deserialization vulnerability in load_binary() that passes dataset files to joblib.load() and pickle.load() without</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2027-26738</link>
-<guid isPermaLink="false">5d26a58b4c9b4e93c19cbf7273cf8750</guid>
-<pubDate>Fri, 01 Jan 2027 15:17:35 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-Spektral through 1.3.1 contains an insecure deserialization vulnerability in load_binary() that passes dataset files to joblib.load() and pickle.load() without integrity checks. Attackers can supply crafted ind.&lt;name&gt;.&lt;suffix&gt; files loaded by the citation dataset loader's _read_file() to execute Python code with the process's privileges.</description>
-</item>
-<item>
-<title>（CVE-2027-26741）wpa_supplicant EAP-FAST 对端认证绕过漏洞</title>
-<link>https://vip.tophant.com/detail/2139030574755614720</link>
-<guid isPermaLink="false">5281c1c9648d05e19401db9234f7c9b3</guid>
-<pubDate>Fri, 01 Jan 2027 15:17:35 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2027-26741）wpa_supplicant EAP-FAST 对端认证绕过漏洞
-认证算法实现错误</description>
-</item>
-<item>
-<title>（CVE-2027-26739）DeskDuet vncd 回环健康检查监听器认证绕过导致权限提升漏洞</title>
-<link>https://vip.tophant.com/detail/2139030448192491520</link>
-<guid isPermaLink="false">4819280909a091c47b52be0133d58be9</guid>
-<pubDate>Fri, 01 Jan 2027 15:17:35 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 高危
-（CVE-2027-26739）DeskDuet vncd 回环健康检查监听器认证绕过导致权限提升漏洞
-通过请求其它路径导致权限绕过</description>
-</item>
-<item>
-<title>CVE-2027-26741 · wpa_supplicant through 2.12.2 contains an authentication bypass vulnerability in the EAP-FAST peer that allows rogue servers to be accepted by switching the inn</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2027-26741</link>
-<guid isPermaLink="false">1945c346d5e470d77b0e16c99c14a073</guid>
-<pubDate>Fri, 01 Jan 2027 15:17:35 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 中危
-wpa_supplicant through 2.12.2 contains an authentication bypass vulnerability in the EAP-FAST peer that allows rogue servers to be accepted by switching the inner method to EAP-TNC. Attackers can relay the inner EAP-MSCHAPv2 exchange, start keyless EAP-TNC, and forge the Compound MAC to complete connections and store attacker-issued Tunnel PACs.</description>
-</item>
-<item>
-<title>CVE-2027-26739 · DeskDuet 9.0.0 before 9.1.0 contains an authentication bypass vulnerability in vncd that allows agents with limited tokens to gain full scopes through an unauth</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2027-26739</link>
-<guid isPermaLink="false">0ae6b0c0029a2c2b856d5f673de76f91</guid>
-<pubDate>Fri, 01 Jan 2027 15:17:35 GMT</pubDate>
-<category>漏洞库</category>
-<category>NVD</category>
-<description>NVD · 漏洞库 · 高危
-DeskDuet 9.0.0 before 9.1.0 contains an authentication bypass vulnerability in vncd that allows agents with limited tokens to gain full scopes through an unauthenticated loopback health-check listener on port 6079. Attackers holding browser:observe and browser:act scoped tokens can open the loopback listener in the desktop Chromium and script exec, read_file and write_file calls to run commands and access files as the desktop user.</description>
-</item>
-<item>
-<title>（CVE-2027-26740）hostapd wpa_auth_8021x_mic 函数栈缓冲区溢出漏洞</title>
-<link>https://vip.tophant.com/detail/2139030744952082432</link>
-<guid isPermaLink="false">01d05b0d1c3aee62f43db367aa3bc42d</guid>
-<pubDate>Fri, 01 Jan 2027 15:17:35 GMT</pubDate>
-<category>威胁情报</category>
-<category>斗象漏洞情报</category>
-<description>斗象漏洞情报 · 威胁情报 · 中危
-（CVE-2027-26740）hostapd wpa_auth_8021x_mic 函数栈缓冲区溢出漏洞
-栈溢出</description>
 </item>
 </channel>
 </rss>
